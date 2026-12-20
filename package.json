@@ -1,0 +1,70 @@
+{
+	"name": "fahrplan",
+	"license": "MIT",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
+	"scripts": {
+		"predev": "node scripts/fetch-map-assets.mjs --soft",
+		"dev": "vite dev",
+		"prebuild": "node scripts/fetch-map-assets.mjs",
+		"build": "vite build && node scripts/write-headers.mjs",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "paraglide-js compile --silent && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && tsc -p tsconfig.service-worker.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+		"lint": "eslint . && stylelint --allow-empty-input \"src/**/*.{svelte,css}\"",
+		"format": "prettier --write .",
+		"test": "vitest run && npm run test:tz",
+		"test:tz": "TZ=America/New_York vitest run src/lib/efa/time.test.ts src/lib/i18n/format.test.ts",
+		"test:e2e": "playwright test",
+		"format:check": "prettier --check .",
+		"test:live": "playwright test --config tests/live/playwright.config.ts",
+		"verify": "npm run check && npm run lint && npm run format:check && npm run test && npm run build && npm run budget && npm run build:pseudo && npm run test:e2e",
+		"budget": "node scripts/check-budget.mjs",
+		"test:e2e:webkit": "bash scripts/e2e-webkit.sh",
+		"build:pseudo": "PSEUDO=1 vite build && PSEUDO=1 node scripts/write-headers.mjs"
+	},
+	"devDependencies": {
+		"@axe-core/playwright": "^4.14.1",
+		"@eslint/js": "^10.0.1",
+		"@inlang/paraglide-js": "^3.5.1",
+		"@inlang/plugin-message-format": "^4.6.4",
+		"@playwright/test": "^1.65.1",
+		"@sveltejs/adapter-auto": "^8.0.1",
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.2.0",
+		"@sveltejs/vite-plugin-svelte": "^7.3.1",
+		"@types/geojson": "^7946.0.16",
+		"@types/node": "^24",
+		"eslint": "^10.15.0",
+		"eslint-config-prettier": "^10.1.8",
+		"eslint-plugin-svelte": "^3.24.1",
+		"globals": "^17.14.0",
+		"jsdom": "^31.3.0",
+		"postcss-html": "^2.0.1",
+		"prettier": "^3.10.1",
+		"prettier-plugin-svelte": "^4.1.1",
+		"stylelint": "^18.2.0",
+		"stylelint-config-html": "^2.0.0",
+		"svelte": "^5.57.3",
+		"svelte-check": "^4.7.8",
+		"tsx": "^4.23.16",
+		"typescript": "^6.0.3",
+		"typescript-eslint": "^8.72.2",
+		"vite": "^8.3.8",
+		"vitest": "^5.1.0"
+	},
+	"engines": {
+		"node": ">=22.17"
+	},
+	"dependencies": {
+		"@protomaps/basemaps": "^5.7.2",
+		"dompurify": "^3.5.1",
+		"maplibre-gl": "^6.23.0"
+	}
+}

@@ -1,0 +1,619 @@
+{
+	"version": "11.0.6.72",
+	"leg": {
+		"realtimeStatus": ["EXTRA_STOPS", "DEVIATION", "MONITORED"],
+		"transportation": {
+			"id": "owl:31003: :H:6_0",
+			"name": "Stadtbahn 3",
+			"disassembledName": "3",
+			"number": "3",
+			"product": {
+				"id": 1,
+				"class": 3,
+				"name": "Stadtbahn",
+				"iconId": 4
+			},
+			"operator": {
+				"code": "moBiel",
+				"id": "14",
+				"name": "moBiel"
+			},
+			"destination": {
+				"id": "23005520",
+				"name": "Bielefeld, Babenhausen Süd",
+				"type": "stop"
+			},
+			"properties": {
+				"trainType": "Stadtbahn",
+				"isSTT": true,
+				"tripCode": 216,
+				"timetablePeriod": "Jahresfahrplan ab 01.01.2026",
+				"validity": {
+					"from": "2026-11-01",
+					"to": "2027-03-31"
+				},
+				"mtSubcode": "409",
+				"lineDisplay": "LINE",
+				"globalId": "de:NWL:05711|Stadtbahn|3:",
+				"OperatorURL": "www.mobiel.de"
+			}
+		},
+		"stopSequence": [
+			{
+				"isGlobalId": true,
+				"id": "de:05770:1305",
+				"name": "Hü-Schnathorst, Höchte",
+				"disassembledName": "Höchte",
+				"type": "stop",
+				"coord": [52.273321, 8.698998],
+				"niveau": 0,
+				"parent": {
+					"id": "placeID:5770016:22",
+					"name": "Schnathorst",
+					"type": "locality"
+				},
+				"productClasses": [6],
+				"properties": {
+					"stopId": "23001305",
+					"AREA_NIVEAU_DIVA": "0",
+					"DestinationText": "Bielefeld, Babenhausen Süd",
+					"realtimeStatus": ["EXTRA_STOP", "DEVIATION_FROM_LINE"],
+					"area": "0"
+				},
+				"departureTimePlanned": "2026-12-18T23:09:00Z",
+				"departureTimeEstimated": "2026-12-18T23:09:00Z"
+			},
+			{
+				"isGlobalId": true,
+				"id": "de:05711:5465:82:82",
+				"name": "Bielefeld, Rathaus",
+				"disassembledName": "Gleis 2",
+				"type": "platform",
+				"coord": [52.020666, 8.534633],
+				"niveau": 0,
+				"parent": {
+					"isGlobalId": true,
+					"id": "de:05711:5465",
+					"name": "Bielefeld, Rathaus",
+					"disassembledName": "Rathaus",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005465"
+					},
+					"coord": [52.020528, 8.53457],
+					"niveau": 0
+				},
+				"productClasses": [3],
+				"properties": {
+					"AREA_NIVEAU_DIVA": "0",
+					"DestinationText": "Bielefeld, Babenhausen Süd",
+					"stoppingPointPlanned": "Gleis 2",
+					"areaGid": "de:05711:5465:82",
+					"area": "82",
+					"platform": "82",
+					"platformName": "Gleis 2",
+					"plannedPlatformName": "Gleis 2"
+				},
+				"arrivalTimePlanned": "2026-12-18T23:10:00Z",
+				"departureTimePlanned": "2026-12-18T23:10:00Z",
+				"arrivalTimeEstimated": "2026-12-18T23:11:00Z",
+				"departureTimeEstimated": "2026-12-18T23:11:00Z"
+			},
+			{
+				"isGlobalId": true,
+				"id": "de:05711:5272:81:82",
+				"name": "Bielefeld, Jahnplatz (U)",
+				"disassembledName": "Gleis 2",
+				"type": "platform",
+				"coord": [52.024021, 8.534256],
+				"niveau": -2,
+				"parent": {
+					"isGlobalId": true,
+					"id": "de:05711:5272",
+					"name": "Bielefeld, Jahnplatz (U)",
+					"disassembledName": "Jahnplatz (U)",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005272"
+					},
+					"coord": [52.023695, 8.534112],
+					"niveau": 0
+				},
+				"productClasses": [3, 5, 6],
+				"properties": {
+					"AREA_NIVEAU_DIVA": "-2",
+					"DestinationText": "Bielefeld, Babenhausen Süd",
+					"stoppingPointPlanned": "Gleis 2",
+					"areaGid": "de:05711:5272:81",
+					"area": "81",
+					"platform": "82",
+					"platformName": "Gleis 2",
+					"plannedPlatformName": "Gleis 2"
+				},
+				"arrivalTimePlanned": "2026-12-18T23:11:00Z",
+				"departureTimePlanned": "2026-12-18T23:11:00Z",
+				"arrivalTimeEstimated": "2026-12-18T23:12:00Z",
+				"departureTimeEstimated": "2026-12-18T23:12:00Z"
+			},
+			{
+				"isGlobalId": true,
+				"id": "de:05711:5500:82:82",
+				"name": "Bielefeld, Hauptbahnhof (U)",
+				"disassembledName": "Gleis 3 (U)",
+				"type": "platform",
+				"coord": [52.028814, 8.534804],
+				"niveau": -2,
+				"parent": {
+					"isGlobalId": true,
+					"id": "de:05711:5500",
+					"name": "Bielefeld, Hauptbahnhof (U)",
+					"disassembledName": "Hauptbahnhof (U)",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005500"
+					},
+					"coord": [52.028952, 8.533268],
+					"niveau": 0
+				},
+				"productClasses": [0, 3, 5, 6, 13, 17],
+				"properties": {
+					"AREA_NIVEAU_DIVA": "-2",
+					"DestinationText": "Bielefeld, Babenhausen Süd",
+					"stoppingPointPlanned": "Gleis 3 (U)",
+					"areaGid": "de:05711:5500:82",
+					"area": "82",
+					"platform": "82",
+					"platformName": "Gleis 3 (U)",
+					"plannedPlatformName": "Gleis 3 (U)"
+				},
+				"arrivalTimePlanned": "2026-12-18T23:13:00Z",
+				"departureTimePlanned": "2026-12-18T23:13:00Z",
+				"arrivalTimeEstimated": "2026-12-18T23:12:54Z",
+				"departureTimeEstimated": "2026-12-18T23:13:00Z"
+			},
+			{
+				"isGlobalId": true,
+				"id": "de:05711:5280:81:82",
+				"name": "Bielefeld, Wittekindstraße (U)",
+				"disassembledName": "Gleis 2",
+				"type": "platform",
+				"coord": [52.032417, 8.526476],
+				"niveau": -2,
+				"parent": {
+					"isGlobalId": true,
+					"id": "de:05711:5280",
+					"name": "Bielefeld, Wittekindstraße (U)",
+					"disassembledName": "Wittekindstraße (U)",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005280"
+					},
+					"coord": [52.032489, 8.526315],
+					"niveau": 0
+				},
+				"productClasses": [3, 6],
+				"properties": {
+					"AREA_NIVEAU_DIVA": "-2",
+					"DestinationText": "Bielefeld, Babenhausen Süd",
+					"stoppingPointPlanned": "Gleis 2",
+					"areaGid": "de:05711:5280:81",
+					"area": "81",
+					"platform": "82",
+					"platformName": "Gleis 2",
+					"plannedPlatformName": "Gleis 2"
+				},
+				"arrivalTimePlanned": "2026-12-18T23:14:00Z",
+				"departureTimePlanned": "2026-12-18T23:14:00Z",
+				"arrivalTimeEstimated": "2026-12-18T23:14:06Z",
+				"departureTimeEstimated": "2026-12-18T23:14:06Z"
+			},
+			{
+				"isGlobalId": true,
+				"id": "de:05711:5171:81:82",
+				"name": "Bielefeld, Nordpark (U)",
+				"disassembledName": "Gleis 2",
+				"type": "platform",
+				"coord": [52.03733, 8.523575],
+				"niveau": -2,
+				"parent": {
+					"isGlobalId": true,
+					"id": "de:05711:5171",
+					"name": "Bielefeld, Nordpark (U)",
+					"disassembledName": "Nordpark (U)",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005171"
+					},
+					"coord": [52.03728, 8.523521],
+					"niveau": 0
+				},
+				"productClasses": [3, 6],
+				"properties": {
+					"AREA_NIVEAU_DIVA": "-2",
+					"DestinationText": "Bielefeld, Babenhausen Süd",
+					"stoppingPointPlanned": "Gleis 2",
+					"areaGid": "de:05711:5171:81",
+					"area": "81",
+					"platform": "82",
+					"platformName": "Gleis 2",
+					"plannedPlatformName": "Gleis 2"
+				},
+				"arrivalTimePlanned": "2026-12-18T23:15:00Z",
+				"departureTimePlanned": "2026-12-18T23:15:00Z",
+				"arrivalTimeEstimated": "2026-12-18T23:15:06Z",
+				"departureTimeEstimated": "2026-12-18T23:15:06Z"
+			},
+			{
+				"isGlobalId": true,
+				"id": "de:05711:5050:81:82",
+				"name": "Bielefeld, Auf der Hufe",
+				"disassembledName": "Gleis 2",
+				"type": "platform",
+				"coord": [52.041237, 8.523072],
+				"niveau": 0,
+				"parent": {
+					"isGlobalId": true,
+					"id": "de:05711:5050",
+					"name": "Bielefeld, Auf der Hufe",
+					"disassembledName": "Auf der Hufe",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005050"
+					},
+					"coord": [52.041203, 8.523045],
+					"niveau": 0
+				},
+				"productClasses": [3],
+				"properties": {
+					"AREA_NIVEAU_DIVA": "0",
+					"DestinationText": "Bielefeld, Babenhausen Süd",
+					"stoppingPointPlanned": "Gleis 2",
+					"areaGid": "de:05711:5050:81",
+					"area": "81",
+					"platform": "82",
+					"platformName": "Gleis 2",
+					"plannedPlatformName": "Gleis 2"
+				},
+				"arrivalTimePlanned": "2026-12-18T23:16:00Z",
+				"departureTimePlanned": "2026-12-18T23:16:00Z",
+				"arrivalTimeEstimated": "2026-12-18T23:16:06Z",
+				"departureTimeEstimated": "2026-12-18T23:16:06Z"
+			},
+			{
+				"isGlobalId": true,
+				"id": "de:05711:5329:81:82",
+				"name": "Bielefeld, Lange Straße",
+				"disassembledName": "Gleis 2",
+				"type": "platform",
+				"coord": [52.044508, 8.52282],
+				"niveau": 0,
+				"parent": {
+					"isGlobalId": true,
+					"id": "de:05711:5329",
+					"name": "Bielefeld, Lange Straße",
+					"disassembledName": "Lange Straße",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005329"
+					},
+					"coord": [52.044668, 8.522667],
+					"niveau": 0
+				},
+				"productClasses": [3],
+				"properties": {
+					"AREA_NIVEAU_DIVA": "0",
+					"DestinationText": "Bielefeld, Babenhausen Süd",
+					"stoppingPointPlanned": "Gleis 2",
+					"areaGid": "de:05711:5329:81",
+					"area": "81",
+					"platform": "82",
+					"platformName": "Gleis 2",
+					"plannedPlatformName": "Gleis 2"
+				},
+				"arrivalTimePlanned": "2026-12-18T23:17:00Z",
+				"departureTimePlanned": "2026-12-18T23:17:00Z",
+				"arrivalTimeEstimated": "2026-12-18T23:17:06Z",
+				"departureTimeEstimated": "2026-12-18T23:17:06Z"
+			},
+			{
+				"isGlobalId": true,
+				"id": "de:05711:5304:81:82",
+				"name": "Bielefeld, Koblenzer Straße",
+				"disassembledName": "Gleis 2",
+				"type": "platform",
+				"coord": [52.04953, 8.521661],
+				"niveau": 0,
+				"parent": {
+					"isGlobalId": true,
+					"id": "de:05711:5304",
+					"name": "Bielefeld, Koblenzer Straße",
+					"disassembledName": "Koblenzer Straße",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005304"
+					},
+					"coord": [52.049441, 8.52167],
+					"niveau": 0
+				},
+				"productClasses": [3, 6],
+				"properties": {
+					"AREA_NIVEAU_DIVA": "0",
+					"DestinationText": "Bielefeld, Babenhausen Süd",
+					"stoppingPointPlanned": "Gleis 2",
+					"areaGid": "de:05711:5304:81",
+					"area": "81",
+					"platform": "82",
+					"platformName": "Gleis 2",
+					"plannedPlatformName": "Gleis 2"
+				},
+				"arrivalTimePlanned": "2026-12-18T23:19:00Z",
+				"departureTimePlanned": "2026-12-18T23:19:00Z",
+				"arrivalTimeEstimated": "2026-12-18T23:19:06Z",
+				"departureTimeEstimated": "2026-12-18T23:19:06Z"
+			},
+			{
+				"isGlobalId": true,
+				"id": "de:05711:5179:81:82",
+				"name": "Bielefeld, Voltmannstraße",
+				"disassembledName": "Gleis 2",
+				"type": "platform",
+				"coord": [52.053026, 8.519425],
+				"niveau": 0,
+				"parent": {
+					"isGlobalId": true,
+					"id": "de:05711:5179",
+					"name": "Bielefeld, Voltmannstraße",
+					"disassembledName": "Voltmannstraße",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005179"
+					},
+					"coord": [52.053148, 8.519335],
+					"niveau": 0
+				},
+				"productClasses": [3, 6],
+				"properties": {
+					"AREA_NIVEAU_DIVA": "0",
+					"DestinationText": "Bielefeld, Babenhausen Süd",
+					"stoppingPointPlanned": "Gleis 2",
+					"areaGid": "de:05711:5179:81",
+					"area": "81",
+					"platform": "82",
+					"platformName": "Gleis 2",
+					"plannedPlatformName": "Gleis 2"
+				},
+				"arrivalTimePlanned": "2026-12-18T23:20:00Z",
+				"departureTimePlanned": "2026-12-18T23:20:00Z",
+				"arrivalTimeEstimated": "2026-12-18T23:20:06Z",
+				"departureTimeEstimated": "2026-12-18T23:20:06Z"
+			},
+			{
+				"isGlobalId": true,
+				"id": "de:05711:5520:82:82",
+				"name": "Bielefeld, Babenhausen Süd",
+				"disassembledName": "Gleis 2",
+				"type": "platform",
+				"coord": [52.05523, 8.51867],
+				"niveau": 0,
+				"parent": {
+					"isGlobalId": true,
+					"id": "de:05711:5520",
+					"name": "Bielefeld, Babenhausen Süd",
+					"disassembledName": "Babenhausen Süd",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005520"
+					},
+					"coord": [52.055275, 8.518365],
+					"niveau": 0
+				},
+				"productClasses": [3, 5, 6, 10],
+				"properties": {
+					"AREA_NIVEAU_DIVA": "0",
+					"DestinationText": "Bielefeld, Babenhausen Süd",
+					"stoppingPointPlanned": "Gleis 2",
+					"areaGid": "de:05711:5520:82",
+					"area": "82",
+					"platform": "82",
+					"platformName": "Gleis 2",
+					"plannedPlatformName": "Gleis 2"
+				},
+				"arrivalTimePlanned": "2026-12-18T23:21:00Z",
+				"arrivalTimeEstimated": "2026-12-18T23:21:06Z"
+			}
+		],
+		"coords": [
+			[52.27332, 8.698996],
+			[52.020666, 8.534605],
+			[52.020666, 8.534605],
+			[52.020776, 8.534609],
+			[52.020952, 8.5346],
+			[52.021222, 8.534564],
+			[52.021305, 8.534547],
+			[52.021368, 8.53453],
+			[52.021429, 8.534506],
+			[52.021514, 8.534467],
+			[52.021599, 8.534415],
+			[52.02176, 8.534306],
+			[52.021854, 8.534239],
+			[52.022018, 8.534133],
+			[52.022103, 8.534081],
+			[52.022381, 8.533923],
+			[52.022532, 8.533864],
+			[52.022663, 8.533835],
+			[52.022771, 8.533827],
+			[52.022858, 8.533829],
+			[52.02299, 8.533841],
+			[52.023166, 8.533866],
+			[52.023351, 8.533933],
+			[52.023513, 8.533997],
+			[52.023738, 8.534108],
+			[52.024022, 8.534258],
+			[52.024339, 8.534425],
+			[52.024486, 8.534495],
+			[52.02493, 8.534681],
+			[52.025988, 8.535149],
+			[52.026321, 8.535228],
+			[52.026462, 8.535248],
+			[52.026707, 8.535324],
+			[52.026883, 8.535354],
+			[52.027011, 8.535347],
+			[52.027288, 8.535306],
+			[52.027592, 8.535252],
+			[52.027725, 8.535214],
+			[52.027869, 8.535181],
+			[52.028059, 8.535117],
+			[52.028191, 8.535064],
+			[52.028314, 8.535004],
+			[52.02881, 8.534779],
+			[52.028984, 8.5347],
+			[52.029434, 8.534478],
+			[52.02968, 8.534296],
+			[52.029777, 8.534204],
+			[52.029834, 8.534137],
+			[52.029984, 8.533944],
+			[52.030045, 8.533855],
+			[52.030109, 8.533757],
+			[52.030177, 8.533644],
+			[52.030234, 8.53353],
+			[52.03029, 8.533424],
+			[52.030335, 8.533323],
+			[52.030388, 8.533187],
+			[52.030441, 8.533046],
+			[52.030479, 8.532959],
+			[52.030556, 8.532716],
+			[52.031043, 8.530606],
+			[52.031446, 8.529112],
+			[52.031808, 8.528031],
+			[52.03206, 8.527363],
+			[52.032244, 8.526926],
+			[52.032429, 8.526512],
+			[52.032436, 8.526499],
+			[52.032803, 8.525836],
+			[52.033241, 8.525072],
+			[52.033393, 8.52486],
+			[52.033588, 8.524652],
+			[52.033842, 8.524421],
+			[52.034093, 8.524267],
+			[52.034322, 8.524168],
+			[52.03464, 8.524049],
+			[52.035212, 8.52385],
+			[52.035825, 8.523649],
+			[52.036069, 8.523587],
+			[52.036268, 8.523556],
+			[52.036524, 8.523544],
+			[52.036773, 8.523554],
+			[52.036977, 8.523576],
+			[52.037327, 8.523626],
+			[52.037493, 8.523652],
+			[52.037619, 8.523666],
+			[52.037766, 8.523677],
+			[52.038087, 8.523658],
+			[52.038204, 8.52364],
+			[52.038996, 8.523465],
+			[52.039348, 8.52339],
+			[52.039525, 8.523343],
+			[52.039697, 8.523279],
+			[52.039767, 8.52326],
+			[52.039824, 8.523246],
+			[52.04015, 8.523185],
+			[52.040437, 8.523135],
+			[52.040577, 8.523123],
+			[52.040703, 8.523123],
+			[52.040842, 8.523116],
+			[52.041237, 8.523089],
+			[52.041669, 8.523056],
+			[52.041992, 8.523021],
+			[52.042746, 8.522946],
+			[52.043154, 8.522902],
+			[52.044498, 8.52271],
+			[52.044665, 8.522686],
+			[52.045212, 8.522593],
+			[52.045866, 8.522471],
+			[52.048102, 8.522074],
+			[52.04839, 8.522042],
+			[52.048597, 8.522009],
+			[52.048673, 8.521989],
+			[52.048904, 8.521911],
+			[52.04906, 8.521857],
+			[52.049529, 8.521683],
+			[52.049779, 8.521593],
+			[52.04987, 8.521554],
+			[52.050251, 8.521357],
+			[52.050339, 8.521304],
+			[52.051049, 8.520836],
+			[52.051515, 8.520526],
+			[52.051816, 8.520329],
+			[52.05241, 8.519945],
+			[52.052488, 8.51989],
+			[52.052539, 8.51985],
+			[52.052839, 8.519569],
+			[52.052905, 8.519522],
+			[52.053029, 8.519442],
+			[52.053473, 8.519156],
+			[52.05369, 8.51905],
+			[52.053845, 8.51898],
+			[52.054004, 8.518922],
+			[52.05418, 8.518867],
+			[52.054277, 8.518844],
+			[52.054496, 8.518802],
+			[52.054805, 8.518765],
+			[52.055226, 8.518725]
+		],
+		"infos": []
+	},
+	"daysOfService": {
+		"rvb": "3FFFFFFE7EFFFFFF7FFFFFFE0FFFFFFF7FFFFFFF"
+	},
+	"_recordedAt": "2026-12-18T23:14:13.901Z"
+}

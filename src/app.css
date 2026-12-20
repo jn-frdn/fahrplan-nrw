@@ -1,0 +1,289 @@
+/*
+ * Design tokens and base styles. Light values first, dark values in the media query below
+ * (the system setting decides; there is no manual toggle). src/tokens.test.ts checks that
+ * text, tone and mode pairs meet WCAG AA in both schemes: keep the pairs it lists in step.
+ * Layout uses logical properties only (stylelint enforces it), so Arabic mirrors by itself.
+ */
+:root {
+	color-scheme: light dark;
+
+	--font:
+		system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans Arabic', 'Helvetica Neue',
+		Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+
+	--bg: #f5f6f8;
+	--surface: #fff;
+	--surface-2: #edeff2;
+	--border: #d9dde3;
+	--border-strong: #78818e;
+	--text: #15181d;
+	--text-muted: #59616d;
+	--accent: #1d5fbf;
+	--on-accent: #fff;
+	--accent-soft: #e3ecfa;
+	--focus: #1d5fbf;
+	--shadow: 0 1px 2px rgb(20 24 30 / 6%), 0 4px 16px rgb(20 24 30 / 8%);
+
+	/* Delay tones: text colour and the tint behind it in a badge. */
+	--tone-ontime: #13703d;
+	--tone-ontime-bg: #e2f2e8;
+	--tone-minor: #8a4f00;
+	--tone-minor-bg: #fbeedb;
+	--tone-major: #b42318;
+	--tone-major-bg: #fce8e6;
+	--tone-cancelled: #b42318;
+	--tone-cancelled-bg: #fce8e6;
+	--tone-planned: #59616d;
+	--tone-planned-bg: #edeff2;
+
+	/* Line badges: white text on the mode colour, the same in both schemes. */
+	--mode-text: #fff;
+	--mode-regional: #a1233a;
+	--mode-longDistance: #3949ab;
+	--mode-sbahn: #137547;
+	--mode-tram: #a84700;
+	--mode-bus: #6b3fa0;
+	--mode-onDemand: #0e6b75;
+	--mode-other: #5a6270;
+
+	--radius: 0.75rem;
+	--radius-sm: 0.5rem;
+	--tap: 2.75rem; /* 44 px minimum touch target */
+	--nav-size: 4.25rem;
+	--rail-size: 7.5rem;
+	--topbar-size: 3.5rem;
+	--content-width: 42rem;
+	--ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--bg: #0f1115;
+		--surface: #171a20;
+		--surface-2: #20242c;
+		--border: #2c313a;
+		--border-strong: #6b7482;
+		--text: #e8eaed;
+		--text-muted: #a3abb7;
+		--accent: #82b1ff;
+		--on-accent: #0b1220;
+		--accent-soft: #1c2a42;
+		--focus: #82b1ff;
+		--shadow: 0 1px 2px rgb(0 0 0 / 40%), 0 4px 16px rgb(0 0 0 / 35%);
+
+		--tone-ontime: #5bd08c;
+		--tone-ontime-bg: #14301f;
+		--tone-minor: #f0b450;
+		--tone-minor-bg: #33270f;
+		--tone-major: #ff8b7e;
+		--tone-major-bg: #3b1c1a;
+		--tone-cancelled: #ff8b7e;
+		--tone-cancelled-bg: #3b1c1a;
+		--tone-planned: #a3abb7;
+		--tone-planned-bg: #252a32;
+	}
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	min-block-size: 100dvh;
+	background: var(--bg);
+	color: var(--text);
+	font-family: var(--font);
+	font-size: 1rem;
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol {
+	margin: 0;
+}
+
+h1 {
+	font-size: 1.5rem;
+	line-height: 1.25;
+	font-weight: 700;
+	letter-spacing: -0.01em;
+}
+
+h2 {
+	font-size: 1.125rem;
+	line-height: 1.3;
+	font-weight: 650;
+}
+
+h3 {
+	font-size: 1rem;
+	font-weight: 650;
+}
+
+a {
+	color: var(--accent);
+	text-underline-offset: 0.15em;
+}
+
+button,
+input,
+select,
+textarea {
+	font: inherit;
+	color: inherit;
+}
+
+button {
+	cursor: pointer;
+}
+
+svg {
+	flex-shrink: 0;
+}
+
+/* One visible focus ring for everything focusable, keyboard only. */
+:focus-visible {
+	outline: 3px solid var(--focus);
+	outline-offset: 2px;
+	border-radius: var(--radius-sm);
+}
+
+:focus:not(:focus-visible) {
+	outline: none;
+}
+
+.sr-only {
+	position: absolute;
+	inline-size: 1px;
+	block-size: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+/* Page container for every screen. */
+.page {
+	inline-size: 100%;
+	max-inline-size: var(--content-width);
+	margin-inline: auto;
+	padding: 1.25rem 1rem 2rem;
+	display: flex;
+	flex-direction: column;
+	gap: 1.25rem;
+}
+
+.card {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+	padding: 1rem;
+}
+
+/* Buttons */
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+	min-block-size: var(--tap);
+	min-inline-size: var(--tap);
+	padding: 0.5rem 1.1rem;
+	border-radius: 999px;
+	border: 1px solid var(--border-strong);
+	background: var(--surface);
+	color: var(--text);
+	font-weight: 600;
+	line-height: 1.2;
+	text-decoration: none;
+	transition:
+		background-color 0.15s var(--ease),
+		border-color 0.15s var(--ease);
+}
+
+.btn:hover {
+	background: var(--surface-2);
+}
+
+.btn-primary {
+	background: var(--accent);
+	border-color: var(--accent);
+	color: var(--on-accent);
+}
+
+.btn-primary:hover {
+	background: color-mix(in srgb, var(--accent) 88%, var(--text));
+}
+
+.btn-danger {
+	border-color: var(--tone-major);
+	color: var(--tone-major);
+}
+
+.btn-danger-solid {
+	background: var(--tone-major);
+	border-color: var(--tone-major);
+	color: var(--surface);
+}
+
+.btn-danger-solid:hover {
+	background: color-mix(in srgb, var(--tone-major) 88%, var(--text));
+}
+
+.icon-btn {
+	display: inline-grid;
+	place-items: center;
+	inline-size: var(--tap);
+	block-size: var(--tap);
+	padding: 0;
+	border: 0;
+	border-radius: 999px;
+	background: transparent;
+	color: var(--text-muted);
+	text-decoration: none;
+}
+
+.icon-btn:hover {
+	background: var(--surface-2);
+	color: var(--text);
+}
+
+.icon-btn:disabled {
+	cursor: progress;
+	opacity: 0.6;
+}
+
+.muted {
+	color: var(--text-muted);
+}
+
+/* Times, platforms and line numbers line up in columns. */
+.num {
+	font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}

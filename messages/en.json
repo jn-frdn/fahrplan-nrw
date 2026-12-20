@@ -1,0 +1,475 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"app_name": "Fahrplan",
+	"app_tagline": "Bus and train times for NRW",
+	"nav_label": "Main navigation",
+	"nav_plan": "Plan",
+	"nav_departures": "Departures",
+	"nav_nearby": "Nearby",
+	"nav_saved": "Saved",
+	"nav_disruptions": "Disruptions",
+	"nav_about": "About & privacy",
+	"nav_back": "Back",
+	"nav_skip": "Skip to content",
+	"action_close": "Close",
+	"action_cancel": "Cancel",
+	"action_save": "Save",
+	"action_delete": "Delete",
+	"action_done": "Done",
+	"action_rename": "Rename",
+	"action_remove": "Remove",
+	"action_move_up": "Move up",
+	"action_move_down": "Move down",
+	"action_refresh": "Refresh",
+	"list_earlier": "Earlier",
+	"list_later": "Later",
+	"loading": "Loading…",
+	"language_label": "Language",
+	"place_from": "From",
+	"place_to": "To",
+	"place_placeholder": "Stop, address or place",
+	"place_clear": "Clear",
+	"place_suggestions": "Suggestions",
+	"place_searching": "Searching…",
+	"place_nothing_found": "Nothing found for “{query}”.",
+	"place_kind_stop": "Stop",
+	"place_kind_address": "Address",
+	"place_kind_poi": "Point of interest",
+	"place_kind_street": "Street",
+	"place_kind_coord": "Location",
+	"place_kind_other": "Place",
+	"place_my_location": "My location",
+	"place_use_location": "Use my location",
+	"place_save": "Save place",
+	"place_saved": "Place saved",
+	"geo_locating": "Finding your location…",
+	"geo_denied": "Location access is blocked. Allow it in your browser settings, or search for a place instead.",
+	"geo_unavailable": "Your location couldn't be found. Try again or search for a place.",
+	"geo_timeout": "Finding your location took too long. Try again.",
+	"geo_explain": "To show stops near you, the app asks your browser for your location once. It is only used for this search and isn't stored.",
+	"geo_allow": "Show stops near me",
+	"geo_search_instead": "Search for a stop instead",
+	"plan_title": "Plan a trip",
+	"plan_swap": "Swap start and destination",
+	"plan_when": "When",
+	"time_now": "Now",
+	"time_depart": "Leave at",
+	"time_arrive": "Arrive by",
+	"time_date": "Date",
+	"time_time": "Time",
+	"time_today": "Today",
+	"time_tomorrow": "Tomorrow",
+	"when_now": "Leaving now",
+	"when_depart": "Leave at {time}",
+	"when_arrive": "Arrive by {time}",
+	"plan_search": "Search",
+	"plan_need_from": "Choose where you're starting from.",
+	"plan_need_to": "Choose where you want to go.",
+	"plan_same_place": "Start and destination are the same.",
+	"chips_saved": "Saved places",
+	"chips_recent": "Recent",
+	"chip_menu": "Options for {name}",
+	"options_button": "Options",
+	"options_changed": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} option changed",
+				"countPlural=*": "{count} options changed"
+			}
+		}
+	],
+	"options_title": "Trip options",
+	"options_modes": "Means of transport",
+	"mode_regional": "Regional trains",
+	"mode_longDistance": "Long-distance trains (ICE/IC/EC)",
+	"mode_longDistance_hint": "Not valid with the Deutschlandticket",
+	"mode_sbahn": "S-Bahn",
+	"mode_tram": "Light rail (Stadtbahn), U-Bahn, tram",
+	"mode_bus": "Buses",
+	"mode_onDemand": "On-demand (AST, Rufbus, TaxiBus)",
+	"options_maxChanges": "Max changes",
+	"options_maxChanges_any": "Any",
+	"options_changeSpeed": "Change speed",
+	"options_changeSpeed_hint": "More or less time for each change",
+	"speed_slow": "Slow",
+	"speed_normal": "Normal",
+	"speed_fast": "Fast",
+	"options_prefer": "Prefer",
+	"prefer_fastest": "Fastest",
+	"prefer_fewestChanges": "Fewest changes",
+	"prefer_leastWalking": "Least walking",
+	"options_stepFree": "Step-free",
+	"options_stepFree_hint": "Routes for wheelchairs: no stairs, no escalators",
+	"options_reset": "Reset",
+	"options_summary_label": "Active options",
+	"options_summary_modes": "Without {modes}",
+	"options_summary_mode_regional": "regional trains",
+	"options_summary_mode_longDistance": "long-distance trains",
+	"options_summary_mode_sbahn": "S-Bahn",
+	"options_summary_mode_tram": "trams",
+	"options_summary_mode_bus": "buses",
+	"options_summary_mode_onDemand": "on-demand services",
+	"options_summary_maxChanges": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["count", "countPlural"],
+			"match": {
+				"count=0, countPlural=*": "direct connections only",
+				"count=*, countPlural=one": "max {count} change",
+				"count=*, countPlural=*": "max {count} changes"
+			}
+		}
+	],
+	"options_summary_changeSpeed": [
+		{
+			"declarations": ["input speed"],
+			"selectors": ["speed"],
+			"match": {
+				"speed=slow": "slow changes",
+				"speed=fast": "fast changes",
+				"speed=*": "normal changes"
+			}
+		}
+	],
+	"options_summary_prefer": [
+		{
+			"declarations": ["input prefer"],
+			"selectors": ["prefer"],
+			"match": {
+				"prefer=fewestChanges": "fewest changes",
+				"prefer=leastWalking": "least walking",
+				"prefer=*": "fastest"
+			}
+		}
+	],
+	"options_summary_stepFree": "step-free",
+	"duration_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} minute",
+				"countPlural=*": "{count} minutes"
+			}
+		}
+	],
+	"duration_hours": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} hour",
+				"countPlural=*": "{count} hours"
+			}
+		}
+	],
+	"duration_hours_minutes": "{hours} {minutes}",
+	"duration_short_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} min",
+				"countPlural=*": "{count} min"
+			}
+		}
+	],
+	"duration_short_hours": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} h",
+				"countPlural=*": "{count} h"
+			}
+		}
+	],
+	"duration_short_hours_minutes": "{hours} {minutes}",
+	"changes_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["count", "countPlural"],
+			"match": {
+				"count=0, countPlural=*": "direct",
+				"count=*, countPlural=one": "{count} change",
+				"count=*, countPlural=*": "{count} changes"
+			}
+		}
+	],
+	"stops_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} stop",
+				"countPlural=*": "{count} stops"
+			}
+		}
+	],
+	"departures_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} departure",
+				"countPlural=*": "{count} departures"
+			}
+		}
+	],
+	"time_day_offset": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} day later",
+				"countPlural=*": "{count} days later"
+			}
+		}
+	],
+	"time_planned": "planned {time}",
+	"time_expected": "expected {time}",
+	"journey_spoken": "Departs {departure}, arrives {arrival}, {duration}, {changes}",
+	"delay_on_time": "on time",
+	"delay_late_spoken": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} minute late",
+				"countPlural=*": "{count} minutes late"
+			}
+		}
+	],
+	"delay_early_spoken": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} minute early",
+				"countPlural=*": "{count} minutes early"
+			}
+		}
+	],
+	"delay_cancelled": "Cancelled",
+	"delay_cancelled_spoken": "cancelled",
+	"delay_planned": "planned",
+	"delay_planned_spoken": "no live data, planned time",
+	"updated_just_now": "Updated just now",
+	"updated_seconds_ago": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Updated {count} second ago",
+				"countPlural=*": "Updated {count} seconds ago"
+			}
+		}
+	],
+	"updated_minutes_ago": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Updated {count} minute ago",
+				"countPlural=*": "Updated {count} minutes ago"
+			}
+		}
+	],
+	"results_title": "Connections",
+	"results_none": "No connections found.",
+	"results_none_hint": "Try another time or a stop nearby.",
+	"results_none_options": "No connections with these options.",
+	"results_without_options": "Search without options",
+	"results_no_earlier": "No earlier connections.",
+	"results_no_later": "No later connections.",
+	"results_has_notes": "Has notes about disruptions",
+	"results_route": "From {from} to {to}",
+	"results_leave_at": "Leave at {time}",
+	"results_arrive_by": "Arrive by {time}",
+	"results_edit": "Change search",
+	"results_tight_change": "Tight change",
+	"results_added": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} more connection shown",
+				"countPlural=*": "{count} more connections shown"
+			}
+		}
+	],
+	"journey_lines": "Lines: {lines}",
+	"connection_title": "Connection details",
+	"connection_gone": "This connection is no longer in the timetable.",
+	"connection_back": "Back to connections",
+	"connection_steps": "Steps",
+	"leg_towards": "towards {direction}",
+	"leg_line_towards": "{line} towards {direction}",
+	"leg_departs": "Departs {time}, {stop}",
+	"leg_arrives": "Arrives {time}, {stop}",
+	"leg_show_stops": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Show {count} stop",
+				"countPlural=*": "Show {count} stops"
+			}
+		}
+	],
+	"leg_hide_stops": "Hide stops",
+	"walk_step": "Walk {duration} ({distance})",
+	"walk_step_no_distance": "Walk {duration}",
+	"stay_on_board": "Stay on board",
+	"stay_on_board_detail": "Continues as {line} towards {direction}",
+	"change_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} minute to change",
+				"countPlural=*": "{count} minutes to change"
+			}
+		}
+	],
+	"change_tight": "Tight change: you might miss this connection.",
+	"leg_cancelled_note": "This ride is cancelled. Look for another connection.",
+	"platform": "Platform {platform}",
+	"platform_short": "Pl. {platform}",
+	"notes_heading": "Notes",
+	"note_show": "Show details",
+	"note_hide": "Hide details",
+	"note_link": "More information",
+	"data_in_german": "Notes are shown in German, as published.",
+	"share": "Share",
+	"share_title": "Connection {from} → {to}",
+	"copy_link": "Copy link",
+	"link_copied": "Link copied",
+	"copy_failed": "Couldn't copy the link.",
+	"trip_save": "Save trip",
+	"trip_saved": "Trip saved",
+	"connection_save_places": "Also save as places",
+	"save_invalid": "This can't be saved.",
+	"save_name_place": "Name this place",
+	"save_name_place_example": "e.g. Home",
+	"save_place_on_device": "Your location is saved only on this device, under this name.",
+	"departures_here": "Departures here",
+	"map_route": "Map of the route",
+	"map_nearby": "Map of stops near you",
+	"map_loading": "Loading map…",
+	"map_unavailable": "The map couldn't be loaded.",
+	"map_start": "Start",
+	"map_destination": "Destination",
+	"map_change": "Change",
+	"map_you": "You are here",
+	"map_gesture_touch": "Use two fingers to move the map",
+	"map_gesture_ctrl": "Use Ctrl + scroll to zoom the map",
+	"map_gesture_cmd": "Use ⌘ + scroll to zoom the map",
+	"departures_pick": "Choose a stop",
+	"departures_saved_stops": "Saved stops",
+	"departures_none": "No departures found.",
+	"departures_none_filtered": "No departures match the filter.",
+	"loading_departures": "Loading departures…",
+	"filter_label": "Filter",
+	"filter_all": "All",
+	"filter_lines": "Lines",
+	"filter_platforms": "Platforms",
+	"col_line": "Line",
+	"col_direction": "Direction",
+	"col_platform": "Platform",
+	"stop_save": "Save stop",
+	"stop_saved": "Stop saved",
+	"stop_unsave": "Remove from saved",
+	"ride_your_stop": "Your stop",
+	"ride_stops": "Stops",
+	"ride_passed": "passed",
+	"ride_gone": "This ride is no longer in the timetable.",
+	"nearby_list": "Stops nearby",
+	"nearby_none": "No stops found nearby.",
+	"nearby_distance": "{distance} · {duration} on foot",
+	"nearby_next": "Next departures",
+	"nearby_no_departures": "No departures soon.",
+	"saved_places": "Places",
+	"saved_recent": "Recent places",
+	"saved_stops": "Stops",
+	"saved_trips": "Trips",
+	"saved_settings": "Settings",
+	"saved_empty_places": "No saved places yet. Save one from the search field.",
+	"saved_empty_recent": "Places you search for appear here.",
+	"saved_empty_stops": "No saved stops yet. Save one from its departures board.",
+	"saved_empty_trips": "No saved trips yet. Save one from a connection.",
+	"saved_name": "Name",
+	"saved_delete_confirm": "Delete “{name}”?",
+	"saved_full": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "This list is full ({count} entry). Remove one to add another.",
+				"countPlural=*": "This list is full ({count} entries). Remove one to add another."
+			}
+		}
+	],
+	"saved_backup": "Backup",
+	"saved_export": "Export to a file",
+	"saved_export_hint": "Downloads your saved places, stops, trips and settings as a file. The file stays on your device.",
+	"saved_import": "Import from a file",
+	"saved_import_hint": "Restores a file you exported. It replaces everything saved on this device.",
+	"import_confirm": "Replace everything saved on this device with the file?",
+	"import_done": "Imported.",
+	"import_invalid": "This file isn't a backup from this app. Nothing was changed.",
+	"import_version": "This backup is from another version of the app and can't be read. Nothing was changed.",
+	"import_unreadable": "The file couldn't be read. Nothing was changed.",
+	"storage_unavailable": "Your browser isn't letting this app save anything (private mode or full storage). What you save is lost when you close the page.",
+	"disruptions_intro": "Current notes for the lines you've looked at recently.",
+	"disruptions_search": "Search for a line",
+	"disruptions_search_placeholder": "e.g. RE 6 or 25",
+	"disruptions_loading": "Loading disruptions…",
+	"disruptions_none": "No current disruptions on your lines.",
+	"disruptions_no_lines": "Lines you look at in departures and connections show up here. Or search for a line.",
+	"disruptions_no_match": "No disruptions for “{query}”.",
+	"disruptions_valid": "Valid {from} – {to}",
+	"disruptions_valid_from": "From {from}",
+	"disruptions_valid_until": "Until {to}",
+	"disruptions_lines": "Lines: {lines}",
+	"about_intro": "A free, independent journey planner for buses and trains in North Rhine-Westphalia (NRW), with live times.",
+	"about_unofficial": "This app is not affiliated with any transport company.",
+	"about_credit": "Timetable data: westfalenfahrplan.de (NWL). All information without guarantee.",
+	"about_map_credit": "Map: © OpenStreetMap contributors, Protomaps. Map fonts: Noto Sans (SIL Open Font License). Map icons: Tangram icons by Mapzen (MIT licence).",
+	"privacy_heading": "Your privacy",
+	"privacy_no_tracking": "No accounts, no analytics, no ads. The app itself sets no cookies.",
+	"privacy_local": "On this device the app stores, in your browser's localStorage (key fahrplan:v1), your settings and language, saved places, stops and trips, and your recent places and lines. This data never leaves the device. You can erase it with “Delete all my data” below, or by clearing this site's data in your browser.",
+	"privacy_cache": "A service worker keeps a copy of the app's own files (code, icons, texts) so the app also opens offline. It contains no personal data.",
+	"privacy_location": "Your location is used only when you tap 📍, only to find stops near you. It is sent only to westfalenfahrplan.de (as a coordinate in the stop search) and is not stored unless you save the place.",
+	"privacy_leaves_heading": "What leaves your device, and to whom",
+	"privacy_timetable": "Timetable questions (what you search for, stop IDs, a coordinate when you use your location, times and options) go directly from your browser to westfalenfahrplan.de (Nahverkehr Westfalen-Lippe). Its operator sees your IP address, your browser type and these requests, and its own privacy policy applies. We never see these requests.",
+	"privacy_tiles": "Map tiles come from a server of our own (reached through Cloudflare), so no map company sees where you look. A tile address contains the map area you view, so Cloudflare sees that area together with your IP address. The tile server itself keeps no access logs, and Cloudflare caches tiles for up to 7 days.",
+	"privacy_hosting": "Cloudflare delivers this site and the map tiles. Like any host, for every request it processes your IP address, the address requested (without the part after #), your browser type, the time and connection details (TLS), and may keep security logs for a limited time. If a connection fails, browsers may also send Cloudflare an error report. The app loads no analytics script. Cloudflare is certified under the EU-US Data Privacy Framework; see cloudflare.com/privacypolicy.",
+	"privacy_links": "Links don't leak: places are kept in the part of a link after the #, which browsers never send to servers, and the app sends no referrer to other sites.",
+	"privacy_csp": "The app can talk only to our own addresses and westfalenfahrplan.de. Your browser enforces this.",
+	"privacy_cookies": "The app sets no cookies, but Cloudflare may set its own security cookies: its bot protection (Bot Fight Mode) may set a cookie such as cf_clearance or __cf_bm, and a security check, if Cloudflare shows you one, sets cf_clearance (valid about 30 minutes). They only protect the site; they are not used for ads or for tracking you across sites. Whether your browser gets one is decided by Cloudflare.",
+	"notice_label": "Storage notice",
+	"notice_text": "This app saves your settings and saved places only on this device and never sends them anywhere. It sets no cookies; Cloudflare, which delivers the site, may set a security cookie.",
+	"notice_ok": "OK",
+	"notice_more": "Privacy",
+	"contact_heading": "Contact",
+	"about_contact": "Questions, ideas or a mistake you spotted? Write to {CONTACT_EMAIL}.",
+	"about_translation_feedback": "Found a translation mistake? Tell us at the address above.",
+	"delete_heading": "Delete your data",
+	"delete_text": "Removes all saved places, stops, trips, recent searches and settings from this device.",
+	"delete_button": "Delete all my data",
+	"delete_confirm": "Delete everything saved on this device? This can't be undone.",
+	"delete_done": "All data on this device has been deleted.",
+	"error_no_answer": "The journey planner didn't answer. Try again.",
+	"error_retry": "Try again",
+	"error_offline": "You're offline. Timetables need an internet connection.",
+	"offline_badge": "Offline",
+	"error_generic": "Something went wrong. Try again.",
+	"error_bad_link": "This link is incomplete or broken.",
+	"error_not_found": "This page doesn't exist.",
+	"error_go_plan": "Go to Plan",
+	"loading_connections": "Looking for connections…",
+	"offline_notice": "You're offline. The app still opens, but timetable data needs the internet."
+}

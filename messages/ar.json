@@ -1,0 +1,547 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"app_name": "Fahrplan",
+	"app_tagline": "مواعيد الحافلات والقطارات في NRW",
+	"nav_label": "التنقل الرئيسي",
+	"nav_plan": "تخطيط",
+	"nav_departures": "المغادرات",
+	"nav_nearby": "بالقرب مني",
+	"nav_saved": "المحفوظات",
+	"nav_disruptions": "الاضطرابات",
+	"nav_about": "حول التطبيق والخصوصية",
+	"nav_back": "رجوع",
+	"nav_skip": "تخطَّ إلى المحتوى",
+	"action_close": "إغلاق",
+	"action_cancel": "إلغاء",
+	"action_save": "حفظ",
+	"action_delete": "حذف",
+	"action_done": "تم",
+	"action_rename": "إعادة تسمية",
+	"action_remove": "إزالة",
+	"action_move_up": "نقل لأعلى",
+	"action_move_down": "نقل لأسفل",
+	"action_refresh": "تحديث",
+	"list_earlier": "رحلات أبكر",
+	"list_later": "رحلات لاحقة",
+	"loading": "جارٍ التحميل…",
+	"language_label": "اللغة",
+	"place_from": "من",
+	"place_to": "إلى",
+	"place_placeholder": "محطة أو عنوان أو مكان",
+	"place_clear": "مسح",
+	"place_suggestions": "اقتراحات",
+	"place_searching": "جارٍ البحث…",
+	"place_nothing_found": "لم يُعثر على نتائج لـ «{query}».",
+	"place_kind_stop": "محطة",
+	"place_kind_address": "عنوان",
+	"place_kind_poi": "معلم",
+	"place_kind_street": "شارع",
+	"place_kind_coord": "موقع",
+	"place_kind_other": "مكان",
+	"place_my_location": "موقعي",
+	"place_use_location": "استخدم موقعي",
+	"place_save": "احفظ المكان",
+	"place_saved": "تم حفظ المكان",
+	"geo_locating": "جارٍ تحديد موقعك…",
+	"geo_denied": "الوصول إلى الموقع محظور. اسمح به من إعدادات المتصفح، أو ابحث عن مكان بدلًا من ذلك.",
+	"geo_unavailable": "تعذّر تحديد موقعك. حاول مرة أخرى أو ابحث عن مكان.",
+	"geo_timeout": "استغرق تحديد موقعك وقتًا طويلًا. حاول مرة أخرى.",
+	"geo_explain": "لعرض المحطات القريبة منك، يطلب التطبيق موقعك من المتصفح مرة واحدة. يُستخدم الموقع لهذا البحث فقط ولا يُحفظ.",
+	"geo_allow": "اعرض المحطات القريبة مني",
+	"geo_search_instead": "ابحث عن محطة بدلًا من ذلك",
+	"plan_title": "خطط رحلتك",
+	"plan_swap": "بدّل نقطة البداية والوجهة",
+	"plan_when": "متى",
+	"time_now": "الآن",
+	"time_depart": "مغادرة",
+	"time_arrive": "وصول",
+	"time_date": "التاريخ",
+	"time_time": "الوقت",
+	"time_today": "اليوم",
+	"time_tomorrow": "غدًا",
+	"when_now": "المغادرة الآن",
+	"when_depart": "المغادرة {time}",
+	"when_arrive": "الوصول قبل {time}",
+	"plan_search": "ابحث",
+	"plan_need_from": "اختر نقطة الانطلاق.",
+	"plan_need_to": "اختر وجهتك.",
+	"plan_same_place": "نقطة البداية والوجهة متطابقتان.",
+	"chips_saved": "الأماكن المحفوظة",
+	"chips_recent": "الأخيرة",
+	"chip_menu": "خيارات لـ {name}",
+	"options_button": "الخيارات",
+	"options_changed": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "لم يُغيَّر أي خيار",
+				"countPlural=one": "تم تغيير خيار واحد",
+				"countPlural=two": "تم تغيير خيارين",
+				"countPlural=few": "تم تغيير {count} خيارات",
+				"countPlural=many": "تم تغيير {count} خيارًا",
+				"countPlural=*": "تم تغيير {count} خيار"
+			}
+		}
+	],
+	"options_title": "خيارات الرحلة",
+	"options_modes": "وسائل النقل",
+	"mode_regional": "القطارات الإقليمية",
+	"mode_longDistance": "قطارات المسافات الطويلة (ICE/IC/EC)",
+	"mode_longDistance_hint": "لا تسري عليها تذكرة Deutschlandticket",
+	"mode_sbahn": "S-Bahn (قطار الضواحي)",
+	"mode_tram": "الترام السريع (Stadtbahn) والمترو والترام",
+	"mode_bus": "الحافلات",
+	"mode_onDemand": "النقل عند الطلب (AST، Rufbus، TaxiBus)",
+	"options_maxChanges": "أقصى عدد للتبديلات",
+	"options_maxChanges_any": "أي عدد",
+	"options_changeSpeed": "سرعة التبديل",
+	"options_changeSpeed_hint": "وقت أطول أو أقصر لكل تبديل",
+	"speed_slow": "بطيء",
+	"speed_normal": "عادي",
+	"speed_fast": "سريع",
+	"options_prefer": "الأفضلية",
+	"prefer_fastest": "الأسرع",
+	"prefer_fewestChanges": "أقل تبديلات",
+	"prefer_leastWalking": "أقل مشي",
+	"options_stepFree": "بدون درج",
+	"options_stepFree_hint": "مسارات مناسبة للكراسي المتحركة: بلا درج ولا سلالم متحركة",
+	"options_reset": "إعادة الضبط",
+	"options_summary_label": "الخيارات المفعّلة",
+	"options_summary_modes": "بدون {modes}",
+	"options_summary_mode_regional": "قطارات إقليمية",
+	"options_summary_mode_longDistance": "قطارات المسافات الطويلة",
+	"options_summary_mode_sbahn": "S-Bahn",
+	"options_summary_mode_tram": "ترام",
+	"options_summary_mode_bus": "حافلات",
+	"options_summary_mode_onDemand": "نقل عند الطلب",
+	"options_summary_maxChanges": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["count", "countPlural"],
+			"match": {
+				"count=0, countPlural=*": "رحلات مباشرة فقط",
+				"count=*, countPlural=zero": "رحلات مباشرة فقط",
+				"count=*, countPlural=one": "تبديل واحد كحد أقصى",
+				"count=*, countPlural=two": "تبديلان كحد أقصى",
+				"count=*, countPlural=few": "{count} تبديلات كحد أقصى",
+				"count=*, countPlural=many": "{count} تبديلًا كحد أقصى",
+				"count=*, countPlural=*": "{count} تبديل كحد أقصى"
+			}
+		}
+	],
+	"options_summary_changeSpeed": [
+		{
+			"declarations": ["input speed"],
+			"selectors": ["speed"],
+			"match": {
+				"speed=slow": "تبديل بطيء",
+				"speed=fast": "تبديل سريع",
+				"speed=*": "تبديل عادي"
+			}
+		}
+	],
+	"options_summary_prefer": [
+		{
+			"declarations": ["input prefer"],
+			"selectors": ["prefer"],
+			"match": {
+				"prefer=fewestChanges": "أقل عدد من التبديلات",
+				"prefer=leastWalking": "أقل مشي",
+				"prefer=*": "الأسرع"
+			}
+		}
+	],
+	"options_summary_stepFree": "بدون درج",
+	"duration_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "{count} دقيقة",
+				"countPlural=one": "دقيقة واحدة",
+				"countPlural=two": "دقيقتان",
+				"countPlural=few": "{count} دقائق",
+				"countPlural=many": "{count} دقيقة",
+				"countPlural=*": "{count} دقيقة"
+			}
+		}
+	],
+	"duration_hours": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "{count} ساعة",
+				"countPlural=one": "ساعة واحدة",
+				"countPlural=two": "ساعتان",
+				"countPlural=few": "{count} ساعات",
+				"countPlural=many": "{count} ساعة",
+				"countPlural=*": "{count} ساعة"
+			}
+		}
+	],
+	"duration_hours_minutes": "{hours} و{minutes}",
+	"duration_short_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "{count} دقيقة",
+				"countPlural=one": "دقيقة واحدة",
+				"countPlural=two": "دقيقتان",
+				"countPlural=few": "{count} دقائق",
+				"countPlural=many": "{count} دقيقة",
+				"countPlural=*": "{count} دقيقة"
+			}
+		}
+	],
+	"duration_short_hours": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "{count} ساعة",
+				"countPlural=one": "ساعة واحدة",
+				"countPlural=two": "ساعتان",
+				"countPlural=few": "{count} ساعات",
+				"countPlural=many": "{count} ساعة",
+				"countPlural=*": "{count} ساعة"
+			}
+		}
+	],
+	"duration_short_hours_minutes": "{hours} و{minutes}",
+	"changes_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["count", "countPlural"],
+			"match": {
+				"count=0, countPlural=*": "مباشر",
+				"count=*, countPlural=zero": "مباشر",
+				"count=*, countPlural=one": "تبديل واحد",
+				"count=*, countPlural=two": "تبديلان",
+				"count=*, countPlural=few": "{count} تبديلات",
+				"count=*, countPlural=many": "{count} تبديلًا",
+				"count=*, countPlural=*": "{count} تبديل"
+			}
+		}
+	],
+	"stops_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "لا محطات",
+				"countPlural=one": "محطة واحدة",
+				"countPlural=two": "محطتان",
+				"countPlural=few": "{count} محطات",
+				"countPlural=many": "{count} محطة",
+				"countPlural=*": "{count} محطة"
+			}
+		}
+	],
+	"departures_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "لا مغادرات",
+				"countPlural=one": "مغادرة واحدة",
+				"countPlural=two": "مغادرتان",
+				"countPlural=few": "{count} مغادرات",
+				"countPlural=many": "{count} مغادرة",
+				"countPlural=*": "{count} مغادرة"
+			}
+		}
+	],
+	"time_day_offset": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "في اليوم نفسه",
+				"countPlural=one": "بعد يوم واحد",
+				"countPlural=two": "بعد يومين",
+				"countPlural=few": "بعد {count} أيام",
+				"countPlural=many": "بعد {count} يومًا",
+				"countPlural=*": "بعد {count} يوم"
+			}
+		}
+	],
+	"time_planned": "الموعد المقرر {time}",
+	"time_expected": "المتوقع {time}",
+	"journey_spoken": "المغادرة {departure}، الوصول {arrival}، {duration}، {changes}",
+	"delay_on_time": "في الموعد",
+	"delay_late_spoken": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "بلا تأخير",
+				"countPlural=one": "تأخير دقيقة واحدة",
+				"countPlural=two": "تأخير دقيقتين",
+				"countPlural=few": "تأخير {count} دقائق",
+				"countPlural=many": "تأخير {count} دقيقة",
+				"countPlural=*": "تأخير {count} دقيقة"
+			}
+		}
+	],
+	"delay_early_spoken": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "في الموعد",
+				"countPlural=one": "أبكر بدقيقة واحدة",
+				"countPlural=two": "أبكر بدقيقتين",
+				"countPlural=few": "أبكر بـ{count} دقائق",
+				"countPlural=many": "أبكر بـ{count} دقيقة",
+				"countPlural=*": "أبكر بـ{count} دقيقة"
+			}
+		}
+	],
+	"delay_cancelled": "ملغى",
+	"delay_cancelled_spoken": "ملغى",
+	"delay_planned": "حسب الجدول",
+	"delay_planned_spoken": "لا توجد بيانات مباشرة، الوقت حسب الجدول",
+	"updated_just_now": "تم التحديث للتو",
+	"updated_seconds_ago": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "تم التحديث الآن",
+				"countPlural=one": "تم التحديث قبل ثانية واحدة",
+				"countPlural=two": "تم التحديث قبل ثانيتين",
+				"countPlural=few": "تم التحديث قبل {count} ثوانٍ",
+				"countPlural=many": "تم التحديث قبل {count} ثانية",
+				"countPlural=*": "تم التحديث قبل {count} ثانية"
+			}
+		}
+	],
+	"updated_minutes_ago": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "تم التحديث الآن",
+				"countPlural=one": "تم التحديث قبل دقيقة واحدة",
+				"countPlural=two": "تم التحديث قبل دقيقتين",
+				"countPlural=few": "تم التحديث قبل {count} دقائق",
+				"countPlural=many": "تم التحديث قبل {count} دقيقة",
+				"countPlural=*": "تم التحديث قبل {count} دقيقة"
+			}
+		}
+	],
+	"results_title": "الرحلات",
+	"results_none": "لم يُعثر على رحلات.",
+	"results_none_hint": "جرّب وقتًا آخر أو محطة قريبة.",
+	"results_none_options": "لا توجد رحلات بهذه الخيارات.",
+	"results_without_options": "ابحث بدون خيارات",
+	"results_no_earlier": "لا توجد رحلات أبكر.",
+	"results_no_later": "لا توجد رحلات لاحقة.",
+	"results_has_notes": "توجد ملاحظات عن اضطرابات",
+	"results_route": "من {from} إلى {to}",
+	"results_leave_at": "المغادرة {time}",
+	"results_arrive_by": "الوصول قبل {time}",
+	"results_edit": "تعديل البحث",
+	"results_tight_change": "تبديل ضيق",
+	"results_added": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "لا رحلات إضافية",
+				"countPlural=one": "عُرضت رحلة إضافية واحدة",
+				"countPlural=two": "عُرضت رحلتان إضافيتان",
+				"countPlural=few": "عُرضت {count} رحلات إضافية",
+				"countPlural=many": "عُرضت {count} رحلة إضافية",
+				"countPlural=*": "عُرضت {count} رحلة إضافية"
+			}
+		}
+	],
+	"journey_lines": "الخطوط: {lines}",
+	"connection_title": "تفاصيل الرحلة",
+	"connection_gone": "لم تعد هذه الرحلة موجودة في الجدول.",
+	"connection_back": "العودة إلى الرحلات",
+	"connection_steps": "مراحل الرحلة",
+	"leg_towards": "باتجاه {direction}",
+	"leg_line_towards": "{line} باتجاه {direction}",
+	"leg_departs": "المغادرة {time}، {stop}",
+	"leg_arrives": "الوصول {time}، {stop}",
+	"leg_show_stops": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "إظهار {count} محطة",
+				"countPlural=one": "إظهار محطة واحدة",
+				"countPlural=two": "إظهار محطتين",
+				"countPlural=few": "إظهار {count} محطات",
+				"countPlural=many": "إظهار {count} محطة",
+				"countPlural=*": "إظهار {count} محطة"
+			}
+		}
+	],
+	"leg_hide_stops": "إخفاء المحطات",
+	"walk_step": "مشيًا: {duration} ({distance})",
+	"walk_step_no_distance": "مشيًا: {duration}",
+	"stay_on_board": "ابقَ في المركبة",
+	"stay_on_board_detail": "تواصل الرحلة بوصفها {line} باتجاه {direction}",
+	"change_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "{count} دقيقة للتبديل",
+				"countPlural=one": "دقيقة واحدة للتبديل",
+				"countPlural=two": "دقيقتان للتبديل",
+				"countPlural=few": "{count} دقائق للتبديل",
+				"countPlural=many": "{count} دقيقة للتبديل",
+				"countPlural=*": "{count} دقيقة للتبديل"
+			}
+		}
+	],
+	"change_tight": "وقت التبديل ضيق: قد تفوتك هذه الرحلة.",
+	"leg_cancelled_note": "أُلغيت هذه الرحلة. ابحث عن وصلة أخرى.",
+	"platform": "الرصيف {platform}",
+	"platform_short": "رصيف {platform}",
+	"notes_heading": "ملاحظات",
+	"note_show": "عرض التفاصيل",
+	"note_hide": "إخفاء التفاصيل",
+	"note_link": "مزيد من المعلومات",
+	"data_in_german": "تُعرض الملاحظات بالألمانية كما نُشرت.",
+	"share": "مشاركة",
+	"share_title": "رحلة من {from} إلى {to}",
+	"copy_link": "نسخ الرابط",
+	"link_copied": "تم نسخ الرابط",
+	"copy_failed": "تعذّر نسخ الرابط.",
+	"trip_save": "احفظ الرحلة",
+	"trip_saved": "تم حفظ الرحلة",
+	"connection_save_places": "احفظها أيضًا كأماكن",
+	"save_invalid": "تعذّر الحفظ.",
+	"save_name_place": "سمِّ هذا المكان",
+	"save_name_place_example": "مثلًا: المنزل",
+	"save_place_on_device": "يُحفَظ موقعك على هذا الجهاز فقط، بهذا الاسم.",
+	"departures_here": "المغادرات من هنا",
+	"map_route": "خريطة المسار",
+	"map_nearby": "خريطة المحطات القريبة منك",
+	"map_loading": "جارٍ تحميل الخريطة…",
+	"map_unavailable": "تعذّر تحميل الخريطة.",
+	"map_start": "البداية",
+	"map_destination": "الوجهة",
+	"map_change": "تبديل",
+	"map_you": "أنت هنا",
+	"map_gesture_touch": "استخدم إصبعين لتحريك الخريطة",
+	"map_gesture_ctrl": "استخدم Ctrl مع التمرير لتكبير الخريطة",
+	"map_gesture_cmd": "استخدم ⌘ مع التمرير لتكبير الخريطة",
+	"departures_pick": "اختر محطة",
+	"departures_saved_stops": "المحطات المحفوظة",
+	"departures_none": "لم يُعثر على مغادرات.",
+	"departures_none_filtered": "لا توجد مغادرات تطابق عامل التصفية.",
+	"loading_departures": "جارٍ تحميل المغادرات…",
+	"filter_label": "تصفية",
+	"filter_all": "الكل",
+	"filter_lines": "الخطوط",
+	"filter_platforms": "الأرصفة",
+	"col_line": "الخط",
+	"col_direction": "الاتجاه",
+	"col_platform": "الرصيف",
+	"stop_save": "احفظ المحطة",
+	"stop_saved": "تم حفظ المحطة",
+	"stop_unsave": "إزالة من المحفوظات",
+	"ride_your_stop": "محطتك",
+	"ride_stops": "المحطات",
+	"ride_passed": "تم تجاوزها",
+	"ride_gone": "لم تعد هذه الرحلة متاحة في الجدول.",
+	"nearby_list": "المحطات القريبة",
+	"nearby_none": "لم يُعثر على محطات قريبة.",
+	"nearby_distance": "{distance} · {duration} سيرًا",
+	"nearby_next": "المغادرات التالية",
+	"nearby_no_departures": "لا مغادرات قريبًا.",
+	"saved_places": "الأماكن",
+	"saved_recent": "الأماكن الأخيرة",
+	"saved_stops": "المحطات",
+	"saved_trips": "الرحلات",
+	"saved_settings": "الإعدادات",
+	"saved_empty_places": "لا توجد أماكن محفوظة بعد. احفظ مكانًا من حقل البحث.",
+	"saved_empty_recent": "تظهر هنا الأماكن التي تبحث عنها.",
+	"saved_empty_stops": "لا توجد محطات محفوظة بعد. احفظ محطة من لوحة مغادراتها.",
+	"saved_empty_trips": "لا توجد رحلات محفوظة بعد. احفظ رحلة من صفحة تفاصيلها.",
+	"saved_name": "الاسم",
+	"saved_delete_confirm": "حذف «{name}»؟",
+	"saved_full": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=zero": "هذه القائمة ممتلئة. أزِل عنصرًا لإضافة آخر.",
+				"countPlural=one": "هذه القائمة ممتلئة (عنصر واحد). أزِل عنصرًا لإضافة آخر.",
+				"countPlural=two": "هذه القائمة ممتلئة (عنصران). أزِل عنصرًا لإضافة آخر.",
+				"countPlural=few": "هذه القائمة ممتلئة ({count} عناصر). أزِل عنصرًا لإضافة آخر.",
+				"countPlural=many": "هذه القائمة ممتلئة ({count} عنصرًا). أزِل عنصرًا لإضافة آخر.",
+				"countPlural=*": "هذه القائمة ممتلئة ({count} عنصر). أزِل عنصرًا لإضافة آخر."
+			}
+		}
+	],
+	"saved_backup": "النسخ الاحتياطي",
+	"saved_export": "تصدير إلى ملف",
+	"saved_export_hint": "يُنزّل أماكنك ومحطاتك ورحلاتك المحفوظة وإعداداتك في ملف. يبقى الملف على جهازك.",
+	"saved_import": "استيراد من ملف",
+	"saved_import_hint": "يستعيد ملفًا صدّرته سابقًا، ويحلّ محلّ كل ما هو محفوظ على هذا الجهاز.",
+	"import_confirm": "هل تريد استبدال كل ما هو محفوظ على هذا الجهاز بمحتوى الملف؟",
+	"import_done": "تم الاستيراد.",
+	"import_invalid": "هذا الملف ليس نسخة احتياطية من هذا التطبيق. لم يتغير شيء.",
+	"import_version": "هذه النسخة الاحتياطية من إصدار آخر من التطبيق ولا يمكن قراءتها. لم يتغير شيء.",
+	"import_unreadable": "تعذّرت قراءة الملف. لم يتغير شيء.",
+	"storage_unavailable": "لا يسمح متصفحك لهذا التطبيق بحفظ أي شيء (وضع التصفح الخاص أو امتلاء التخزين). ما تحفظه سيضيع عند إغلاق الصفحة.",
+	"disruptions_intro": "ملاحظات حالية عن الخطوط التي اطّلعت عليها مؤخرًا.",
+	"disruptions_search": "ابحث عن خط",
+	"disruptions_search_placeholder": "مثال: RE 6 أو 25",
+	"disruptions_loading": "جارٍ تحميل الاضطرابات…",
+	"disruptions_none": "لا توجد اضطرابات حالية على خطوطك.",
+	"disruptions_no_lines": "تظهر هنا الخطوط التي تطّلع عليها في المغادرات والرحلات. أو ابحث عن خط.",
+	"disruptions_no_match": "لا توجد اضطرابات لـ «{query}».",
+	"disruptions_valid": "سارٍ من {from} إلى {to}",
+	"disruptions_valid_from": "اعتبارًا من {from}",
+	"disruptions_valid_until": "حتى {to}",
+	"disruptions_lines": "الخطوط: {lines}",
+	"about_intro": "مخطِّط رحلات مجاني ومستقل للحافلات والقطارات في ولاية شمال الراين وستفاليا (NRW)، مع مواعيد مباشرة.",
+	"about_unofficial": "هذا التطبيق لا يرتبط بأي شركة نقل.",
+	"about_credit": "بيانات الجداول: westfalenfahrplan.de (NWL). جميع المعلومات دون ضمان.",
+	"about_map_credit": "الخريطة: © المساهمون في OpenStreetMap و‏Protomaps. خط الخريطة: Noto Sans (رخصة SIL Open Font License). رموز الخريطة: أيقونات Tangram من Mapzen (رخصة MIT).",
+	"privacy_heading": "خصوصيتك",
+	"privacy_no_tracking": "لا حسابات ولا تحليلات ولا إعلانات. والتطبيق نفسه لا يضع أي ملفات تعريف ارتباط.",
+	"privacy_local": "يحفظ التطبيق على هذا الجهاز، في localStorage الخاص بمتصفحك (المفتاح fahrplan:v1)، إعداداتك ولغتك والأماكن والمحطات والرحلات المحفوظة وأحدث الأماكن والخطوط. لا تغادر هذه البيانات الجهاز أبدًا. يمكنك حذفها بزر «احذف كل بياناتي» أدناه أو بمسح بيانات هذا الموقع من المتصفح.",
+	"privacy_cache": "يحتفظ عامل الخدمة (service worker) بنسخة من ملفات التطبيق نفسه (الشيفرة والأيقونات والنصوص) ليعمل التطبيق دون اتصال أيضًا. ولا تحتوي على بيانات شخصية.",
+	"privacy_location": "لا يُستخدم موقعك إلا عند الضغط على 📍، ولا يُستخدم إلا للعثور على المحطات القريبة منك. يُرسل فقط إلى westfalenfahrplan.de (كإحداثية في البحث عن المحطات) ولا يُحفظ ما لم تحفظ المكان بنفسك.",
+	"privacy_leaves_heading": "ما الذي يغادر جهازك، وإلى من",
+	"privacy_timetable": "تنتقل أسئلة الجداول (نص بحثك ومعرّفات المحطات وإحداثية عند استخدام موقعك والأوقات والخيارات) مباشرة من متصفحك إلى westfalenfahrplan.de (Nahverkehr Westfalen-Lippe). يرى مشغّله عنوان IP الخاص بك ونوع متصفحك وهذه الطلبات، وتسري سياسة الخصوصية الخاصة به. نحن لا نرى هذه الطلبات إطلاقًا.",
+	"privacy_tiles": "تأتي بلاطات الخريطة من خادم خاص بنا (عبر Cloudflare)، فلا ترى أي شركة خرائط أين تنظر. يتضمن عنوان البلاطة منطقة الخريطة التي تعرضها، لذلك ترى Cloudflare هذه المنطقة مع عنوان IP الخاص بك. خادم البلاطات نفسه لا يحتفظ بسجلات وصول، وتخزّن Cloudflare البلاطات مؤقتًا حتى 7 أيام.",
+	"privacy_hosting": "تقدّم Cloudflare هذا الموقع وبلاطات الخريطة. وكأي مضيف، تعالج في كل طلب عنوان IP الخاص بك والعنوان المطلوب (دون الجزء الذي يلي #) ونوع متصفحك ووقت الطلب وبيانات الاتصال (TLS)، وقد تحتفظ بسجلات أمنية لمدة محدودة. وعند فشل الاتصال قد ترسل المتصفحات تقرير خطأ إلى Cloudflare. لا يحمّل التطبيق أي نص برمجي للتحليلات. Cloudflare معتمدة ضمن إطار خصوصية البيانات بين الاتحاد الأوروبي والولايات المتحدة؛ راجع cloudflare.com/privacypolicy.",
+	"privacy_links": "الروابط لا تكشف شيئًا: تُحفظ الأماكن في جزء الرابط الذي يلي علامة #، ولا ترسله المتصفحات إلى الخوادم أبدًا، ولا يرسل التطبيق عنوان الإحالة (referrer) إلى المواقع الأخرى.",
+	"privacy_csp": "لا يستطيع التطبيق الاتصال إلا بعناويننا الخاصة وبـ westfalenfahrplan.de، ويفرض متصفحك ذلك.",
+	"privacy_cookies": "لا يضع التطبيق أي ملفات تعريف ارتباط، لكن قد تضع Cloudflare ملفات أمان خاصة بها: فحماية البوتات (Bot Fight Mode) قد تضع ملفًا مثل cf_clearance أو __cf_bm، وفحص الأمان، إن عرضته Cloudflare عليك، يضع cf_clearance (صالح نحو 30 دقيقة). هذه الملفات تحمي الموقع فقط، ولا تُستخدم للإعلانات ولا لتتبعك بين المواقع. وتقرر Cloudflare ما إذا كان متصفحك سيحصل على واحد منها.",
+	"notice_label": "إشعار التخزين",
+	"notice_text": "يحفظ هذا التطبيق إعداداتك وأماكنك المحفوظة على هذا الجهاز فقط ولا يرسلها إلى أي جهة. لا يضع ملفات تعريف ارتباط؛ وقد تضع Cloudflare، التي تقدّم الموقع، ملف أمان.",
+	"notice_ok": "حسنًا",
+	"notice_more": "الخصوصية",
+	"contact_heading": "التواصل",
+	"about_contact": "لديك سؤال أو فكرة أو لاحظت خطأً؟ راسلنا على {CONTACT_EMAIL}.",
+	"about_translation_feedback": "وجدت خطأً في الترجمة؟ راسلنا على العنوان أعلاه.",
+	"delete_heading": "احذف بياناتك",
+	"delete_text": "يزيل كل الأماكن والمحطات والرحلات المحفوظة وعمليات البحث الأخيرة والإعدادات من هذا الجهاز.",
+	"delete_button": "احذف كل بياناتي",
+	"delete_confirm": "هل تريد حذف كل ما هو محفوظ على هذا الجهاز؟ لا يمكن التراجع عن ذلك.",
+	"delete_done": "تم حذف كل البيانات على هذا الجهاز.",
+	"error_no_answer": "لم تستجب خدمة الجداول. حاول مرة أخرى.",
+	"error_retry": "إعادة المحاولة",
+	"error_offline": "أنت غير متصل بالإنترنت. تحتاج الجداول إلى اتصال بالإنترنت.",
+	"offline_badge": "غير متصل",
+	"error_generic": "حدث خطأ ما. حاول مرة أخرى.",
+	"error_bad_link": "هذا الرابط ناقص أو معطوب.",
+	"error_not_found": "هذه الصفحة غير موجودة.",
+	"error_go_plan": "الانتقال إلى التخطيط",
+	"loading_connections": "جارٍ البحث عن رحلات…",
+	"offline_notice": "أنت غير متصل بالإنترنت. لا يزال التطبيق يفتح، لكن بيانات الجداول تحتاج إلى الإنترنت."
+}

@@ -1,0 +1,475 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"app_name": "Fahrplan",
+	"app_tagline": "Δρομολόγια λεωφορείων και τρένων για τη ΒΡΒ",
+	"nav_label": "Κύρια πλοήγηση",
+	"nav_plan": "Σχεδιασμός",
+	"nav_departures": "Αναχωρήσεις",
+	"nav_nearby": "Κοντά μου",
+	"nav_saved": "Αποθηκευμένα",
+	"nav_disruptions": "Διαταραχές",
+	"nav_about": "Σχετικά και απόρρητο",
+	"nav_back": "Πίσω",
+	"nav_skip": "Μετάβαση στο περιεχόμενο",
+	"action_close": "Κλείσιμο",
+	"action_cancel": "Ακύρωση",
+	"action_save": "Αποθήκευση",
+	"action_delete": "Διαγραφή",
+	"action_done": "Έτοιμο",
+	"action_rename": "Μετονομασία",
+	"action_remove": "Αφαίρεση",
+	"action_move_up": "Μετακίνηση πάνω",
+	"action_move_down": "Μετακίνηση κάτω",
+	"action_refresh": "Ανανέωση",
+	"list_earlier": "Νωρίτερα",
+	"list_later": "Αργότερα",
+	"loading": "Φόρτωση…",
+	"language_label": "Γλώσσα",
+	"place_from": "Από",
+	"place_to": "Προς",
+	"place_placeholder": "Στάση, διεύθυνση ή μέρος",
+	"place_clear": "Εκκαθάριση",
+	"place_suggestions": "Προτάσεις",
+	"place_searching": "Αναζήτηση…",
+	"place_nothing_found": "Δεν βρέθηκε τίποτα για «{query}».",
+	"place_kind_stop": "Στάση",
+	"place_kind_address": "Διεύθυνση",
+	"place_kind_poi": "Σημείο ενδιαφέροντος",
+	"place_kind_street": "Οδός",
+	"place_kind_coord": "Τοποθεσία",
+	"place_kind_other": "Μέρος",
+	"place_my_location": "Η τοποθεσία μου",
+	"place_use_location": "Χρήση της τοποθεσίας μου",
+	"place_save": "Αποθήκευση μέρους",
+	"place_saved": "Το μέρος αποθηκεύτηκε",
+	"geo_locating": "Εντοπισμός της τοποθεσίας σας…",
+	"geo_denied": "Η πρόσβαση στην τοποθεσία είναι αποκλεισμένη. Επιτρέψτε την στις ρυθμίσεις του προγράμματος περιήγησης ή αναζητήστε ένα μέρος.",
+	"geo_unavailable": "Δεν ήταν δυνατός ο εντοπισμός της τοποθεσίας σας. Δοκιμάστε ξανά ή αναζητήστε ένα μέρος.",
+	"geo_timeout": "Ο εντοπισμός της τοποθεσίας πήρε πολύ ώρα. Δοκιμάστε ξανά.",
+	"geo_explain": "Για να δείξει στάσεις κοντά σας, η εφαρμογή ζητά μία φορά την τοποθεσία από το πρόγραμμα περιήγησης. Χρησιμοποιείται μόνο για αυτή την αναζήτηση και δεν αποθηκεύεται.",
+	"geo_allow": "Εμφάνιση στάσεων κοντά μου",
+	"geo_search_instead": "Αναζήτηση στάσης",
+	"plan_title": "Σχεδιασμός διαδρομής",
+	"plan_swap": "Αντιστροφή αφετηρίας και προορισμού",
+	"plan_when": "Πότε",
+	"time_now": "Τώρα",
+	"time_depart": "Αναχώρηση στις",
+	"time_arrive": "Άφιξη έως",
+	"time_date": "Ημερομηνία",
+	"time_time": "Ώρα",
+	"time_today": "Σήμερα",
+	"time_tomorrow": "Αύριο",
+	"when_now": "Αναχώρηση τώρα",
+	"when_depart": "Αναχώρηση στις {time}",
+	"when_arrive": "Άφιξη έως {time}",
+	"plan_search": "Αναζήτηση",
+	"plan_need_from": "Επιλέξτε από πού ξεκινάτε.",
+	"plan_need_to": "Επιλέξτε πού θέλετε να πάτε.",
+	"plan_same_place": "Η αφετηρία και ο προορισμός είναι ίδια.",
+	"chips_saved": "Αποθηκευμένα μέρη",
+	"chips_recent": "Πρόσφατα",
+	"chip_menu": "Επιλογές για «{name}»",
+	"options_button": "Επιλογές",
+	"options_changed": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Άλλαξε {count} επιλογή",
+				"countPlural=*": "Άλλαξαν {count} επιλογές"
+			}
+		}
+	],
+	"options_title": "Επιλογές διαδρομής",
+	"options_modes": "Μέσα μεταφοράς",
+	"mode_regional": "Περιφερειακά τρένα",
+	"mode_longDistance": "Τρένα μεγάλων αποστάσεων (ICE/IC/EC)",
+	"mode_longDistance_hint": "Δεν ισχύει με το Deutschlandticket",
+	"mode_sbahn": "S-Bahn",
+	"mode_tram": "Ελαφρύ μετρό (Stadtbahn), U-Bahn, τραμ",
+	"mode_bus": "Λεωφορεία",
+	"mode_onDemand": "Κατά παραγγελία (AST, Rufbus, TaxiBus)",
+	"options_maxChanges": "Μέγιστες αλλαγές",
+	"options_maxChanges_any": "Όσες χρειάζονται",
+	"options_changeSpeed": "Ταχύτητα αλλαγής",
+	"options_changeSpeed_hint": "Περισσότερος ή λιγότερος χρόνος για κάθε αλλαγή",
+	"speed_slow": "Αργή",
+	"speed_normal": "Κανονική",
+	"speed_fast": "Γρήγορη",
+	"options_prefer": "Προτίμηση",
+	"prefer_fastest": "Ταχύτερη",
+	"prefer_fewestChanges": "Λιγότερες αλλαγές",
+	"prefer_leastWalking": "Λιγότερο περπάτημα",
+	"options_stepFree": "Χωρίς σκαλιά",
+	"options_stepFree_hint": "Διαδρομές για αναπηρικό αμαξίδιο: χωρίς σκάλες και κυλιόμενες",
+	"options_reset": "Επαναφορά",
+	"options_summary_label": "Ενεργές επιλογές",
+	"options_summary_modes": "Χωρίς {modes}",
+	"options_summary_mode_regional": "περιφερειακά τρένα",
+	"options_summary_mode_longDistance": "τρένα μεγάλων αποστάσεων",
+	"options_summary_mode_sbahn": "S-Bahn",
+	"options_summary_mode_tram": "τραμ",
+	"options_summary_mode_bus": "λεωφορεία",
+	"options_summary_mode_onDemand": "υπηρεσίες κατά παραγγελία",
+	"options_summary_maxChanges": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["count", "countPlural"],
+			"match": {
+				"count=0, countPlural=*": "μόνο απευθείας διαδρομές",
+				"count=*, countPlural=one": "έως {count} αλλαγή",
+				"count=*, countPlural=*": "έως {count} αλλαγές"
+			}
+		}
+	],
+	"options_summary_changeSpeed": [
+		{
+			"declarations": ["input speed"],
+			"selectors": ["speed"],
+			"match": {
+				"speed=slow": "αργές αλλαγές",
+				"speed=fast": "γρήγορες αλλαγές",
+				"speed=*": "κανονικές αλλαγές"
+			}
+		}
+	],
+	"options_summary_prefer": [
+		{
+			"declarations": ["input prefer"],
+			"selectors": ["prefer"],
+			"match": {
+				"prefer=fewestChanges": "λιγότερες αλλαγές",
+				"prefer=leastWalking": "λιγότερο περπάτημα",
+				"prefer=*": "ταχύτερη"
+			}
+		}
+	],
+	"options_summary_stepFree": "χωρίς σκαλιά",
+	"duration_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} λεπτό",
+				"countPlural=*": "{count} λεπτά"
+			}
+		}
+	],
+	"duration_hours": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} ώρα",
+				"countPlural=*": "{count} ώρες"
+			}
+		}
+	],
+	"duration_hours_minutes": "{hours} {minutes}",
+	"duration_short_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} λ.",
+				"countPlural=*": "{count} λ."
+			}
+		}
+	],
+	"duration_short_hours": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} ώ.",
+				"countPlural=*": "{count} ώ."
+			}
+		}
+	],
+	"duration_short_hours_minutes": "{hours} {minutes}",
+	"changes_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["count", "countPlural"],
+			"match": {
+				"count=0, countPlural=*": "απευθείας",
+				"count=*, countPlural=one": "{count} αλλαγή",
+				"count=*, countPlural=*": "{count} αλλαγές"
+			}
+		}
+	],
+	"stops_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} στάση",
+				"countPlural=*": "{count} στάσεις"
+			}
+		}
+	],
+	"departures_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} αναχώρηση",
+				"countPlural=*": "{count} αναχωρήσεις"
+			}
+		}
+	],
+	"time_day_offset": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} ημέρα αργότερα",
+				"countPlural=*": "{count} ημέρες αργότερα"
+			}
+		}
+	],
+	"time_planned": "προγραμματισμένη {time}",
+	"time_expected": "αναμένεται {time}",
+	"journey_spoken": "Αναχώρηση {departure}, άφιξη {arrival}, {duration}, {changes}",
+	"delay_on_time": "στην ώρα του",
+	"delay_late_spoken": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} λεπτό καθυστέρηση",
+				"countPlural=*": "{count} λεπτά καθυστέρηση"
+			}
+		}
+	],
+	"delay_early_spoken": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} λεπτό νωρίτερα",
+				"countPlural=*": "{count} λεπτά νωρίτερα"
+			}
+		}
+	],
+	"delay_cancelled": "Ακυρώθηκε",
+	"delay_cancelled_spoken": "ακυρώθηκε",
+	"delay_planned": "προγραμματισμένο",
+	"delay_planned_spoken": "χωρίς ζωντανά δεδομένα, προγραμματισμένη ώρα",
+	"updated_just_now": "Ενημερώθηκε μόλις τώρα",
+	"updated_seconds_ago": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Ενημερώθηκε πριν από {count} δευτερόλεπτο",
+				"countPlural=*": "Ενημερώθηκε πριν από {count} δευτερόλεπτα"
+			}
+		}
+	],
+	"updated_minutes_ago": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Ενημερώθηκε πριν από {count} λεπτό",
+				"countPlural=*": "Ενημερώθηκε πριν από {count} λεπτά"
+			}
+		}
+	],
+	"results_title": "Διαδρομές",
+	"results_none": "Δεν βρέθηκαν διαδρομές.",
+	"results_none_hint": "Δοκιμάστε άλλη ώρα ή μια κοντινή στάση.",
+	"results_none_options": "Δεν υπάρχουν διαδρομές με αυτές τις επιλογές.",
+	"results_without_options": "Αναζήτηση χωρίς επιλογές",
+	"results_no_earlier": "Δεν υπάρχουν νωρίτερες διαδρομές.",
+	"results_no_later": "Δεν υπάρχουν μεταγενέστερες διαδρομές.",
+	"results_has_notes": "Έχει σημειώσεις για διαταραχές",
+	"results_route": "Από {from} προς {to}",
+	"results_leave_at": "Αναχώρηση στις {time}",
+	"results_arrive_by": "Άφιξη έως {time}",
+	"results_edit": "Αλλαγή αναζήτησης",
+	"results_tight_change": "Σφιχτή αλλαγή",
+	"results_added": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Εμφανίζεται {count} ακόμη διαδρομή",
+				"countPlural=*": "Εμφανίζονται {count} ακόμη διαδρομές"
+			}
+		}
+	],
+	"journey_lines": "Γραμμές: {lines}",
+	"connection_title": "Λεπτομέρειες διαδρομής",
+	"connection_gone": "Αυτή η διαδρομή δεν υπάρχει πια στο δρομολόγιο.",
+	"connection_back": "Πίσω στις διαδρομές",
+	"connection_steps": "Βήματα",
+	"leg_towards": "προς {direction}",
+	"leg_line_towards": "{line} προς {direction}",
+	"leg_departs": "Αναχώρηση {time}, {stop}",
+	"leg_arrives": "Άφιξη {time}, {stop}",
+	"leg_show_stops": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Εμφάνιση {count} στάσης",
+				"countPlural=*": "Εμφάνιση {count} στάσεων"
+			}
+		}
+	],
+	"leg_hide_stops": "Απόκρυψη στάσεων",
+	"walk_step": "Περπάτημα {duration} ({distance})",
+	"walk_step_no_distance": "Περπάτημα {duration}",
+	"stay_on_board": "Μείνετε στο όχημα",
+	"stay_on_board_detail": "Συνεχίζει ως {line} προς {direction}",
+	"change_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} λεπτό για την αλλαγή",
+				"countPlural=*": "{count} λεπτά για την αλλαγή"
+			}
+		}
+	],
+	"change_tight": "Σφιχτή αλλαγή: μπορεί να χάσετε αυτή τη διαδρομή.",
+	"leg_cancelled_note": "Αυτό το δρομολόγιο ακυρώθηκε. Αναζητήστε άλλη διαδρομή.",
+	"platform": "Πλατφόρμα {platform}",
+	"platform_short": "Πλ. {platform}",
+	"notes_heading": "Σημειώσεις",
+	"note_show": "Εμφάνιση λεπτομερειών",
+	"note_hide": "Απόκρυψη λεπτομερειών",
+	"note_link": "Περισσότερες πληροφορίες",
+	"data_in_german": "Οι σημειώσεις εμφανίζονται στα γερμανικά, όπως δημοσιεύονται.",
+	"share": "Κοινοποίηση",
+	"share_title": "Διαδρομή {from} → {to}",
+	"copy_link": "Αντιγραφή συνδέσμου",
+	"link_copied": "Ο σύνδεσμος αντιγράφηκε",
+	"copy_failed": "Δεν ήταν δυνατή η αντιγραφή του συνδέσμου.",
+	"trip_save": "Αποθήκευση διαδρομής",
+	"trip_saved": "Η διαδρομή αποθηκεύτηκε",
+	"connection_save_places": "Αποθήκευση και ως μέρη",
+	"save_invalid": "Αυτό δεν μπορεί να αποθηκευτεί.",
+	"save_name_place": "Όνομα για αυτό το μέρος",
+	"save_name_place_example": "π.χ. Σπίτι",
+	"save_place_on_device": "Η τοποθεσία σας αποθηκεύεται μόνο σε αυτή τη συσκευή, με αυτό το όνομα.",
+	"departures_here": "Αναχωρήσεις από εδώ",
+	"map_route": "Χάρτης της διαδρομής",
+	"map_nearby": "Χάρτης στάσεων κοντά σας",
+	"map_loading": "Φόρτωση χάρτη…",
+	"map_unavailable": "Δεν ήταν δυνατή η φόρτωση του χάρτη.",
+	"map_start": "Αφετηρία",
+	"map_destination": "Προορισμός",
+	"map_change": "Αλλαγή",
+	"map_you": "Είστε εδώ",
+	"map_gesture_touch": "Χρησιμοποιήστε δύο δάχτυλα για να μετακινήσετε τον χάρτη",
+	"map_gesture_ctrl": "Χρησιμοποιήστε Ctrl + κύλιση για ζουμ στον χάρτη",
+	"map_gesture_cmd": "Χρησιμοποιήστε ⌘ + κύλιση για ζουμ στον χάρτη",
+	"departures_pick": "Επιλέξτε στάση",
+	"departures_saved_stops": "Αποθηκευμένες στάσεις",
+	"departures_none": "Δεν βρέθηκαν αναχωρήσεις.",
+	"departures_none_filtered": "Καμία αναχώρηση δεν ταιριάζει με το φίλτρο.",
+	"loading_departures": "Φόρτωση αναχωρήσεων…",
+	"filter_label": "Φίλτρο",
+	"filter_all": "Όλα",
+	"filter_lines": "Γραμμές",
+	"filter_platforms": "Πλατφόρμες",
+	"col_line": "Γραμμή",
+	"col_direction": "Κατεύθυνση",
+	"col_platform": "Πλατφόρμα",
+	"stop_save": "Αποθήκευση στάσης",
+	"stop_saved": "Η στάση αποθηκεύτηκε",
+	"stop_unsave": "Αφαίρεση από τα αποθηκευμένα",
+	"ride_your_stop": "Η στάση σας",
+	"ride_stops": "Στάσεις",
+	"ride_passed": "παρήλθε",
+	"ride_gone": "Αυτό το δρομολόγιο δεν υπάρχει πια στο πρόγραμμα.",
+	"nearby_list": "Κοντινές στάσεις",
+	"nearby_none": "Δεν βρέθηκαν κοντινές στάσεις.",
+	"nearby_distance": "{distance} · {duration} με τα πόδια",
+	"nearby_next": "Επόμενες αναχωρήσεις",
+	"nearby_no_departures": "Καμία αναχώρηση σύντομα.",
+	"saved_places": "Μέρη",
+	"saved_recent": "Πρόσφατα μέρη",
+	"saved_stops": "Στάσεις",
+	"saved_trips": "Διαδρομές",
+	"saved_settings": "Ρυθμίσεις",
+	"saved_empty_places": "Δεν υπάρχουν αποθηκευμένα μέρη. Αποθηκεύστε ένα από το πεδίο αναζήτησης.",
+	"saved_empty_recent": "Τα μέρη που αναζητάτε εμφανίζονται εδώ.",
+	"saved_empty_stops": "Δεν υπάρχουν αποθηκευμένες στάσεις. Αποθηκεύστε μία από τον πίνακα αναχωρήσεών της.",
+	"saved_empty_trips": "Δεν υπάρχουν αποθηκευμένες διαδρομές. Αποθηκεύστε μία από μια διαδρομή.",
+	"saved_name": "Όνομα",
+	"saved_delete_confirm": "Διαγραφή του «{name}»;",
+	"saved_full": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Η λίστα είναι γεμάτη ({count} καταχώριση). Αφαιρέστε μία για να προσθέσετε άλλη.",
+				"countPlural=*": "Η λίστα είναι γεμάτη ({count} καταχωρίσεις). Αφαιρέστε μία για να προσθέσετε άλλη."
+			}
+		}
+	],
+	"saved_backup": "Αντίγραφο ασφαλείας",
+	"saved_export": "Εξαγωγή σε αρχείο",
+	"saved_export_hint": "Κατεβάζει τα αποθηκευμένα μέρη, στάσεις, διαδρομές και ρυθμίσεις σας ως αρχείο. Το αρχείο μένει στη συσκευή σας.",
+	"saved_import": "Εισαγωγή από αρχείο",
+	"saved_import_hint": "Επαναφέρει ένα αρχείο που εξαγάγατε. Αντικαθιστά ό,τι είναι αποθηκευμένο σε αυτή τη συσκευή.",
+	"import_confirm": "Να αντικατασταθούν όλα τα αποθηκευμένα σε αυτή τη συσκευή με το αρχείο;",
+	"import_done": "Η εισαγωγή ολοκληρώθηκε.",
+	"import_invalid": "Αυτό το αρχείο δεν είναι αντίγραφο ασφαλείας αυτής της εφαρμογής. Δεν άλλαξε τίποτα.",
+	"import_version": "Αυτό το αντίγραφο είναι από άλλη έκδοση της εφαρμογής και δεν μπορεί να διαβαστεί. Δεν άλλαξε τίποτα.",
+	"import_unreadable": "Δεν ήταν δυνατή η ανάγνωση του αρχείου. Δεν άλλαξε τίποτα.",
+	"storage_unavailable": "Το πρόγραμμα περιήγησής σας δεν επιτρέπει στην εφαρμογή να αποθηκεύσει τίποτα (ιδιωτική περιήγηση ή γεμάτος χώρος). Ό,τι αποθηκεύετε χάνεται όταν κλείσετε τη σελίδα.",
+	"disruptions_intro": "Τρέχουσες σημειώσεις για τις γραμμές που είδατε πρόσφατα.",
+	"disruptions_search": "Αναζήτηση γραμμής",
+	"disruptions_search_placeholder": "π.χ. RE 6 ή 25",
+	"disruptions_loading": "Φόρτωση διαταραχών…",
+	"disruptions_none": "Δεν υπάρχουν τρέχουσες διαταραχές στις γραμμές σας.",
+	"disruptions_no_lines": "Οι γραμμές που βλέπετε στις αναχωρήσεις και τις διαδρομές εμφανίζονται εδώ. Ή αναζητήστε μια γραμμή.",
+	"disruptions_no_match": "Δεν υπάρχουν διαταραχές για «{query}».",
+	"disruptions_valid": "Ισχύει {from} – {to}",
+	"disruptions_valid_from": "Από {from}",
+	"disruptions_valid_until": "Έως {to}",
+	"disruptions_lines": "Γραμμές: {lines}",
+	"about_intro": "Ένας δωρεάν, ανεξάρτητος σχεδιαστής διαδρομών για λεωφορεία και τρένα στη Βόρεια Ρηνανία-Βεστφαλία (ΒΡΒ), με ζωντανούς χρόνους.",
+	"about_unofficial": "Αυτή η εφαρμογή δεν συνδέεται με καμία εταιρεία συγκοινωνιών.",
+	"about_credit": "Δεδομένα δρομολογίων: westfalenfahrplan.de (NWL). Όλες οι πληροφορίες χωρίς εγγύηση.",
+	"about_map_credit": "Χάρτης: © συντελεστές του OpenStreetMap, Protomaps. Γραμματοσειρές χάρτη: Noto Sans (SIL Open Font License). Εικονίδια χάρτη: εικονίδια Tangram της Mapzen (άδεια MIT).",
+	"privacy_heading": "Το απόρρητό σας",
+	"privacy_no_tracking": "Χωρίς λογαριασμούς, χωρίς αναλυτικά στοιχεία, χωρίς διαφημίσεις. Η ίδια η εφαρμογή δεν ορίζει cookies.",
+	"privacy_local": "Σε αυτή τη συσκευή η εφαρμογή αποθηκεύει στο localStorage του προγράμματος περιήγησής σου (κλειδί fahrplan:v1) τις ρυθμίσεις και τη γλώσσα σου, τα αποθηκευμένα μέρη, στάσεις και διαδρομές, καθώς και τα πρόσφατα μέρη και γραμμές. Αυτά τα δεδομένα δεν φεύγουν ποτέ από τη συσκευή. Μπορείς να τα σβήσεις με το «Διαγραφή όλων των δεδομένων μου» παρακάτω ή καθαρίζοντας τα δεδομένα αυτού του ιστότοπου στον browser.",
+	"privacy_cache": "Ένα service worker κρατά αντίγραφο των αρχείων της ίδιας της εφαρμογής (κώδικας, εικονίδια, κείμενα), ώστε η εφαρμογή να ανοίγει και χωρίς σύνδεση. Δεν περιέχει προσωπικά δεδομένα.",
+	"privacy_location": "Η τοποθεσία σου χρησιμοποιείται μόνο όταν πατήσεις 📍 και μόνο για να βρεθούν στάσεις κοντά σου. Στέλνεται μόνο στο westfalenfahrplan.de (ως συντεταγμένη στην αναζήτηση στάσεων) και δεν αποθηκεύεται αν δεν αποθηκεύσεις εσύ το μέρος.",
+	"privacy_leaves_heading": "Τι φεύγει από τη συσκευή σας και προς ποιον",
+	"privacy_timetable": "Οι ερωτήσεις για δρομολόγια (το κείμενο αναζήτησης, κωδικοί στάσεων, μια συντεταγμένη αν χρησιμοποιείς την τοποθεσία σου, ώρες και επιλογές) πηγαίνουν απευθείας από τον browser σου στο westfalenfahrplan.de (Nahverkehr Westfalen-Lippe). Ο διαχειριστής του βλέπει τη διεύθυνση IP σου, τον τύπο του browser και αυτά τα αιτήματα, και ισχύει η δική του πολιτική απορρήτου. Εμείς δεν βλέπουμε ποτέ αυτά τα αιτήματα.",
+	"privacy_tiles": "Τα πλακίδια του χάρτη έρχονται από δικό μας διακομιστή (μέσω Cloudflare), ώστε καμία εταιρεία χαρτών να μη βλέπει πού κοιτάς. Η διεύθυνση ενός πλακιδίου περιέχει την περιοχή του χάρτη που βλέπεις, οπότε η Cloudflare βλέπει αυτή την περιοχή μαζί με τη διεύθυνση IP σου. Ο ίδιος ο διακομιστής πλακιδίων δεν κρατά αρχεία καταγραφής πρόσβασης· η Cloudflare αποθηκεύει προσωρινά τα πλακίδια έως 7 ημέρες.",
+	"privacy_hosting": "Η Cloudflare παραδίδει αυτόν τον ιστότοπο και τα πλακίδια του χάρτη. Όπως κάθε πάροχος φιλοξενίας, για κάθε αίτημα επεξεργάζεται τη διεύθυνση IP σου, τη ζητούμενη διεύθυνση (χωρίς το τμήμα μετά το #), τον τύπο του browser, την ώρα και στοιχεία σύνδεσης (TLS) και μπορεί να κρατά αρχεία ασφαλείας για περιορισμένο χρόνο. Αν αποτύχει μια σύνδεση, οι browsers μπορεί επίσης να στείλουν στην Cloudflare αναφορά σφάλματος. Η εφαρμογή δεν φορτώνει σενάριο αναλυτικών στοιχείων. Η Cloudflare είναι πιστοποιημένη στο Πλαίσιο Προστασίας Δεδομένων ΕΕ–ΗΠΑ· βλ. cloudflare.com/privacypolicy.",
+	"privacy_links": "Οι σύνδεσμοι δεν διαρρέουν στοιχεία: τα μέρη μένουν στο τμήμα του συνδέσμου μετά το #, που τα προγράμματα περιήγησης δεν στέλνουν ποτέ σε διακομιστές, και η εφαρμογή δεν στέλνει referrer σε άλλους ιστότοπους.",
+	"privacy_csp": "Η εφαρμογή μπορεί να επικοινωνεί μόνο με τις δικές μας διευθύνσεις και το westfalenfahrplan.de. Το πρόγραμμα περιήγησής σας το επιβάλλει.",
+	"privacy_cookies": "Η εφαρμογή δεν ορίζει cookies, αλλά η Cloudflare μπορεί να ορίσει δικά της cookies ασφαλείας: η προστασία από bots (Bot Fight Mode) μπορεί να ορίσει cookie όπως cf_clearance ή __cf_bm, και ένας έλεγχος ασφαλείας, αν η Cloudflare σου τον εμφανίσει, ορίζει cf_clearance (ισχύει περίπου 30 λεπτά). Προστατεύουν μόνο τον ιστότοπο· δεν χρησιμοποιούνται για διαφημίσεις ούτε για παρακολούθησή σου ανάμεσα σε ιστότοπους. Το αν ο browser σου θα πάρει κάποιο το αποφασίζει η Cloudflare.",
+	"notice_label": "Ενημέρωση για την αποθήκευση",
+	"notice_text": "Η εφαρμογή αποθηκεύει τις ρυθμίσεις και τα αποθηκευμένα μέρη σου μόνο σε αυτή τη συσκευή και δεν τα στέλνει πουθενά. Δεν ορίζει cookies· η Cloudflare, που παραδίδει τον ιστότοπο, μπορεί να ορίσει cookie ασφαλείας.",
+	"notice_ok": "OK",
+	"notice_more": "Απόρρητο",
+	"contact_heading": "Επικοινωνία",
+	"about_contact": "Ερωτήσεις, ιδέες ή κάποιο λάθος που εντοπίσατε; Γράψτε στο {CONTACT_EMAIL}.",
+	"about_translation_feedback": "Βρήκατε λάθος στη μετάφραση; Πείτε μας στην παραπάνω διεύθυνση.",
+	"delete_heading": "Διαγραφή των δεδομένων σας",
+	"delete_text": "Αφαιρεί όλα τα αποθηκευμένα μέρη, στάσεις, διαδρομές, πρόσφατες αναζητήσεις και ρυθμίσεις από αυτή τη συσκευή.",
+	"delete_button": "Διαγραφή όλων των δεδομένων μου",
+	"delete_confirm": "Να διαγραφούν όλα τα αποθηκευμένα σε αυτή τη συσκευή; Δεν αναιρείται.",
+	"delete_done": "Όλα τα δεδομένα σε αυτή τη συσκευή διαγράφηκαν.",
+	"error_no_answer": "Ο σχεδιαστής διαδρομών δεν απάντησε. Δοκιμάστε ξανά.",
+	"error_retry": "Δοκιμάστε ξανά",
+	"error_offline": "Είστε εκτός σύνδεσης. Τα δρομολόγια χρειάζονται σύνδεση στο διαδίκτυο.",
+	"offline_badge": "Εκτός σύνδεσης",
+	"error_generic": "Κάτι πήγε στραβά. Δοκιμάστε ξανά.",
+	"error_bad_link": "Αυτός ο σύνδεσμος είναι ελλιπής ή χαλασμένος.",
+	"error_not_found": "Αυτή η σελίδα δεν υπάρχει.",
+	"error_go_plan": "Μετάβαση στον Σχεδιασμό",
+	"loading_connections": "Αναζήτηση διαδρομών…",
+	"offline_notice": "Είστε εκτός σύνδεσης. Η εφαρμογή ανοίγει, αλλά τα δρομολόγια χρειάζονται internet."
+}

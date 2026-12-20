@@ -1,0 +1,19 @@
+{
+	"extends": "$app/tsconfig",
+	"compilerOptions": {
+		"strict": true,
+		"types": ["$app/types", "node"]
+	},
+	"include": [
+		"src",
+		"vite.config.ts",
+		"prettier.config.js",
+		"eslint.config.js",
+		"playwright.config.ts",
+		"stylelint.config.js",
+		"tests",
+		"scripts",
+		"project.inlang/paraglide.config.js"
+	],
+	"exclude": ["src/service-worker", "src/service-worker.ts"]
+}

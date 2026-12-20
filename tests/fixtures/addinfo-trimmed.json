@@ -1,0 +1,5625 @@
+{
+	"version": "11.0.6.72",
+	"timestamp": "2026-12-18T23:14:13Z",
+	"infos": {
+		"current": [
+			{
+				"type": "stopInfo",
+				"id": "BGS-ems-47585",
+				"version": 21856907,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-03-26T10:49:00Z",
+					"availability": {
+						"from": "2026-03-26T02:00:00Z",
+						"to": "2027-01-06T22:00:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-04-01T01:00:00Z",
+							"to": "2027-01-06T22:00:00Z"
+						}
+					],
+					"expiration": "2027-01-06T22:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Linie 370 - Haltestellenverlegung - (H) Bochum, Auf den Scheffeln - Grund: Verkehrsversuch",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/1d3bd068-9f54-518e-8166-7789c9bcd971",
+						"content": "<div>Gültig: ab Mittwoch, 01. April 2026, Betriebsbeginn bis auf weiteres </div>\n<div> </div>\n<div>Für die Linie 370 in beiden Richtungen kommt es zu einer Haltestellenverlegung.<br /> <br />Die Haltestelle wird auf die Von-Waldthausen-Straße in Höhe der Hausnummer 79 und gegenüber verlegt.<br /> <br />Grund: Verkehrsversuch</div>",
+						"subtitle": "Linie 370 - Haltestellenverlegung - (H) Bochum, Auf den Scheffeln - Grund: Verkehrsversuch",
+						"title": "Linie 370 - Haltestellenverlegung - (H) Bochum, Auf den Scheffeln - Grund: Verkehrsversuch"
+					}
+				],
+				"properties": {
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "1d3bd068-9f54-518e-8166-7789c9bcd971",
+					"eventRef": "4e233f69a229b6302da91eccda60f9e1",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "01/04/2026 03:00 - 06/01/2027 23:00",
+					"providerCode": "BGS"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "bgs:34370: :R:",
+							"destination": {
+								"name": "Bochum Stiepeler Dorfkirche",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 370",
+							"number": "370",
+							"description": "DO-Lütgendortmund - BO-Werne - Langendreer-West - Querenburg - Stiepel",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "bgs:34370: :H:",
+							"destination": {
+								"name": "Dortmund Lütgendortmund S",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 370",
+							"number": "370",
+							"description": "BO-Stiepel - Querenburg - Langendreer-West - Werne - DO-Lütgendortmund",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05911:5084",
+							"isGlobalId": true,
+							"name": "Bochum, Auf den Scheffeln",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5911000:3",
+								"name": "Bochum",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20005084"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "BGS-ems-57696",
+				"version": 25,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-11-30T12:15:00Z",
+					"availability": {
+						"from": "2026-11-30T02:00:00Z",
+						"isOpenEnd": true
+					},
+					"validity": [
+						{
+							"from": "2026-11-30T02:00:00Z",
+							"isOpenEnd": true
+						}
+					],
+					"expiration": "2500-12-31T00:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Haltestellenverlegung durch Baumaßnahme",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/8289aeac-f330-51d8-83e8-990b7c139ada",
+						"content": "<p>\n\n        \n        \n\nLinien NE14, 381: An der <b>(H) Gelsenkirchen, Rotthausen Bf</b> kommt es zu <b>einer Haltestellenverlegung</b>.\n</p><p>\nDauer: 30.11.26, 03:00 Uhr bis auf Weiteres\n</p><p>Eine Ersatzhaltestelle ist eingerichtet. </p><p>Die <b>(H) GE-ROTTHAUSEN BF</b> in Ri. Landschede wird um ca. <b>70 m</b> zurückverlegt.<br />\nDie <b>(H) GE-ROTTHAUSEN BF</b> in. Ri. Buer Rathaus wird um ca. <b>70 m</b> vorverlegt.</p><p>\n\n<b>Grund</b>: Bauarbeiten im Bereich der Haltestelle</p>",
+						"subtitle": "Haltestellenverlegung durch Baumaßnahme",
+						"title": "Haltestellenverlegung durch Baumaßnahme"
+					}
+				],
+				"properties": {
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "8289aeac-f330-51d8-83e8-990b7c139ada",
+					"eventRef": "cef2e1b1ece48feae1e74258c61d71b5",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "30/11/2026 03:00 - 31/12/2500 01:00",
+					"providerCode": "BGS"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "bgs:34N14: :H:",
+							"destination": {
+								"name": "GE Buer Rathaus",
+								"type": "stop"
+							},
+							"name": "Niederflurbus NE14",
+							"number": "NE14",
+							"description": "GE- Rotthausen - Gelsenkirchen Hbf - Heßler - Horst - Beckhausen - Buer Rathaus",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "bgs:34N14: :R:",
+							"destination": {
+								"name": "Gelsenkirchen Landschede",
+								"type": "stop"
+							},
+							"name": "Niederflurbus NE14",
+							"number": "NE14",
+							"description": "GE-Buer Rathaus - Beckhausen - Horst - Heßler - Gelsenkirchen Hbf - Rotthausen",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "bgs:34381: :H:",
+							"destination": {
+								"name": "Gelsenkirchen Kirschblütenweg",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 381",
+							"number": "381",
+							"description": "GE-Resse/GE-Buer - Erle - Schalke - Gelsenkirchen Hbf - Rotthausen",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "bgs:34381: :R:",
+							"destination": {
+								"name": "Gelsenkirchen Marktstr.",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 381",
+							"number": "381",
+							"description": "GE-Rotthausen - Gelsenkirchen Hbf - Schalke - Erle - Resse/Buer",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05513:5031",
+							"isGlobalId": true,
+							"name": "Gelsenkirchen, Rotthausen Bf",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5513000:9",
+								"name": "Gelsenkirchen",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20005031"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "lineInfo",
+				"id": "DSW21-ems-47723",
+				"version": 17186586,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-03-31T11:09:00Z",
+					"availability": {
+						"from": "2026-03-31T12:01:00Z",
+						"isOpenEnd": true
+					},
+					"validity": [
+						{
+							"from": "2026-04-06T22:01:00Z",
+							"isOpenEnd": true
+						}
+					],
+					"expiration": "2500-12-31T00:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Linien 400, 401: Sperrung Kronprinzenstraße wegen Arbeiten an Versorgungsleitungen",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/4867202d-a059-5d45-a588-f431887d84f6",
+						"content": "<div><strong>In der Zeit von Dienstag, dem 7 . April –  Frühjahr 2027 muss die Kronprinzenstraße in Richtung Funkenburg wegen Arbeiten an Versorgungsleitungen gesperrt werden.</strong></div>\n<div> </div>\n<div><strong>Folgende Umleitungsstrecke muss gefahren werden:</strong></div>\n<div>Heiliger Weg – Hamburger Straße – Kaiserstraße zur Klönnestraße</div>\n<div> </div>\n<div><strong>Folgende Haltestellen entfallen:</strong></div>\n<div>- Heiliger Weg (auf der Kronprinzenstraße, Steig 2),</div>\n<div>- Moltkestraße (Steig 2),</div>\n<div>- Bismarckstraße (Steig 2),</div>\n<div>- Düsseldorfer Straße (Steig 2),</div>\n<div>- Von-der-Goltz-Straße (Steig 2) </div>\n<div>- Funkenburg (auf der Franziskaner Straße Steig 2)</div>\n<div> </div>\n<div><strong>Folgende Ersatzhaltestellen werden angefahren:</strong></div>\n<div>- Heiliger Weg (NE, Steig 4),</div>\n<div>- Ostentor (Bus-Haltestelle 453, Steig 2),</div>\n<div>- Lippestraße (NE)<br />- Funkenburg (E-Wagen-Haltestelle auf der Klönnestraße 11-13, Höhe Lagerbox für den Ausstieg/Weiterfahrt)</div>\n<div> </div>\n<div><strong>Zusatzhinweis für die Linie 400</strong><br />Die Haltestelle „Funkenburg“ Richtung Borsigplatz wird zweimal angedient werden<br />➔ Auf der Franziskaner Straße (reguläre Haltestelle, Steig 2)<br />➔ Auf der Klönnestraße Hausnummer 11-13 (Ersatzhaltestelle, ggf. für vormals ausgestiegene Fahrgäste von der Linie 401)</div>\n<div> </div>\n<div> </div>\n<div> </div>\n<div>Liebe Fahrgäste, DSW21 bedankt sich für Ihr Verständnis.</div>\n<div> </div>\n<div>Die beschriebenen Änderungen sind in der elektronischen Fahrplanauskunft (EFA) berücksichtigt.</div>",
+						"subtitle": "Linien 400, 401: Sperrung Kronprinzenstraße wegen Arbeiten an Versorgungsleitungen",
+						"title": "Linien 400, 401: Sperrung Kronprinzenstraße wegen Arbeiten an Versorgungsleitungen",
+						"smsText": "Linien 400, 401 - Umleitung - Zwischen (H) Dortmund, Funkenburg und (H) Dortmund, Heiliger Weg - Grund: Baumaßnahme"
+					}
+				],
+				"properties": {
+					"wmlText": "Linien 400, 401 - Umleitung - Zwischen (H) Dortmund, Funkenburg und (H) Dortmund, Heiliger Weg - Grund: Baumaßnahme",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "4867202d-a059-5d45-a588-f431887d84f6",
+					"eventRef": "3389ec7fbaa6eff835c43d5090923480",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "07/04/2026 00:01 - 31/12/2500 01:00",
+					"providerCode": "DSW21"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "dsw:38100: :R:",
+							"destination": {
+								"name": "Dortmund  Hörde Bf",
+								"type": "stop"
+							},
+							"name": "Bus 400",
+							"number": "400",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "38",
+								"name": "DSW Bus"
+							}
+						},
+						{
+							"id": "dsw:38100: :H:",
+							"destination": {
+								"name": "Dortmund Märkische Straße",
+								"type": "stop"
+							},
+							"name": "Bus 400",
+							"number": "400",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "38",
+								"name": "DSW Bus"
+							}
+						},
+						{
+							"id": "dsw:38101: :R:",
+							"destination": {
+								"name": "Dortmund Funkenburg",
+								"type": "stop"
+							},
+							"name": "Bus 401",
+							"number": "401",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "38",
+								"name": "DSW Bus"
+							}
+						},
+						{
+							"id": "dsw:38101: :H:",
+							"destination": {
+								"name": "Dortmund Stadthaus S U",
+								"type": "stop"
+							},
+							"name": "Bus 401",
+							"number": "401",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "38",
+								"name": "DSW Bus"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "DSW21-ems-56045",
+				"version": 1526699,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-10-19T12:01:00Z",
+					"availability": {
+						"from": "2026-10-18T22:01:00Z",
+						"to": "2027-01-04T22:58:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-10-25T23:01:00Z",
+							"to": "2027-01-04T22:58:00Z"
+						}
+					],
+					"expiration": "2027-01-04T22:58:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "NachtExpress: Einfahrt Reinoldikirche gesperrt aufgrund einer Veranstaltung.",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/6446d526-f1a8-5eeb-b999-47d8852acffc",
+						"content": "<div><strong>In der Zeit von Montag, dem 26. Oktober 2026 – Montag, dem 04. Januar 2027 muss die Durchfahrt Reinoldikirche wegen des Hansemarkts / Weihnachtsstadt gesperrt werden.</strong></div>\n<div> </div>\n<div> </div>\n<div>\n<div><strong>Folgende Umleitungsstrecke muss gefahren werden:</strong></div>\n<div>Alle NachtExpress Linien müssen während des Hansemarkts und der anschließenden Weihnachtsstadt über den Brüderweg zur Reinoldikirche fahren und die Haltestelle über die Kuckelke wieder verlassen.</div>\n<div> </div>\n<div><strong>Folgende Ersatzhaltestellen werden angefahren:</strong></div>\n<div>An mehrere Positionen auf dem Brüderweg entlang reihen sich alle Fahrzeuge hintereinander auf.</div>\n<div> </div>\n<div> </div>\n<div> </div>\n<div>Liebe Fahrgäste, DSW21 bedankt sich für Ihr Verständnis.</div>\n</div>",
+						"subtitle": "NachtExpress: Einfahrt Reinoldikirche gesperrt aufgrund einer Veranstaltung.",
+						"title": "NachtExpress: Einfahrt Reinoldikirche gesperrt aufgrund einer Veranstaltung.",
+						"smsText": "Mehrere Linien - Umleitung - (H) Dortmund, Reinoldikirche - Grund: Veranstaltung"
+					}
+				],
+				"properties": {
+					"wmlText": "Mehrere Linien - Umleitung - (H) Dortmund, Reinoldikirche - Grund: Veranstaltung",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "6446d526-f1a8-5eeb-b999-47d8852acffc",
+					"eventRef": "6c647279aa4774a48f9e80d432bb207c",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "26/10/2026 00:01 - 04/01/2027 23:58",
+					"providerCode": "DSW21"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "dsw:38201: :H:",
+							"destination": {
+								"name": "Brambauer, Verkehrshof",
+								"type": "stop"
+							},
+							"name": "NE NE1",
+							"number": "NE1",
+							"description": "Reinoldikirche - Brambauer Verkehrshof",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38201: :R:",
+							"destination": {
+								"name": "Dortmund Reinoldikirche",
+								"type": "stop"
+							},
+							"name": "NE NE1",
+							"number": "NE1",
+							"description": "Brambauer Verkehrshof - Reinoldikirche",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38202: :R:",
+							"destination": {
+								"name": "Dortmund Reinoldikirche",
+								"type": "stop"
+							},
+							"name": "NE NE2",
+							"number": "NE2",
+							"description": "Droote - Reinoldikirche",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38202: :H:",
+							"destination": {
+								"name": "Dortmund, Droote",
+								"type": "stop"
+							},
+							"name": "NE NE2",
+							"number": "NE2",
+							"description": "Reinoldikirche - Droote",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38203: :H:",
+							"destination": {
+								"name": "Dortmund Dollersweg",
+								"type": "stop"
+							},
+							"name": "NE NE3",
+							"number": "NE3",
+							"description": "Reinoldikirche - Dollersweg",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38203: :R:",
+							"destination": {
+								"name": "Dortmund Hbf",
+								"type": "stop"
+							},
+							"name": "NE NE3",
+							"number": "NE3",
+							"description": "Dollersweg - Dortmund Hbf",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38204: :H:",
+							"destination": {
+								"name": "Dortmund Lübckerhofstraße",
+								"type": "stop"
+							},
+							"name": "NE NE4",
+							"number": "NE4",
+							"description": "Reinoldikirche - Lübckerhofstraße",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38204: :R:",
+							"destination": {
+								"name": "Dortmund Reinoldikirche",
+								"type": "stop"
+							},
+							"name": "NE NE4",
+							"number": "NE4",
+							"description": "Lübckerhofstraße - Reinoldikirche",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38205: :R:",
+							"destination": {
+								"name": "Dortmund Brünningh.Betriebshof",
+								"type": "stop"
+							},
+							"name": "NE NE5",
+							"number": "NE5",
+							"description": "Heideweg - Brünninghausen Betriebshof",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38205: :H:",
+							"destination": {
+								"name": "Dortmund Heideweg",
+								"type": "stop"
+							},
+							"name": "NE NE5",
+							"number": "NE5",
+							"description": "Reinoldikirche - Heideweg",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38206: :H:",
+							"destination": {
+								"name": "Dortmund Hacheneyer Kirchweg",
+								"type": "stop"
+							},
+							"name": "NE NE6",
+							"number": "NE6",
+							"description": "Reinoldikirche - Hacheneyer Kirchweg",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38206: :R:",
+							"destination": {
+								"name": "Dortmund Reinoldikirche",
+								"type": "stop"
+							},
+							"name": "NE NE6",
+							"number": "NE6",
+							"description": "Reichsmark - Reinoldikirche",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38207: :H:",
+							"destination": {
+								"name": "Dortmund Gablonzstraße",
+								"type": "stop"
+							},
+							"name": "NE NE7",
+							"number": "NE7",
+							"description": "Reinoldikirche - Gablonzstraße",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38207: :R:",
+							"destination": {
+								"name": "Dortmund Reinoldikirche",
+								"type": "stop"
+							},
+							"name": "NE NE7",
+							"number": "NE7",
+							"description": "Gablonzstraße - Reinoldikirche",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38208: :R:",
+							"destination": {
+								"name": "Dortmund Reinoldikirche",
+								"type": "stop"
+							},
+							"name": "NE NE8",
+							"number": "NE8",
+							"description": "DO-Universität - Reinoldikirche",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38208: :H:",
+							"destination": {
+								"name": "Dortmund Universität S",
+								"type": "stop"
+							},
+							"name": "NE NE8",
+							"number": "NE8",
+							"description": "Dortmund Hbf - DO-Universität",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38209: :H:",
+							"destination": {
+								"name": "Dortmund Lütgendortmund S",
+								"type": "stop"
+							},
+							"name": "NE NE9",
+							"number": "NE9",
+							"description": "Reinoldikirche - DO-Lütgendortmund",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38209: :R:",
+							"destination": {
+								"name": "Dortmund Reinoldikirche",
+								"type": "stop"
+							},
+							"name": "NE NE9",
+							"number": "NE9",
+							"description": "DO-Lütgendortmund - Reinoldikirche",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38211: :H:",
+							"destination": {
+								"name": "CAS Ickern Markt",
+								"type": "stop"
+							},
+							"name": "NE NE11",
+							"number": "NE11",
+							"description": "Reinoldikirche - Ickern Markt",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38211: :R:",
+							"destination": {
+								"name": "Dortmund Reinoldikirche",
+								"type": "stop"
+							},
+							"name": "NE NE11",
+							"number": "NE11",
+							"description": "Ickern Markt - Reinoldikirche",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38212: :H:",
+							"destination": {
+								"name": "Dortmund Lütgendortmund S",
+								"type": "stop"
+							},
+							"name": "NE NE12",
+							"number": "NE12",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38212: :R:",
+							"destination": {
+								"name": "Dortmund Reinoldikirche",
+								"type": "stop"
+							},
+							"name": "NE NE12",
+							"number": "NE12",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38213: :H:",
+							"destination": {
+								"name": "Dortmund Mengede Bf",
+								"type": "stop"
+							},
+							"name": "NE NE13",
+							"number": "NE13",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38213: :R:",
+							"destination": {
+								"name": "Dortmund Reinoldikirche",
+								"type": "stop"
+							},
+							"name": "NE NE13",
+							"number": "NE13",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38222: :R:",
+							"destination": {
+								"name": "Dortmund Reinoldikirche",
+								"type": "stop"
+							},
+							"name": "NE NE22",
+							"number": "NE22",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38222: :H:",
+							"destination": {
+								"name": "Dortmund, Droote",
+								"type": "stop"
+							},
+							"name": "NE NE22",
+							"number": "NE22",
+							"product": {
+								"id": 5,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05913:398",
+							"isGlobalId": true,
+							"name": "Dortmund, Reinoldikirche",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5913000:22",
+								"name": "Dortmund",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20000398"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "DSW21-ems-57945",
+				"version": 1,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-12-07T11:29:00Z",
+					"availability": {
+						"from": "2026-12-06T23:01:00Z",
+						"to": "2026-12-22T22:58:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-12-08T23:01:00Z",
+							"to": "2026-12-22T22:58:00Z"
+						}
+					],
+					"expiration": "2026-12-22T22:58:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Linie 440: Haltestellenaufhebung Ikea aufgrund von Arbeiten an Stromversorgungsleitungen.",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/78d7a5b9-4fc5-5e5e-94c8-724bd20253ef",
+						"content": "<div><strong>In der Zeit von Mittwoch, dem 09. Dezember – Dienstag, dem 22. Dezember 2026, muss die Haltestelle „Ikea“ in Richtung Germania aufgrund von Arbeiten an Stromversorgungsleitungen aufgehoben werden.</strong><br /> <br /> <br /> <br />Liebe Fahrgäste, DSW21 bedankt sich für Ihr Verständnis.</div>",
+						"subtitle": "Linie 440: Haltestellenaufhebung Ikea aufgrund von Arbeiten an Stromversorgungsleitungen.",
+						"title": "Linie 440: Haltestellenaufhebung Ikea aufgrund von Arbeiten an Stromversorgungsleitungen.",
+						"smsText": "Linie 440 - Haltestellenausfall - (H) Dortmund, IKEA - Grund: Baumaßnahme"
+					}
+				],
+				"properties": {
+					"wmlText": "Linie 440 - Haltestellenausfall - (H) Dortmund, IKEA - Grund: Baumaßnahme",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "78d7a5b9-4fc5-5e5e-94c8-724bd20253ef",
+					"eventRef": "04930b432e2c6ec6443204d4540297ff",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "09/12/2026 00:01 - 22/12/2026 23:58",
+					"providerCode": "DSW21"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "dsw:38040: :H:",
+							"destination": {
+								"name": "Dortmund Germania S",
+								"type": "stop"
+							},
+							"name": "Bus 440",
+							"number": "440",
+							"description": "DO-Aplerbeck - Germania/Lütgendortmund",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38040: :R:",
+							"destination": {
+								"name": "Dortmund, Aplerbeck",
+								"type": "stop"
+							},
+							"name": "Bus 440",
+							"number": "440",
+							"description": "DO-Lütgendortmund/Germania - DO-Aplerbeck",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05913:1193",
+							"isGlobalId": true,
+							"name": "Dortmund, IKEA",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5913000:22",
+								"name": "Dortmund",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20001193"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "DSW21-ems-58362",
+				"version": 65,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-12-18T07:21:00Z",
+					"availability": {
+						"from": "2026-11-24T23:01:00Z",
+						"to": "2027-02-08T22:58:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-12-18T07:21:00Z",
+							"to": "2027-02-08T22:58:00Z"
+						}
+					],
+					"expiration": "2027-02-08T22:58:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Linie 447: Haltestellenverlegung Oberbank aufgrund von Haltestellenausbau.",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/6cc09d2a-6aff-5a24-8b1d-d34c00355bc5",
+						"content": "<div><strong>In der Zeit von Montag, dem 30. November – Montag, dem 08. Februar 2027 muss die Haltestelle „Oberbank“ in Richtung Dorstfeld wegen Haltestellenausbau verlegt werden.</strong><br /><strong> </strong><br /><strong> </strong><br /><strong>Folgender Ersatzort wird angefahren:</strong><br />- Vogelpothsweg 32<br /> <br /> <br /> <br />Liebe Fahrgäste, DSW21 bedankt sich für Ihr Verständnis.</div>",
+						"subtitle": "Linie 447: Haltestellenverlegung Oberbank aufgrund von Haltestellenausbau.",
+						"title": "Linie 447: Haltestellenverlegung Oberbank aufgrund von Haltestellenausbau.",
+						"smsText": "Linie 447 - Haltestellenverlegung - (H) Dortmund, Oberbank - Grund: Baumaßnahme"
+					}
+				],
+				"properties": {
+					"wmlText": "Linie 447 - Haltestellenverlegung - (H) Dortmund, Oberbank - Grund: Baumaßnahme",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "6cc09d2a-6aff-5a24-8b1d-d34c00355bc5",
+					"eventRef": "3740ef16603f34a4d3a3994afdb39e01",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "18/12/2026 08:21 - 08/02/2027 23:58",
+					"providerCode": "DSW21"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "dsw:38047: :H:",
+							"destination": {
+								"name": "Dortmund Hacheney",
+								"type": "stop"
+							},
+							"name": "Bus 447",
+							"number": "447",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {}
+						},
+						{
+							"id": "dsw:38047: :R:",
+							"destination": {
+								"name": "Dortmund Huckarde Bushof",
+								"type": "stop"
+							},
+							"name": "Bus 447",
+							"number": "447",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05913:620",
+							"isGlobalId": true,
+							"name": "Dortmund, Oberbank",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5913000:22",
+								"name": "Dortmund",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20000620"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "DVG-ems-20464",
+				"version": 2504718,
+				"priority": "normal",
+				"timestamps": {
+					"creation": "2024-03-05T10:25:00Z",
+					"availability": {
+						"from": "2024-02-05T08:00:00Z",
+						"isOpenEnd": true
+					},
+					"validity": [
+						{
+							"from": "2024-02-05T08:00:00Z",
+							"isOpenEnd": true
+						}
+					],
+					"expiration": "2500-12-31T00:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Haltestellenausfall durch Baustelle",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/28913c2a-9dcd-57d6-9744-489c58231e6b",
+						"content": "<b>Linien 926 und 926 E: </b>An der <b>(H) Duisburg, Uni Nord-Lotharstr.</b> kommt es zu <b>einem Haltestellenausfall</b>.<br /><br /> Dauer: Bis auf Weiteres<br /><br />Für die Linie <b> 926 </b> gilt:<br />Die Strecke wird nicht bedient.\nDie Haltestelle Duisburg Uni Nord – Lotharstraße wird für die Linie 926 ersatzlos aufgehoben\nund für die Linie 933 während der gesamten Maßnahme aktiviert.",
+						"subtitle": "Haltestellenausfall durch Baustelle",
+						"title": "Haltestellenausfall durch Baustelle",
+						"smsText": "Linien 926, 926 E - Haltestellenausfall - (H) Duisburg, Uni Nord-Lotharstr. - Grund: Baustelle"
+					}
+				],
+				"properties": {
+					"wmlText": "Linien 926, 926 E - Haltestellenausfall - (H) Duisburg, Uni Nord-Lotharstr. - Grund: Baustelle",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "MENTZ-EMS",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "28913c2a-9dcd-57d6-9744-489c58231e6b",
+					"eventRef": "9a311d9cc9afa53b502200e808f99600",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "05/02/2024 09:00 - 31/12/2500 01:00",
+					"providerCode": "DVG"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "dvg:21926: :R:",
+							"destination": {
+								"name": "",
+								"type": "stop"
+							},
+							"name": "926",
+							"number": "926",
+							"product": {
+								"id": 0,
+								"class": 0,
+								"iconId": 0
+							},
+							"operator": {}
+						},
+						{
+							"id": "dvg:21926: :H:",
+							"destination": {
+								"name": "",
+								"type": "stop"
+							},
+							"name": "926",
+							"number": "926",
+							"product": {
+								"id": 0,
+								"class": 0,
+								"iconId": 0
+							},
+							"operator": {}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05112:16620",
+							"isGlobalId": true,
+							"name": "Duisburg, Uni Nord",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5112000:20",
+								"name": "Duisburg",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20016620"
+							}
+						},
+						{
+							"id": "de:05112:16192",
+							"isGlobalId": true,
+							"name": "Duisburg, Uni Nord-Lotharstr.",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5112000:20",
+								"name": "Duisburg",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20016192"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "lineInfo",
+				"id": "DVG-ems-57219",
+				"version": 29,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-11-18T12:44:00Z",
+					"availability": {
+						"from": "2026-11-18T12:00:00Z",
+						"to": "2027-01-31T22:59:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-11-18T12:00:00Z",
+							"to": "2027-01-31T23:00:00Z"
+						}
+					],
+					"expiration": "2027-01-31T23:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Umleitung durch Baumaßnahme",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/8c439e67-52eb-5b83-807e-6f4f29e10255",
+						"content": "<b>Linien 916, 916 E, 917, 917 E, 919, 919 E, 922, 945 und NE 3: </b>Zwischen <b>(H) Duisburg, Freihafen</b> und <b>(H) Duisburg, Meiderich Kirche</b> kommt es zu <b>einer Umleitung</b>.<br /><br /> Dauer: 18.11.26, 13:00 Uhr bis 01.02.27, 00:00 Uhr<br /><br />Eine Umleitung ist eingerichtet. Ab Dienstag, den 17.11.2026, bis Sonntag, den 31.01.2027 wird aufgrund von\nKanalbauarbeiten die Bürgermeister-Pütz-Str. in Fahrtrichtung Meiderich Bf. voll gesperrt. Dies\nhat zur Folge, dass die o.g. Linien eine örtliche Umleitung fahren müssen.\nBetriebliche Maßnahmen:\nDie Kurse der Linie 922 in Richtung „Meiderich Bf.“ fahren ab der Haltestelle „Freihafen“ –\nVerteilerkreis 2. Ausfahrt Unter den Ulmen – geradeaus Auf dem Damm – links Bahnhofstr. -\nweiter normaler Linienweg.\nIn Gegenrichtung wird der normale Linienweg gefahren.\nHaltestellen:\nDie Haltestelle Salmstr. wird zur Haltestelle Salmstr. Unter den Ulmen verlegt.\nDie Haltestelle Meiderich Stadtpark wird ersatzlos aufgehoben.",
+						"subtitle": "Umleitung durch Baumaßnahme",
+						"title": "Umleitung durch Baumaßnahme",
+						"smsText": "Linien 916, 916 E, 917, 917 E, 919, 919 E, 922, 945, NE 3 - Umleitung - Zwischen (H) Duisburg, Freihafen und (H) Duisburg, Meiderich Kirche - Grund: Baumaßnahme"
+					}
+				],
+				"properties": {
+					"wmlText": "Linien 916, 916 E, 917, 917 E, 919, 919 E, 922, 945, NE 3 - Umleitung - Zwischen (H) Duisburg, Freihafen und (H) Duisburg, Meiderich Kirche - Grund: Baumaßnahme",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "8c439e67-52eb-5b83-807e-6f4f29e10255",
+					"eventRef": "89da71219577e8e57486d5ef38029313",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "18/11/2026 13:00 - 01/02/2027 00:00",
+					"providerCode": "DVG"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "dvg:29916: :R:",
+							"destination": {
+								"name": "Duisburg Godesberger Str.",
+								"type": "stop"
+							},
+							"name": "Bus 916 E",
+							"number": "916 E",
+							"description": "DU- Neumühl - Röttgersbach - Marxloh - DU-Hamborn - Meiderich",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						},
+						{
+							"id": "dvg:29916: :H:",
+							"destination": {
+								"name": "Duisburg Ruhrort Bahnhof",
+								"type": "stop"
+							},
+							"name": "Bus 916 E",
+							"number": "916 E",
+							"description": "DU- Neumühl - Röttgersbach - Marxloh - DU-Hamborn - Meiderich",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						},
+						{
+							"id": "dvg:29917: :H:",
+							"destination": {
+								"name": "Duisburg Centrum Westende",
+								"type": "stop"
+							},
+							"name": "Bus 917 E",
+							"number": "917 E",
+							"description": "DU- Laar - Beeck - Meiderich",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						},
+						{
+							"id": "dvg:21NE3: :R:",
+							"destination": {
+								"name": "Dinslaken Bahnhof",
+								"type": "stop"
+							},
+							"name": "Niederflurbus NE 3",
+							"number": "NE 3",
+							"description": "DU-Hbf Osteingang - Meiderich - Hamborn - Marxloh - Fahrn - DU-Walsum - Dinslaken Bf",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						},
+						{
+							"id": "dvg:21NE3: :H:",
+							"destination": {
+								"name": "Duisburg Hbf Osteingang",
+								"type": "stop"
+							},
+							"name": "Niederflurbus NE 3",
+							"number": "NE 3",
+							"description": "Dinslaken Bf - DU-Walsum - Fahrn - Marxloh - Hamborn - Meiderich - DU-Hbf Osteingang",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						},
+						{
+							"id": "dvg:21916: :R:",
+							"destination": {
+								"name": "Duisburg Godesberger Str.",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 916",
+							"number": "916",
+							"description": "DU-Obermeiderich - Mittelmeiderich Ruhrort - Laar - DU-Beeckerwerth",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						},
+						{
+							"id": "dvg:21916: :H:",
+							"destination": {
+								"name": "Duisburg Sympherstr.",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 916",
+							"number": "916",
+							"description": "DU-Beeckerwerth - Laar - Ruhrort Mittelmeiderich - DU-Obermeiderich",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						},
+						{
+							"id": "dvg:21917: :H:",
+							"destination": {
+								"name": "Duisburg Centrum Westende",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 917",
+							"number": "917",
+							"description": "DU-Hochheide - Homberg - Ruhort - Laar - Beeck - Untermeiderich - DU-Mittelmeiderich",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						},
+						{
+							"id": "dvg:21917: :R:",
+							"destination": {
+								"name": "Duisburg Hochheide Markt",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 917",
+							"number": "917",
+							"description": "DU-Mittelmeiderich - Untermeiderich - Beeck - Laar - Ruhrort - Homberg - DU-Hochheide",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						},
+						{
+							"id": "dvg:29919: :R:",
+							"destination": {
+								"name": "Duisburg Scholtenhofstraße",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 919 E",
+							"number": "919 E",
+							"description": "DU- Neumühl - Röttgersbach - Marxloh - DU-Hamborn - Meiderich",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						},
+						{
+							"id": "dvg:21919: :R:",
+							"destination": {
+								"name": "Duisburg Scholtenhofstraße",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 919",
+							"number": "919",
+							"description": "OB Hauptbahnhof - OB-Alstaden - DU-Obermeiderich - Untermeiderich - Beeck - DU-Laar",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dvg:21919: :H:",
+							"destination": {
+								"name": "Oberhausen Hbf",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 919",
+							"number": "919",
+							"description": "DU-Laar - Beeck - Meiderich - DU-Obermeiderich - OB-Alstaden - OB Hauptbahnhof",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "dvg:21922: :H:",
+							"destination": {
+								"name": "Duisburg Dubliner Str.",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 922",
+							"number": "922",
+							"description": "DU-Mittelmeiderich - Ruhrort Homberg - Asterlagen - Rheinhausen - DU-Friemersheim",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						},
+						{
+							"id": "dvg:21922: :R:",
+							"destination": {
+								"name": "Duisburg Meiderich Bf",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 922",
+							"number": "922",
+							"description": "DU-Friemersheim - Rheinhausen - Asterlagen - Homberg Ruhrort - DU-Mittelmeiderich",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						},
+						{
+							"id": "dvg:21945: :H:",
+							"destination": {
+								"name": "Duisburg MSV Arena",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 945",
+							"number": "945",
+							"description": "Duisburg Hbf Osteingang - Duisburg MSV Arena",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {
+								"id": "20",
+								"name": "DVG AG"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "ems-111731",
+				"version": 17538884,
+				"priority": "veryHigh",
+				"timestamps": {
+					"creation": "2025-01-07T08:57:00Z",
+					"availability": {
+						"from": "2025-01-06T23:00:00Z",
+						"isOpenEnd": true
+					},
+					"validity": [
+						{
+							"from": "2025-01-06T23:00:00Z",
+							"isOpenEnd": true
+						}
+					],
+					"expiration": "2500-12-31T00:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Busse in Attendorn: Die Haltestelle Attendorn Kölner Tor wird nicht mehr bedient",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/9facbfe5-1fce-54da-8870-82ac86253eb2",
+						"content": "<div>Ab sofort kann aus technischen Gr&uuml;nden die Haltestelle&nbsp;<strong>Attendorn K&ouml;lner Tor</strong>&nbsp;von allen Bussen nicht mehr bedient werden. Die Busse werden um eine defekte Sperranlage vorbei geleitet und bedienen anstelle von K&ouml;lner Tor die Haltestelle&nbsp;<strong>St.-Ursula-Schulen</strong>.</div>",
+						"subtitle": "Busse in Attendorn: Die Haltestelle Attendorn Kölner Tor wird nicht mehr bedient",
+						"title": "Busse in Attendorn: Die Haltestelle Attendorn Kölner Tor wird nicht mehr bedient",
+						"smsText": "Linien L520, L521, R61, R62, R98 - Haltestellenausfall - (H) Attendorn, Kölner Tor - Grund: Haltestellensperrung"
+					}
+				],
+				"properties": {
+					"wmlText": "Linien L520, L521, R61, R62, R98 - Haltestellenausfall - (H) Attendorn, Kölner Tor - Grund: Haltestellensperrung",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "9facbfe5-1fce-54da-8870-82ac86253eb2",
+					"eventRef": "c43fa2b5896a1bd52589877e2b968174",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "07/01/2025 00:00 - 31/12/2500 01:00",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "vws:03098: :H:",
+							"destination": {
+								"name": "Ennest Linde",
+								"type": "stop"
+							},
+							"name": "Bus R98",
+							"number": "R98",
+							"description": "Petersburg - Attendorn - Finnentrop",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						},
+						{
+							"id": "vws:03520: :H:",
+							"destination": {
+								"name": "Attendorn ZOB",
+								"type": "stop"
+							},
+							"name": "Bus L520",
+							"number": "L520",
+							"description": "Attendorn - Biekhofen - Attendorn",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						},
+						{
+							"id": "vws:03521: :H:",
+							"destination": {
+								"name": "Attendorn ZOB",
+								"type": "stop"
+							},
+							"name": "Bus L521",
+							"number": "L521",
+							"description": "Attendorn - Ennest - Attendorn",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						},
+						{
+							"id": "vws:03061: :H:",
+							"destination": {
+								"name": "Meinerzh., Bahnhof/ZOB",
+								"type": "stop"
+							},
+							"name": "Bus R61",
+							"number": "R61",
+							"description": "Attendorn - Valbert - Meinerzhagen",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						},
+						{
+							"id": "vws:03062: :H:",
+							"destination": {
+								"name": "Grevenbrück Schule",
+								"type": "stop"
+							},
+							"name": "Bus R62",
+							"number": "R62",
+							"description": "Attendorn - Helden - Grevenbrück",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						},
+						{
+							"id": "vws:03098: :R:",
+							"destination": {
+								"name": "Petersburg Alte Handelsstraße",
+								"type": "stop"
+							},
+							"name": "Bus R98",
+							"number": "R98",
+							"description": "Finnentrop - Attendorn - Petersburg",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05966:70679",
+							"isGlobalId": true,
+							"name": "Attendorn, Kölner Tor",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5966004:1",
+								"name": "Attendorn",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23570679"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopBlocking",
+				"id": "ems-111738",
+				"version": 17526054,
+				"priority": "veryHigh",
+				"timestamps": {
+					"creation": "2025-01-07T12:31:00Z",
+					"availability": {
+						"from": "2025-01-06T23:00:00Z",
+						"isOpenEnd": true
+					},
+					"validity": [
+						{
+							"from": "2025-01-06T23:00:00Z",
+							"isOpenEnd": true
+						}
+					],
+					"expiration": "2500-12-31T00:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Bus R11, R17, N3: Allenbach Sieben Eichen (Sperrung B 508 im Bereich durch Wechsel der Baustellenführung)",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/19415b7b-3206-50ca-b515-ebe10404923f",
+						"content": "<div>\n<div><strong>Aufgrund einer Vollsperrung der B 508 kommt es in der Zeit vom 04.07.2024 bis auf Weiteres auf der B 508 im Bereich der Haltestelle Allenbach Sieben Eichen zu einer ge&auml;nderten Verkehrsf&uuml;hrung. Es ist eine Baustra&szlig;e durch die Stiftswiesen eingerichtet worden. Die Haltestellen Allenbach Stift Keppel sind wieder vollumf&auml;nglich anfahrbar. Die Haltestelle Allenbach Sieben Eichen kann w&auml;hrend der Bauma&szlig;nahme nicht bedient werden. Als Ersatzhaltestelle dienen die Haltestellen: Dahlbruch Hillnh&uuml;tten Ort und Allenbach Stift Keppel.</strong></div>\n<div><br />Aufgrund einer halbseitigen Sperrung der B 508 kam es in der Zeit bis zum 04.07.2024 auf der B 508 im Bereich der Kreuzung Allenbach Stift Keppel bereits zu Behinderungen durch eine Lichtsignalanlage. Die Haltestelle Allenbach Stift Keppel B 508 Fahrtrichtung Kreuztal war bis zuletzt in Richtung Hilchenbach um ca. 100 Meter zur&uuml;ckverlegt worden. Die Schulbusse, die das Gymnasium Stift Keppel andienten, begannen und endeten ausnahmslos an der Haltestelle Allenbach Bahnhofsvorplatz. Diese Baustelle ist nun beendet und die Linienf&uuml;hrung erfolgt nun entsprechend o. g. Wechsel der Baustellenf&uuml;hrung.</div>\n</div>",
+						"subtitle": "Bus R11, R17, N3: Allenbach Sieben Eichen (Sperrung B 508 im Bereich durch Wechsel der Baustellenführung)",
+						"title": "Bus R11, R17, N3: Allenbach Sieben Eichen (Sperrung B 508 im Bereich durch Wechsel der Baustellenführung)",
+						"smsText": "Linien A371, N3, R11 - Haltestellenausfall - (H) Allenbach (Kr Siegen), Sieben Eichen - Grund: Haltestellensperrung"
+					}
+				],
+				"properties": {
+					"wmlText": "Linien A371, N3, R11 - Haltestellenausfall - (H) Allenbach (Kr Siegen), Sieben Eichen - Grund: Haltestellensperrung",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "19415b7b-3206-50ca-b515-ebe10404923f",
+					"eventRef": "95bddd3c5a841d196dfa83504368e2af",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "07/01/2025 00:00 - 31/12/2500 01:00",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "vws:03371: :H:",
+							"destination": {
+								"name": "Hilchenbach Schulzentrum",
+								"type": "stop"
+							},
+							"name": "Bus A371",
+							"number": "A371",
+							"description": "Ruckersfeld / Vormwald  Hilchenbach - Helberhausen",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						},
+						{
+							"id": "vws:030N3: :H:",
+							"destination": {
+								"name": "Hilchenbach Markt",
+								"type": "stop"
+							},
+							"name": "Bus N3",
+							"number": "N3",
+							"description": "Nachtbus Kreuztal - Dahlbruch - Hilchenbach",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						},
+						{
+							"id": "vws:03011: :H:",
+							"destination": {
+								"name": "Helberhausen",
+								"type": "stop"
+							},
+							"name": "Bus R11",
+							"number": "R11",
+							"description": "Kreuztal - Dahlbruch - Hilchenbach - Helberhausen",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						},
+						{
+							"id": "vws:03371: :R:",
+							"destination": {
+								"name": "Helberhausen Grundschule",
+								"type": "stop"
+							},
+							"name": "Bus A371",
+							"number": "A371",
+							"description": "Helberhausen - Hilchenbach  Ruckersfeld / Vormwald",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						},
+						{
+							"id": "vws:030N3: :R:",
+							"destination": {
+								"name": "Kreuztal P+R Bahnhof",
+								"type": "stop"
+							},
+							"name": "Bus N3",
+							"number": "N3",
+							"description": "Nachtbus Hilchenbach - Dahlbruch - Kreuztal",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						},
+						{
+							"id": "vws:03011: :R:",
+							"destination": {
+								"name": "Kreuztal P+R Bahnhof",
+								"type": "stop"
+							},
+							"name": "Bus R11",
+							"number": "R11",
+							"description": "Helberhausen - Hilchenbach - Dahlbruch - Kreuztal",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05970:60913",
+							"isGlobalId": true,
+							"name": "Allenbach (Kr Siegen), Sieben Eichen",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5970020:2",
+								"name": "Allenbach (Kr Siegen)",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23560913"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "ems-112542",
+				"version": 24987958,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2025-03-05T11:53:00Z",
+					"availability": {
+						"from": "2025-03-05T11:51:00Z",
+						"isOpenEnd": true
+					},
+					"validity": [
+						{
+							"from": "2025-03-05T11:51:00Z",
+							"isOpenEnd": true
+						}
+					],
+					"expiration": "2500-12-31T00:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Gütersloh: Haltestellenausfall durch Haltestellensperrung",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/a5e004eb-baff-5eaa-8d20-93a34feaffbb",
+						"content": "<b>Mehrere Linien: </b>Es kommt zu <b>einem Haltestellenausfall</b>.\n<br><br> Dauer: Bis auf Weiteres",
+						"subtitle": "Gütersloh: Haltestellenausfall durch Haltestellensperrung",
+						"title": "Gütersloh: Haltestellenausfall durch Haltestellensperrung",
+						"smsText": "Mehrere Linien: Haltestellenausfall - Gebiete: Gütersloh, Marienfelder Straße, Gütersloh, Pestalozzistraße, Gütersloh, Haegestraße und Gütersloh, Brockhäger Straße - Grund: Haltestellensperrung"
+					}
+				],
+				"properties": {
+					"wmlText": "Mehrere Linien: Haltestellenausfall - Gebiete: Gütersloh, Marienfelder Straße, Gütersloh, Pestalozzistraße, Gütersloh, Haegestraße und Gütersloh, Brockhäger Straße - Grund: Haltestellensperrung",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "unplanned",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "a5e004eb-baff-5eaa-8d20-93a34feaffbb",
+					"eventRef": "511ad9b2360a3e347dad85e225693d82",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "05/03/2025 12:51 - 31/12/2500 01:00",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"stops": [
+						{
+							"id": "de:05754:5841",
+							"isGlobalId": true,
+							"name": "Gütersloh, Marienfelder Straße",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5754008:6",
+								"name": "Gütersloh",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23005841"
+							}
+						},
+						{
+							"id": "de:05754:5874",
+							"isGlobalId": true,
+							"name": "Gütersloh, Pestalozzistraße",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5754008:6",
+								"name": "Gütersloh",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23005874"
+							}
+						},
+						{
+							"id": "de:05754:5785",
+							"isGlobalId": true,
+							"name": "Gütersloh, Haegestraße",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5754008:6",
+								"name": "Gütersloh",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23005785"
+							}
+						},
+						{
+							"id": "de:05754:5741",
+							"isGlobalId": true,
+							"name": "Gütersloh, Brockhäger Straße",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5754008:6",
+								"name": "Gütersloh",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23005741"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "routeBlocking",
+				"id": "ems-115762",
+				"version": 3965398,
+				"priority": "veryLow",
+				"blockingType": "1",
+				"timestamps": {
+					"creation": "2025-12-08T13:12:00Z",
+					"availability": {
+						"from": "2025-12-08T13:00:00Z",
+						"to": "2026-12-31T22:59:00Z"
+					},
+					"validity": [
+						{
+							"from": "2025-12-08T13:00:00Z",
+							"to": "2026-12-31T23:00:00Z"
+						}
+					],
+					"expiration": "2026-12-31T23:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Paderborn Westfriedhof: Linie 10 Umleitung wegen einer Baustelle (bis auf Weiteres)",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/d1b1e2ec-1e34-5cd2-a53a-12bcbe1363f6",
+						"content": "<b>Linie<b> 10 </b>: </b>Zwischen <b>(H) Paderborn, Pontanusstraße</b> und <b>(H) Paderborn, Technisches Rathaus</b> kommt es zu <b>einem Haltestellenausfall</b>.<br><br> Dauer: 08.12.25, 14:00 Uhr bis 01.01.27, 00:00 Uhr<br><br>Für die Linie <b> 10 </b> gilt:<br>Die Haltestelle <b>(H) Paderborn, Westfriedhof</b> wird nicht bedient.",
+						"subtitle": "Paderborn Westfriedhof: Linie 10 Umleitung wegen einer Baustelle (bis auf Weiteres)",
+						"title": "Paderborn Westfriedhof: Linie 10 Umleitung wegen einer Baustelle (bis auf Weiteres)",
+						"smsText": "Linie 10 : Haltestellenausfall - Zwischen (H) Paderborn, Pontanusstraße und (H) Paderborn, Technisches Rathaus - Grund: Haltestellensperrung",
+						"attachments": [
+							{
+								"ID": "0",
+								"type": "image/jpeg",
+								"path": "https://ems-web.westfalenfahrplan.de/s/GCOTJ",
+								"virtPath": "https://ems-web.westfalenfahrplan.de/s/GCOTJ",
+								"linkText": "Kloecknerstraße.jpg",
+								"linkTarget": "_blank",
+								"size": 121972
+							}
+						]
+					}
+				],
+				"properties": {
+					"wmlText": "Linie 10 : Haltestellenausfall - Zwischen (H) Paderborn, Pontanusstraße und (H) Paderborn, Technisches Rathaus - Grund: Haltestellensperrung",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"R": "0",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "d1b1e2ec-1e34-5cd2-a53a-12bcbe1363f6",
+					"eventRef": "215eb3e141ad2715dba1d8ef27febda6",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "08/12/2025 14:00 - 01/01/2027 00:00",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "vph:63010: :H:",
+							"destination": {
+								"name": "Paderborn, Waldenburger Straße",
+								"type": "stop"
+							},
+							"name": "Bus 10",
+							"number": "10",
+							"description": "Stadtbus Paderborn Ringlinie Schloß Neuhaus - Schloß Neuhaus Bf - Mastbruch - Stadtheide - Steubenstraße - Uni/Südring - Breslauer Straße - Frankfurter Weg - Heinz-Nixdorf-Ring - Schloß Neuhaus",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "63",
+								"name": "PaderSprinter"
+							}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05774:7098",
+							"isGlobalId": true,
+							"name": "Paderborn, Pontanusstraße",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5774032:24",
+								"name": "Paderborn",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23207098"
+							}
+						},
+						{
+							"id": "de:05774:7123",
+							"isGlobalId": true,
+							"name": "Paderborn, Westfriedhof",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5774032:24",
+								"name": "Paderborn",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23207123"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "lineInfo",
+				"id": "ems-115961",
+				"version": 1,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-01-06T14:46:00Z",
+					"availability": {
+						"from": "2026-01-06T14:41:00Z",
+						"isOpenEnd": true
+					},
+					"validity": [
+						{
+							"from": "2026-01-06T15:00:00Z",
+							"isOpenEnd": true
+						}
+					],
+					"expiration": "2500-12-31T00:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Lüdenscheid: Sperrung der Versestraße Teil II",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/4ef8b134-06b1-5d3a-8254-c0387389ae14",
+						"content": "<div>\n<div>L&uuml;denscheid: Sperrung der Versestra&szlig;e Teil II<br /><br /></div>\n<div>Betroffene Linien:&nbsp;42, 243<br /><br /></div>\n<div>Wegfall der Haltestelle(n):&nbsp;Platehof, Br&uuml;ninghausen Schulweg, Br&uuml;ninghauser Halle<br /><br /></div>\n<div>Ersatzhaltestelle: Br&uuml;ninghausen H&uuml;gelstra&szlig;e<br /><br /></div>\n<div>Aufgrund von Stra&szlig;enbauarbeiten unter Vollsperrung verkehren die Fahrten der Linie 42 mit dem Ziel &bdquo;Br&uuml;ninghauser Halle&ldquo; ersatzweise zur Endhaltestelle &bdquo;Niederschemm&ldquo;.<br /><br /></div>\n<div>Fahrten der Linie 243 f&uuml;hren nicht &uuml;ber die Haltestelle &bdquo;Br&uuml;ninghauser Halle&ldquo;.</div>\n</div>",
+						"subtitle": "Lüdenscheid: Sperrung der Versestraße Teil II",
+						"title": "Lüdenscheid: Sperrung der Versestraße Teil II",
+						"smsText": "Lüdenscheid: Sperrung der Versestraße Teil II"
+					}
+				],
+				"properties": {
+					"wmlText": "Lüdenscheid: Sperrung der Versestraße Teil II",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "4ef8b134-06b1-5d3a-8254-c0387389ae14",
+					"eventRef": "576f4cd025359815274ea4371609da65",
+					"EquipmentReason": "constructionWork",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "06/01/2026 16:00 - 31/12/2500 01:00",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "mvg:10042:A:H:",
+							"destination": {
+								"name": "Lüd., Brüninghausen",
+								"type": "stop"
+							},
+							"name": "Stadtbus 42",
+							"number": "42",
+							"description": "Lüdenscheid, Noell - Gevelndorf - Kreishaus - Sauerfeld ZOB - Klinikum Hellersen - Kalve - Brüninghauser Halle / Niederschemm Wendestelle",
+							"product": {
+								"id": 0,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						},
+						{
+							"id": "mvg:10243:A:R:",
+							"destination": {
+								"name": "Lüd., Am Waldberg",
+								"type": "stop"
+							},
+							"name": "Stadtbus 243",
+							"number": "243",
+							"description": "Lüdenscheid, Geschw. Scholl Gymn. - Wefelshohl - Brüninghausen - (Wenninghauser Weg) - Wettringhof - Bellmerei",
+							"product": {
+								"id": 0,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						},
+						{
+							"id": "mvg:10042:A:R:",
+							"destination": {
+								"name": "Lüd., Noell",
+								"type": "stop"
+							},
+							"name": "Stadtbus 42",
+							"number": "42",
+							"description": "Lüdenscheid, Niederschemm Wendestelle/Brüninghauser Halle - Kalve - Klinikum Hellersen - Sauerfeld ZOB - Kreishaus - Gevelndorf - Noell",
+							"product": {
+								"id": 0,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						},
+						{
+							"id": "mvg:10243:A:H:",
+							"destination": {
+								"name": "Lüd., Geschwister Scholl Gymnasium",
+								"type": "stop"
+							},
+							"name": "Stadtbus 243",
+							"number": "243",
+							"description": "Lüdenscheid, Schmale u. Schulte - Wettringhof - Altena, Rosmart - Lüdenscheid, Brüninghausen - Schule Wefelshohl",
+							"product": {
+								"id": 0,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "lineInfo",
+				"id": "ems-118472",
+				"version": 1,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-06-24T08:24:00Z",
+					"availability": {
+						"from": "2026-06-24T08:22:00Z",
+						"isOpenEnd": true
+					},
+					"validity": [
+						{
+							"from": "2026-06-28T22:01:00Z",
+							"isOpenEnd": true
+						}
+					],
+					"expiration": "2500-12-31T00:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Nachrodt-Wiblingwerde: Sperrung Umfahrung am Hallenbad",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/a63b0eaa-2471-5b3a-87f3-2c079f047a54",
+						"content": "<div>Nachrodt-Wiblingwerde: Sperrung Umfahrung am Hallenbad<br />&nbsp;<br />Betroffene Linien: 49.249<br />&nbsp;<br />Wegfall der Haltestelle(n): Holensiepen<br />&nbsp;<br />Ersatzhaltestelle: Im Bereich des Hallenbads<br />&nbsp;<br />Aufgrund von Arbeiten an Versorgungsleitungen wird der Platz vor der Schwimmhalle Holensiepen f&uuml;r den Busverkehr gesperrt.</div>\n<div><br />Aus diesem Grunde werden die Haltestellen &bdquo;Holensiepen&ldquo; in Richtung Nachrodt verlegt.</div>",
+						"subtitle": "Nachrodt-Wiblingwerde: Sperrung Umfahrung am Hallenbad",
+						"title": "Nachrodt-Wiblingwerde: Sperrung Umfahrung am Hallenbad",
+						"smsText": "Nachrodt-Wiblingwerde: Sperrung Umfahrung am Hallenbad"
+					}
+				],
+				"properties": {
+					"wmlText": "Nachrodt-Wiblingwerde: Sperrung Umfahrung am Hallenbad",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "a63b0eaa-2471-5b3a-87f3-2c079f047a54",
+					"eventRef": "591c9e76121b69754f6ee011bd84f80e",
+					"EquipmentReason": "constructionWork",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "29/06/2026 00:01 - 31/12/2500 01:00",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "mvg:10249:A:H:",
+							"destination": {
+								"name": "Altena, Am Markaner ZOB",
+								"type": "stop"
+							},
+							"name": "Stadtbus 249",
+							"number": "249",
+							"product": {
+								"id": 0,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						},
+						{
+							"id": "mvg:10049:A:H:",
+							"destination": {
+								"name": "Altena, Großendrescheid",
+								"type": "stop"
+							},
+							"name": "Regionalbus 49",
+							"number": "49",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						},
+						{
+							"id": "mvg:10249:A:R:",
+							"destination": {
+								"name": "Nachrodt, Amtshaus",
+								"type": "stop"
+							},
+							"name": "Stadtbus 249",
+							"number": "249",
+							"product": {
+								"id": 0,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						},
+						{
+							"id": "mvg:10049:A:R:",
+							"destination": {
+								"name": "Lüd., Hoher Hagen",
+								"type": "stop"
+							},
+							"name": "Regionalbus 49",
+							"number": "49",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "lineInfo",
+				"id": "ems-118870",
+				"version": 1,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-07-13T04:27:00Z",
+					"availability": {
+						"from": "2026-07-13T04:25:00Z",
+						"isOpenEnd": true
+					},
+					"validity": [
+						{
+							"from": "2026-07-19T22:01:00Z",
+							"isOpenEnd": true
+						}
+					],
+					"expiration": "2500-12-31T00:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Menden: Sperrung der Lendringser Hauptstraße Teil III",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/db5a3239-0b42-5ec1-8925-f009f9347c9f",
+						"content": "<div>Menden: Sperrung der Lendringser Hauptstra&szlig;e Teil III</div>\n<div>&nbsp;</div>\n<div>Betroffene Linien: 21, 22, 221, 132</div>\n<div><br />Beginn: Montag, den 20.07.2026 &ndash; ab Betriebsbeginn</div>\n<div><br />Ende: Ende 2026</div>\n<div><br />Wegfall der Haltestelle(n): Bieberbergstra&szlig;e, Sparkasse</div>\n<div>&nbsp;</div>\n<div>Ersatzhaltestelle(n): in der Meierfrankenfeldstra&szlig;e</div>\n<div>&nbsp;</div>\n<div>Wegen Kanalbauma&szlig;nahme und dem Ausbau der &bdquo;Lendringser Lebensader&ldquo; wird die Lendringser Hauptstra&szlig;e zwischen den Stra&szlig;en Fischkuhle und Bieberberg voll gesperrt.</div>\n<div><br />Die Linien 21, 221 fahren vom Habicht kommend links &uuml;ber die Meierfrankenfeldstra&szlig;e in den regul&auml;ren Linienweg. Die R&uuml;ckfahrten erfolgen sinngem&auml;&szlig;.</div>\n<div><br />Die Linien 22,132 fahren von Menden kommend links in die Stra&szlig;e Bieberberg, dann rechts weiter &uuml;ber die Meierfrankenfeldstra&szlig;e in den regul&auml;ren Linienweg. Die R&uuml;ckfahrten erfolgen sinngem&auml;&szlig;.</div>\n<div>&nbsp;</div>",
+						"subtitle": "Menden: Sperrung der Lendringser Hauptstraße Teil III",
+						"title": "Menden: Sperrung der Lendringser Hauptstraße Teil III",
+						"smsText": "Menden: Sperrung der Lendringser Hauptstraße Teil III"
+					}
+				],
+				"properties": {
+					"wmlText": "Menden: Sperrung der Lendringser Hauptstraße Teil III",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "db5a3239-0b42-5ec1-8925-f009f9347c9f",
+					"eventRef": "cc94be0c69d39d2fc887845f4e57653c",
+					"EquipmentReason": "constructionWork",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "20/07/2026 00:01 - 31/12/2500 01:00",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "mvg:10021:A:H:",
+							"destination": {
+								"name": "Menden, Auf der Heese",
+								"type": "stop"
+							},
+							"name": "Stadtbus 21",
+							"number": "21",
+							"product": {
+								"id": 0,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						},
+						{
+							"id": "mvg:10221:A:H:",
+							"destination": {
+								"name": "Menden, Auf der Heese",
+								"type": "stop"
+							},
+							"name": "Stadtbus 221",
+							"number": "221",
+							"product": {
+								"id": 0,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						},
+						{
+							"id": "mvg:10022:A:H:",
+							"destination": {
+								"name": "Iserl., Rombrock",
+								"type": "stop"
+							},
+							"name": "Regionalbus 22",
+							"number": "22",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						},
+						{
+							"id": "vgm:92132: :H:",
+							"destination": {
+								"name": "Balve, Schulzentrum",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 132",
+							"number": "132",
+							"description": "Fröndenberg - Menden - Balve - Neuenrade",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "08",
+								"name": "WB Westfalen Bus GmbH"
+							}
+						},
+						{
+							"id": "mvg:10021:A:R:",
+							"destination": {
+								"name": "Menden, Platte Heide Schule",
+								"type": "stop"
+							},
+							"name": "Stadtbus 21",
+							"number": "21",
+							"product": {
+								"id": 0,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						},
+						{
+							"id": "mvg:10221:A:R:",
+							"destination": {
+								"name": "Menden, Platte Heide Schule",
+								"type": "stop"
+							},
+							"name": "Stadtbus 221",
+							"number": "221",
+							"product": {
+								"id": 0,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						},
+						{
+							"id": "mvg:10022:A:R:",
+							"destination": {
+								"name": "Menden, Industr. Holzener Str.",
+								"type": "stop"
+							},
+							"name": "Regionalbus 22",
+							"number": "22",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "10",
+								"name": "MVG Märkische Verkehrsgesellschaft GmbH"
+							}
+						},
+						{
+							"id": "vgm:92132: :R:",
+							"destination": {
+								"name": "Fröndenberg, Bahnhof P+R",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 132",
+							"number": "132",
+							"description": "Neuenrade - Balve - Menden - Fröndenberg",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "08",
+								"name": "WB Westfalen Bus GmbH"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "ems-120785",
+				"version": 3281362,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-10-23T11:11:00Z",
+					"availability": {
+						"from": "2026-10-23T02:00:00Z",
+						"to": "2026-12-23T22:50:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-10-23T02:00:00Z",
+							"to": "2026-12-23T22:50:00Z"
+						}
+					],
+					"expiration": "2026-12-23T22:50:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Epe (Westf): Haltestellenausfälle durch Streckensperrung",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/b50c856c-6ad8-59d5-bada-7d4398a8a6b3",
+						"content": "<b>Linien<b> 783</b>,<b> 783 </b>und<b> R77 </b>: </b>An den <b>(H) Epe (Westf), Am Königsweg, (H) Epe (Westf), Rübezahlsiedlung, (H) Epe (Westf), In den Kämpen, (H) Epe (Westf), Nienkamp, (H) Epe (Westf), Georgschule</b> und <b>(H) Epe (Westf), Wilhelmstr.</b> kommt es zu <b>Haltestellenausfällen</b>.<br><br> Dauer: 23.10.26, 04:00 Uhr bis 23.12.26, 23:50 Uhr<br><br>Für die Linien<b> 783 </b>und<b> R77 </b>gilt: Die Haltestellen werden nicht angefahren. Die Ersatzhaltestelle ist \"Wöltermannweg\" auf der Nienborger Straße. Von Gronau Richtung Ahaus wird der reguläre Linienweg gefahren.",
+						"subtitle": "Epe (Westf): Haltestellenausfälle durch Streckensperrung",
+						"title": "Epe (Westf): Haltestellenausfälle durch Streckensperrung",
+						"smsText": "Linien 783, 783 und R77 : Haltestellenausfälle - (H) Epe (Westf), Am Königsweg, (H) Epe (Westf), Rübezahlsiedlung, (H) Epe (Westf), In den Kämpen, (H) Epe (Westf), Nienkamp, (H) Epe (Westf), Georgschule und (H) Epe (Westf), Wilhelmstr. - Grund: Streckensperrung",
+						"additionalLinks": [
+							{
+								"id": "-1",
+								"url": "https://www.rvm-online.de/",
+								"urlText": "Webseite der Regionalverkehr Münsterland GmbH",
+								"subtitle": "",
+								"properties": {
+									"linkTarget": "_blank"
+								}
+							},
+							{
+								"id": "-1",
+								"url": "https://www.bus-und-bahn-im-muensterland.de",
+								"urlText": "Informationen rund um Bus und Bahn im Münsterland",
+								"subtitle": "",
+								"properties": {
+									"linkTarget": "_blank"
+								}
+							},
+							{
+								"id": "-1",
+								"url": "https://www.westfalentarif.de/",
+								"urlText": "Informationen rund um den WestfalenTarif",
+								"subtitle": "",
+								"properties": {
+									"linkTarget": "_blank"
+								}
+							}
+						]
+					}
+				],
+				"properties": {
+					"wmlText": "Linien 783, 783 und R77 : Haltestellenausfälle - (H) Epe (Westf), Am Königsweg, (H) Epe (Westf), Rübezahlsiedlung, (H) Epe (Westf), In den Kämpen, (H) Epe (Westf), Nienkamp, (H) Epe (Westf), Georgschule und (H) Epe (Westf), Wilhelmstr. - Grund: Streckensperrung",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"PS": "s",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "b50c856c-6ad8-59d5-bada-7d4398a8a6b3",
+					"eventRef": "f11de9e4162b74e5268cdfa310a934be",
+					"MiscellaneousReason": "routeBlockage",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "23/10/2026 04:00 - 23/12/2026 23:50",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "vgm:30783: :R:",
+							"destination": {
+								"name": "Gronau, Bahnhof",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 783",
+							"number": "783",
+							"description": "Heek - Epe - Gronau",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:30783: :H:",
+							"destination": {
+								"name": "Heek, Kreuzschule",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 783",
+							"number": "783",
+							"description": "Gronau - Epe - Heek",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:30077: :R:",
+							"destination": {
+								"name": "Heek, Donnerberg",
+								"type": "stop"
+							},
+							"name": "RegioBus R77",
+							"number": "R77",
+							"description": "Ahaus - Heek - Nienborg - Epe - Gronau",
+							"product": {
+								"id": 11,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05554:61452",
+							"isGlobalId": true,
+							"name": "Epe (Westf), Am Königsweg",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5554020:6",
+								"name": "Epe (Westf)",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24061452"
+							}
+						},
+						{
+							"id": "de:05554:64231",
+							"isGlobalId": true,
+							"name": "Epe (Westf), Rübezahlsiedlung",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5554020:6",
+								"name": "Epe (Westf)",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24064231"
+							}
+						},
+						{
+							"id": "de:05554:16681",
+							"isGlobalId": true,
+							"name": "Epe (Westf), In den Kämpen",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5554020:6",
+								"name": "Epe (Westf)",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24016681"
+							}
+						},
+						{
+							"id": "de:05554:16525",
+							"isGlobalId": true,
+							"name": "Epe (Westf), Nienkamp",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5554020:6",
+								"name": "Epe (Westf)",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24016525"
+							}
+						},
+						{
+							"id": "de:05554:16524",
+							"isGlobalId": true,
+							"name": "Epe (Westf), Georgschule",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5554020:6",
+								"name": "Epe (Westf)",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24016524"
+							}
+						},
+						{
+							"id": "de:05554:16680",
+							"isGlobalId": true,
+							"name": "Epe (Westf), Wilhelmstr.",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5554020:6",
+								"name": "Epe (Westf)",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24016680"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "lineInfo",
+				"id": "ems-120882",
+				"version": 516307,
+				"priority": "veryHigh",
+				"timestamps": {
+					"creation": "2026-10-30T06:52:00Z",
+					"availability": {
+						"from": "2026-11-01T23:00:00Z",
+						"to": "2026-12-31T22:59:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-11-01T23:00:00Z",
+							"to": "2026-12-31T23:00:00Z"
+						}
+					],
+					"expiration": "2026-12-31T23:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Bus L520: Attendorn Ennester Tor <> Biekhofen Luke (Haltestellenausfälle ab dem 02.11. bis zum 31.12.2026)",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/26ca3639-b417-55a7-afc4-0a659271fa2b",
+						"content": "<div>Die Busse der L520 werden, aufgrund von Bauarbeiten in der Stra&szlig;e &bdquo;Am Hettmecker Teich&ldquo; in Biekhofen, im o.g. Zeitraum umgeleitet. Die Haltestellen&nbsp;<strong>Attendorn Hettmecker Teich</strong>, <strong>Biekhofen Am Noacken</strong> und&nbsp;<strong>Biekhofen</strong> <strong>Luke</strong> k&ouml;nnen w&auml;hrend der Bauma&szlig;nahme nicht angedient werden. Als Ersatz werden Ersatzhaltestellen errichtet sein.&nbsp;&nbsp;</div>\n<div>&nbsp;</div>\n<div>Details entnehmen Sie bitte aus dem auf folgenden <a href=\"https://www.zws-online.de/fileadmin/Alte_Webseite/contents/1_aktuelles/1_1_aktuelle_meldungen/2026/11/L520.pdf\" target=\"_blank\" rel=\"noopener\">Baustellenfahrplan</a>.</div>",
+						"subtitle": "Bus L520: Attendorn Ennester Tor <> Biekhofen Luke (Haltestellenausfälle ab dem 02.11. bis zum 31.12.2026)",
+						"title": "Bus L520: Attendorn Ennester Tor <> Biekhofen Luke (Haltestellenausfälle ab dem 02.11. bis zum 31.12.2026)",
+						"smsText": "Linie L520 : Haltestellenausfälle - Zwischen (H) Attendorn, Ennester Tor und (H) Biekhofen, Luke - Grund: Baumaßnahme"
+					}
+				],
+				"properties": {
+					"wmlText": "Linie L520 : Haltestellenausfälle - Zwischen (H) Attendorn, Ennester Tor und (H) Biekhofen, Luke - Grund: Baumaßnahme",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "26ca3639-b417-55a7-afc4-0a659271fa2b",
+					"eventRef": "713c658300760d8d2a371ef2aa7682d7",
+					"EquipmentReason": "constructionWork",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "02/11/2026 00:00 - 01/01/2027 00:00",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "vws:03520: :H:",
+							"destination": {
+								"name": "Attendorn ZOB",
+								"type": "stop"
+							},
+							"name": "Bus L520",
+							"number": "L520",
+							"description": "Attendorn - Biekhofen - Attendorn",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "91",
+								"name": "Verkehrsbetriebe Westfalen-Süd"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "ems-121338",
+				"version": 161,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-11-25T14:43:00Z",
+					"availability": {
+						"from": "2026-11-25T03:00:00Z",
+						"isOpenEnd": true
+					},
+					"validity": [
+						{
+							"from": "2026-11-25T03:00:00Z",
+							"isOpenEnd": true
+						}
+					],
+					"expiration": "2500-12-31T00:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Scharfenberg(Brilon): Haltestellenverlegung durch Baumaßnahme",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/b402fa7d-adf3-5713-a9e2-91627da7bcb5",
+						"content": "<b>Linie<b> 481 </b>: </b>An der <b>(H) Scharfenberg(Brilon), Franz-Rinsche-Straße</b> kommt es zu <b>einer Haltestellenverlegung</b>.<br><br> Dauer: Bis auf Weiteres<br><br>Die Haltestelle wird nicht angefahren. Betroffen ist nur die Fahrtrichtung Brilon. Eine Ersatzhaltestelle wurde 50 Meter vorher aufgestellt.",
+						"subtitle": "Scharfenberg(Brilon): Haltestellenverlegung durch Baumaßnahme",
+						"title": "Scharfenberg(Brilon): Haltestellenverlegung durch Baumaßnahme",
+						"smsText": "Linie 481 : Haltestellenverlegung - (H) Scharfenberg(Brilon), Franz-Rinsche-Straße - Grund: Baumaßnahme",
+						"additionalLinks": [
+							{
+								"id": "-1",
+								"url": "https://www.rlg-online.de/",
+								"urlText": "Homepage der Regionalverkehr Ruhr-Lippe GmbH",
+								"subtitle": "",
+								"properties": {
+									"linkTarget": "_blank"
+								}
+							},
+							{
+								"id": "-1",
+								"url": "https://www.westfalentarif.de/start",
+								"urlText": "Informationen rund um den WestfalenTarif",
+								"subtitle": "",
+								"properties": {
+									"linkTarget": "_blank"
+								}
+							}
+						]
+					}
+				],
+				"properties": {
+					"wmlText": "Linie 481 : Haltestellenverlegung - (H) Scharfenberg(Brilon), Franz-Rinsche-Straße - Grund: Baumaßnahme",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"PS": "\"\"",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "b402fa7d-adf3-5713-a9e2-91627da7bcb5",
+					"eventRef": "429a3765e8ffd87e91105d5a69cb29c3",
+					"EquipmentReason": "constructionWork",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "25/11/2026 04:00 - 31/12/2500 01:00",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "vgm:42481: :R:",
+							"destination": {
+								"name": "Alme, Grundschule",
+								"type": "stop"
+							},
+							"name": "Bus (lokal) 481",
+							"number": "481",
+							"description": "Alme - Wülfte - Scharfenberg - Brilon",
+							"product": {
+								"id": 3,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "05",
+								"name": "Regionalverkehr Ruhr-Lippe GmbH"
+							}
+						},
+						{
+							"id": "vgm:42481: :H:",
+							"destination": {
+								"name": "Altenbüren, Kirche",
+								"type": "stop"
+							},
+							"name": "Bus (lokal) 481",
+							"number": "481",
+							"description": "Brilon - Scharfenberg - Wülfte - Alme",
+							"product": {
+								"id": 3,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "05",
+								"name": "Regionalverkehr Ruhr-Lippe GmbH"
+							}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05958:11377",
+							"isGlobalId": true,
+							"name": "Scharfenberg(Brilon), Franz-Rinsche-Straße",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5958012:17",
+								"name": "Scharfenberg(Brilon)",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24011377"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "ems-121536",
+				"version": 549585,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-12-09T06:23:00Z",
+					"availability": {
+						"from": "2026-12-09T03:00:00Z",
+						"to": "2026-12-22T22:50:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-12-09T03:00:00Z",
+							"to": "2026-12-22T22:50:00Z"
+						}
+					],
+					"expiration": "2026-12-22T22:50:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Ahlen (Westf): Haltestellenausfall durch Baustelle",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/e51dfd33-b82f-54ed-a6d7-2c3ed47d902d",
+						"content": "<b>Linien<b> 353</b>,<b> 456</b>,<b> C5</b>,<b> C6 </b>und<b> R55 </b>: </b>An der <b>(H) Ahlen (Westf), Rathaus</b> kommt es zu <b>einem Haltestellenausfall</b>.<br><br> Dauer: 09.12.26, 04:00 Uhr bis 22.12.26, 23:50 Uhr<br><br>Die Haltestelle wird nicht angefahren.",
+						"subtitle": "Ahlen (Westf): Haltestellenausfall durch Baustelle",
+						"title": "Ahlen (Westf): Haltestellenausfall durch Baustelle",
+						"smsText": "Linien 353, 456, C5, C6 und R55 : Haltestellenausfall - (H) Ahlen (Westf), Rathaus - Grund: Baustelle",
+						"additionalLinks": [
+							{
+								"id": "-1",
+								"url": "https://www.rvm-online.de/",
+								"urlText": "Homepage der Regionalverkehr Münsterland GmbH",
+								"subtitle": "",
+								"properties": {
+									"linkTarget": "_blank"
+								}
+							},
+							{
+								"id": "-1",
+								"url": "https://www.westfalentarif.de/start",
+								"urlText": "Informationen rund um den WestfalenTarif",
+								"subtitle": "",
+								"properties": {
+									"linkTarget": "_blank"
+								}
+							}
+						]
+					}
+				],
+				"properties": {
+					"wmlText": "Linien 353, 456, C5, C6 und R55 : Haltestellenausfall - (H) Ahlen (Westf), Rathaus - Grund: Baustelle",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"PS": "\"\"",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "e51dfd33-b82f-54ed-a6d7-2c3ed47d902d",
+					"eventRef": "c265d016fdca5bf0ad187e8174797915",
+					"EquipmentReason": "constructionWork",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "09/12/2026 04:00 - 22/12/2026 23:50",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "vgm:34353: :H:",
+							"destination": {
+								"name": "Ahlen, Bahnhof",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 353",
+							"number": "353",
+							"description": "(Hamm -) Heessen - Ahlen",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:34456: :H:",
+							"destination": {
+								"name": "Ahlen, Spilbrink",
+								"type": "stop"
+							},
+							"name": "Bus (lokal) 456",
+							"number": "456",
+							"description": "Brockh./Borbein - Martinschule - Bahnhof - Städt. Sekundarschule",
+							"product": {
+								"id": 3,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:34106: :R:",
+							"destination": {
+								"name": "Ahlen, Bahnhof",
+								"type": "stop"
+							},
+							"name": "StadtBus C6",
+							"number": "C6",
+							"description": "Glückaufplatz - Im Pattenmeicheln - Bahnhof",
+							"product": {
+								"id": 6,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:34055: :H:",
+							"destination": {
+								"name": "Ahlen, St. Michael",
+								"type": "stop"
+							},
+							"name": "RegioBus R55",
+							"number": "R55",
+							"description": "Sendenhorst - Ahlen",
+							"product": {
+								"id": 11,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:34353: :R:",
+							"destination": {
+								"name": "Hamm, Hbf./Willy-Brandt-Platz",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 353",
+							"number": "353",
+							"description": "Ahlen - Heessen (- Hamm)",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:34456: :R:",
+							"destination": {
+								"name": "Brockhausen, Untiedt",
+								"type": "stop"
+							},
+							"name": "Bus (lokal) 456",
+							"number": "456",
+							"description": "Städt. Sekundarschule - Bahnhof - Martinschule - Borbein/Brockh.",
+							"product": {
+								"id": 3,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:34105: :H:",
+							"destination": {
+								"name": "Ahlen, Bahnhof",
+								"type": "stop"
+							},
+							"name": "StadtBus C5",
+							"number": "C5",
+							"description": "Bahnhof - Am Brüggel - Winkelstr. - Bahnhof",
+							"product": {
+								"id": 6,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:34106: :H:",
+							"destination": {
+								"name": "Ahlen, Humboldtstr.",
+								"type": "stop"
+							},
+							"name": "StadtBus C6",
+							"number": "C6",
+							"description": "Bahnhof - Im Pattenmeicheln - Glückaufplatz",
+							"product": {
+								"id": 6,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:34055: :R:",
+							"destination": {
+								"name": "Sendenhorst, Feldmann",
+								"type": "stop"
+							},
+							"name": "RegioBus R55",
+							"number": "R55",
+							"description": "Ahlen - Sendenhorst",
+							"product": {
+								"id": 11,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05570:14680",
+							"isGlobalId": true,
+							"name": "Ahlen (Westf), Rathaus",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5570004:1",
+								"name": "Ahlen (Westf)",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24014680"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "ems-121631",
+				"version": 81,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-12-17T06:53:00Z",
+					"availability": {
+						"from": "2026-12-17T06:53:00Z",
+						"to": "2026-12-22T13:53:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-12-17T06:53:00Z",
+							"to": "2026-12-22T13:53:00Z"
+						}
+					],
+					"expiration": "2026-12-22T13:53:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Münster (Westf): Haltestellenverlegung durch Baustelle",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/3942b68d-f49e-5d7b-a3ac-37b1a6fb59e7",
+						"content": "<b>Linien<b> 7 </b>und<b> T7A </b>: </b>An der <b>(H) Münster (Westf), Holtschulte</b> kommt es zu <b>einer Haltestellenverlegung</b>.<br><br> Dauer: 17.12.26, 07:53 Uhr bis 22.12.26, 14:50 Uhr<br><br>Eine Ersatzhaltestelle ist eingerichtet. Die Ersatzhaltestelle befindet sich in ca. 200 Meter Richtung Wiedaustraße.",
+						"subtitle": "Münster (Westf): Haltestellenverlegung durch Baustelle",
+						"title": "Münster (Westf): Haltestellenverlegung durch Baustelle",
+						"smsText": "Linien 7 und T7A : Haltestellenverlegung - (H) Münster (Westf), Holtschulte - Grund: Baustelle"
+					}
+				],
+				"properties": {
+					"wmlText": "Linien 7 und T7A : Haltestellenverlegung - (H) Münster (Westf), Holtschulte - Grund: Baustelle",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"PS": "\"\"",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "3942b68d-f49e-5d7b-a3ac-37b1a6fb59e7",
+					"eventRef": "110f1fc9bccaf3a3fda551e61fb899ef",
+					"EquipmentReason": "constructionWork",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "17/12/2026 07:53 - 22/12/2026 14:53",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "vgm:32007: :H:",
+							"destination": {
+								"name": "Münster (Westf)  Hauptbahnhof",
+								"type": "stop"
+							},
+							"name": "StadtBus 7",
+							"number": "7",
+							"description": "Ottmarsbocholt - Münster",
+							"product": {
+								"id": 6,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "01",
+								"name": "Stadtwerke Münster GmbH"
+							}
+						},
+						{
+							"id": "vgm:32941: :H:",
+							"destination": {
+								"name": "Münster (Westf)  Hauptbahnhof",
+								"type": "stop"
+							},
+							"name": "StadtBus 7",
+							"number": "7",
+							"description": "Ottmarsbocholt - Münster",
+							"product": {
+								"id": 6,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "01",
+								"name": "Stadtwerke Münster GmbH"
+							}
+						},
+						{
+							"id": "vgm:13407: :H:",
+							"destination": {
+								"name": "Münster Werneweg",
+								"type": "stop"
+							},
+							"name": "TaxiBus T7A",
+							"number": "T7A",
+							"description": "Alexianer Campus - Werneweg",
+							"product": {
+								"id": 9,
+								"class": 10,
+								"iconId": 8
+							},
+							"operator": {
+								"id": "01",
+								"name": "Stadtwerke Münster GmbH"
+							}
+						},
+						{
+							"id": "vgm:32007: :R:",
+							"destination": {
+								"name": "Münster (Westf), Alexianerweg",
+								"type": "stop"
+							},
+							"name": "StadtBus 7",
+							"number": "7",
+							"description": "Münster - Ottmarsbocholt",
+							"product": {
+								"id": 6,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "01",
+								"name": "Stadtwerke Münster GmbH"
+							}
+						},
+						{
+							"id": "vgm:32941: :R:",
+							"destination": {
+								"name": "Münster Alexianer-Campus",
+								"type": "stop"
+							},
+							"name": "StadtBus 7",
+							"number": "7",
+							"description": "Münster - Ottmarsbocholt",
+							"product": {
+								"id": 6,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "01",
+								"name": "Stadtwerke Münster GmbH"
+							}
+						},
+						{
+							"id": "vgm:13407: :R:",
+							"destination": {
+								"name": "Münster Alexianer-Campus",
+								"type": "stop"
+							},
+							"name": "TaxiBus T7A",
+							"number": "T7A",
+							"description": "Werneweg - Alexianer Campus",
+							"product": {
+								"id": 9,
+								"class": 10,
+								"iconId": 8
+							},
+							"operator": {
+								"id": "01",
+								"name": "Stadtwerke Münster GmbH"
+							}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05515:40756",
+							"isGlobalId": true,
+							"name": "Münster (Westf), Holtschulte",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5515000:29",
+								"name": "Münster (Westf)",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24040756"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "ems-121636",
+				"version": 76,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-12-17T11:34:00Z",
+					"availability": {
+						"from": "2026-12-17T11:34:00Z",
+						"isOpenEnd": true
+					},
+					"validity": [
+						{
+							"from": "2026-12-19T03:00:00Z",
+							"isOpenEnd": true
+						}
+					],
+					"expiration": "2500-12-31T00:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Westerkappeln: Haltestellenausfall durch Baustelle",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/fa908545-e77c-529b-82d8-ea6bbc2d27de",
+						"content": "<b>Linien<b> 111</b>,<b> 132</b>,<b> 136</b>,<b> S10 </b>und<b> N19 </b>: </b>An der <b>(H) Westerkappeln, Merschweg</b> kommt es zu <b>einem Haltestellenausfall</b>.<br><br> Dauer: Bis auf Weiteres<br><br>Die Haltestelle wird nicht angefahren.",
+						"subtitle": "Westerkappeln: Haltestellenausfall durch Baustelle",
+						"title": "Westerkappeln: Haltestellenausfall durch Baustelle",
+						"smsText": "Linien 111, 132, 136, S10 und N19 : Haltestellenausfall - (H) Westerkappeln, Merschweg - Grund: Baustelle",
+						"additionalLinks": [
+							{
+								"id": "-1",
+								"url": "https://www.rvm-online.de/",
+								"urlText": "Homepage der Regionalverkehr Münsterland GmbH",
+								"subtitle": "",
+								"properties": {
+									"linkTarget": "_blank"
+								}
+							},
+							{
+								"id": "-1",
+								"url": "https://www.westfalentarif.de/start",
+								"urlText": "Informationen rund um den WestfalenTarif",
+								"subtitle": "",
+								"properties": {
+									"linkTarget": "_blank"
+								}
+							}
+						]
+					}
+				],
+				"properties": {
+					"wmlText": "Linien 111, 132, 136, S10 und N19 : Haltestellenausfall - (H) Westerkappeln, Merschweg - Grund: Baustelle",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"PS": "\"\"",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "fa908545-e77c-529b-82d8-ea6bbc2d27de",
+					"eventRef": "ec3852e86110872f4913a210b3ad5afd",
+					"EquipmentReason": "constructionWork",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "19/12/2026 04:00 - 31/12/2500 01:00",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "vgm:20111: :R:",
+							"destination": {
+								"name": "Mettingen, Schulzentrum",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 111",
+							"number": "111",
+							"description": "Büren-Wersen-Westerkappeln-Mettingen-Recke",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:20132: :H:",
+							"destination": {
+								"name": "Mettingen, Haus Schmiemann",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 132",
+							"number": "132",
+							"description": "Ibbenbüren - Alpensiedlung - Metten - Westerkappeln",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:20136: :H:",
+							"destination": {
+								"name": "Tecklenburg, Stadt",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 136",
+							"number": "136",
+							"description": "Mettingen - Westerkappeln - Lotte - Leeden - Tecklenburg",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:20010: :R:",
+							"destination": {
+								"name": "Recke, Schulzentrum",
+								"type": "stop"
+							},
+							"name": "SchnellBus S10",
+							"number": "S10",
+							"description": "Osnabrück - Westerkappeln - Mettingen - Recke",
+							"product": {
+								"id": 13,
+								"class": 7,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:20919: :H:",
+							"destination": {
+								"name": "Osnabrück Hauptbahnhof/ZOB",
+								"type": "stop"
+							},
+							"name": "NachtBus Region N19",
+							"number": "N19",
+							"description": "Ibbenbüren - Laggenbeck - Mettingen - Westerk. - Wersen - OS",
+							"product": {
+								"id": 17,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:20111: :H:",
+							"destination": {
+								"name": "Büren, Westfalenplatz",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 111",
+							"number": "111",
+							"description": "Recke - Mettingen - Westerkappeln - Wersen - Büren",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:20132: :R:",
+							"destination": {
+								"name": "Ibbenbüren, Busbahnhof",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 132",
+							"number": "132",
+							"description": "Westerkappeln - Metten - Alpensiedlung - Ibbenbüren",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:20010: :H:",
+							"destination": {
+								"name": "Osnabrück Hauptbahnhof/ZOB",
+								"type": "stop"
+							},
+							"name": "SchnellBus S10",
+							"number": "S10",
+							"description": "Recke - Mettingen - Westerkappeln - Osnabrück",
+							"product": {
+								"id": 13,
+								"class": 7,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						},
+						{
+							"id": "vgm:20919: :R:",
+							"destination": {
+								"name": "Ibbenbüren, Busbahnhof",
+								"type": "stop"
+							},
+							"name": "NachtBus Region N19",
+							"number": "N19",
+							"description": "OS - Wersen - Westerk. - Mettingen - Laggenbeck - Ibbenbüren",
+							"product": {
+								"id": 17,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "04",
+								"name": "Regionalverkehr Münsterland GmbH"
+							}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05566:13531",
+							"isGlobalId": true,
+							"name": "Westerkappeln, Merschweg",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5566092:11",
+								"name": "Westerkappeln",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24013531"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "ems-121638",
+				"version": 46,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-12-17T12:50:00Z",
+					"availability": {
+						"from": "2026-12-17T12:00:00Z",
+						"isOpenEnd": true
+					},
+					"validity": [
+						{
+							"from": "2026-12-17T12:00:00Z",
+							"isOpenEnd": true
+						}
+					],
+					"expiration": "2500-12-31T00:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Oberaden: Haltestellenausfälle durch Baustelle",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/f960f979-9e17-531e-a0af-03a7b93af263",
+						"content": "<b>Linien<b> 221E</b>,<b> 221 </b>und<b> 127 </b>: </b>An den <b>(H) Oberaden, Preußenweg, (H) Oberaden, Wasserstr.</b> und <b>(H) Oberaden, Zeche Haus Aden</b> kommt es zu <b>Haltestellenausfällen</b>.<br><br> Dauer: Bis auf Weiteres<br><br>Die Haltestellen werden nicht angefahren. Die Halte entfallen in Richtung Lünen. Der Halt \"Wasserstraße\" in Richtung Bergkamen wird in Sichtweite verlegt.",
+						"subtitle": "Oberaden: Haltestellenausfälle durch Baustelle",
+						"title": "Oberaden: Haltestellenausfälle durch Baustelle",
+						"smsText": "Linien 221E, 221 und 127 : Haltestellenausfälle - (H) Oberaden, Preußenweg, (H) Oberaden, Wasserstr. und (H) Oberaden, Zeche Haus Aden - Grund: Baustelle",
+						"additionalLinks": [
+							{
+								"id": "-1",
+								"url": "https://www.vku-online.de/",
+								"urlText": "Homepage der Verkehrsgesellschaft Kreis Unna mbH",
+								"subtitle": "",
+								"properties": {
+									"linkTarget": "_blank"
+								}
+							},
+							{
+								"id": "-1",
+								"url": "https://www.westfalentarif.de/start",
+								"urlText": "Informationen rund um den WestfalenTarif",
+								"subtitle": "",
+								"properties": {
+									"linkTarget": "_blank"
+								}
+							}
+						]
+					}
+				],
+				"properties": {
+					"wmlText": "Linien 221E, 221 und 127 : Haltestellenausfälle - (H) Oberaden, Preußenweg, (H) Oberaden, Wasserstr. und (H) Oberaden, Zeche Haus Aden - Grund: Baustelle",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"MessageType": "planned",
+					"PS": "s",
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "f960f979-9e17-531e-a0af-03a7b93af263",
+					"eventRef": "ff08be1b801f40872ed475b863581066",
+					"EquipmentReason": "constructionWork",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "17/12/2026 13:00 - 31/12/2500 01:00",
+					"providerCode": "NWL"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "vgm:50221: :R:",
+							"destination": {
+								"name": "Bergkamen, Busbahnhof",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 221",
+							"number": "221",
+							"description": "Lünen - Oberaden - Bergkamen",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "06",
+								"name": "Verkehrsgesellschaft Kreis Unna mbH"
+							}
+						},
+						{
+							"id": "vgm:51127: :H:",
+							"destination": {
+								"name": "Bergkamen, Gymnasium",
+								"type": "stop"
+							},
+							"name": "Bus (lokal) 127",
+							"number": "127",
+							"description": "Oberaden, Jahnstraße - Bergkamen, Gymnasium",
+							"product": {
+								"id": 3,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "06",
+								"name": "Verkehrsgesellschaft Kreis Unna mbH"
+							}
+						},
+						{
+							"id": "vgm:51221: :H:",
+							"destination": {
+								"name": "Heil, Hans-Böckler-Str.",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 221E",
+							"number": "221E",
+							"description": "Bergkamen - Oberaden - Heil",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "06",
+								"name": "Verkehrsgesellschaft Kreis Unna mbH"
+							}
+						},
+						{
+							"id": "vgm:50221: :H:",
+							"destination": {
+								"name": "Lünen, ZOB - Hbf",
+								"type": "stop"
+							},
+							"name": "Bus (regional) 221",
+							"number": "221",
+							"description": "Bergkamen - Oberaden - Lünen",
+							"product": {
+								"id": 1,
+								"class": 6,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "06",
+								"name": "Verkehrsgesellschaft Kreis Unna mbH"
+							}
+						},
+						{
+							"id": "vgm:51127: :R:",
+							"destination": {
+								"name": "Oberaden, Zum Oberdorf",
+								"type": "stop"
+							},
+							"name": "Bus (lokal) 127",
+							"number": "127",
+							"description": "Bergkamen, Gymnasium - Oberaden, Jahnstraße",
+							"product": {
+								"id": 3,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "06",
+								"name": "Verkehrsgesellschaft Kreis Unna mbH"
+							}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05978:17607",
+							"isGlobalId": true,
+							"name": "Oberaden, Preußenweg",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5978004:5",
+								"name": "Oberaden",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24017607"
+							}
+						},
+						{
+							"id": "de:05978:17608",
+							"isGlobalId": true,
+							"name": "Oberaden, Wasserstr.",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5978004:5",
+								"name": "Oberaden",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24017608"
+							}
+						},
+						{
+							"id": "de:05978:17609",
+							"isGlobalId": true,
+							"name": "Oberaden, Zeche Haus Aden",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5978004:5",
+								"name": "Oberaden",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "24017609"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopBlocking",
+				"id": "NIAG-ems-57829",
+				"version": 187,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-12-03T11:25:00Z",
+					"availability": {
+						"from": "2026-12-02T02:00:00Z",
+						"to": "2027-01-06T01:59:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-12-13T02:00:00Z",
+							"to": "2027-01-06T01:59:00Z"
+						}
+					],
+					"expiration": "2027-01-06T01:59:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Haltestellenausfälle durch Baumaßnahme",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/74094618-96df-555a-93b0-05874dfab31c",
+						"content": "<b>Linien 32 und 911: </b>An den <b>(H) Moers, Baerler Straße, (H) Moers, Königlicher Hof</b> und <b>(H) Moers, Augustastr.</b> kommt es zu <b>Haltestellenausfällen</b>.<br /><br /> Dauer: 13.12.26, 03:00 Uhr bis 06.01.27, 03:00 Uhr<br /><br />\n\n\n\n\n\nFür die Linien <b>32</b> in Richtung Geldern Realschule An der Fleuth und <b>911</b> in Richtung K.-L. Neues Rathaus gilt:<br />Die Haltestellen <b>(H) Moers, Königlicher Hof, Moers, Baerler Straße</b> und <b>(H) Moers, Augustastr.</b> werden nicht angefahren.",
+						"subtitle": "Haltestellenausfälle durch Baumaßnahme",
+						"title": "Haltestellenausfälle durch Baumaßnahme",
+						"smsText": "Linien 32, 911 - Haltestellenausfälle - (H) Moers, Baerler Straße, (H) Moers, Königlicher Hof und (H) Moers, Augustastr. - Grund: Baumaßnahme - Linien 32, 911 - Haltestellenausfälle - Grund: Baumaßnahme"
+					}
+				],
+				"properties": {
+					"wmlText": "Linien 32, 911 - Haltestellenausfälle - (H) Moers, Baerler Straße, (H) Moers, Königlicher Hof und (H) Moers, Augustastr. - Grund: Baumaßnahme - Linien 32, 911 - Haltestellenausfälle - Grund: Baumaßnahme",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "74094618-96df-555a-93b0-05874dfab31c",
+					"eventRef": "36405b19e348999e725aa539a3069dac",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "13/12/2026 03:00 - 06/01/2027 02:59",
+					"providerCode": "NIAG"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "nia:25032: :H:",
+							"destination": {
+								"name": "Geldern Realschule An der Fleuth",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 32",
+							"number": "32",
+							"description": "Moers - Kamp-Lintfort - Issum - Geldern",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "nia:25032: :R:",
+							"destination": {
+								"name": "Moers Bahnhof",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 32",
+							"number": "32",
+							"description": "Geldern - Issum - Kamp-Lintfort - Moers",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "nia:25911: :H:",
+							"destination": {
+								"name": "Duisburg Ruhrort Verteilerkreis",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 911",
+							"number": "911",
+							"description": "Kamp-Lintfort - Moers - DU-Homberg - DU-Ruhrort",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "nia:25911: :R:",
+							"destination": {
+								"name": "K.-L. Neues Rathaus",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 911",
+							"number": "911",
+							"description": "DU-Ruhrort - DU-Homberg - Moers - Kamp-Lintfort",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05170:36314",
+							"isGlobalId": true,
+							"name": "Moers, Baerler Straße",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5170024:21",
+								"name": "Moers",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20036314"
+							}
+						},
+						{
+							"id": "de:05170:36298",
+							"isGlobalId": true,
+							"name": "Moers, Königlicher Hof",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5170024:21",
+								"name": "Moers",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20036298"
+							}
+						},
+						{
+							"id": "de:05170:36299",
+							"isGlobalId": true,
+							"name": "Moers, Augustastr.",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5170024:21",
+								"name": "Moers",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20036299"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "routeBlocking",
+				"id": "SR-ems-58113",
+				"version": 11,
+				"priority": "high",
+				"blockingType": "1",
+				"timestamps": {
+					"creation": "2026-12-11T11:15:00Z",
+					"availability": {
+						"from": "2026-12-11T10:00:00Z",
+						"to": "2026-12-23T22:00:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-12-11T10:00:00Z",
+							"to": "2026-12-23T22:00:00Z"
+						}
+					],
+					"expiration": "2026-12-23T22:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Haltestellenausfälle durch Baumaßnahme",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/a6ee11ee-b087-55eb-9f64-3125a8fa4121",
+						"content": "<b>Linien 660 und 670: </b>Zwischen <b>(H) Remscheid, Clarenbach</b> und <b>(H) Wuppertal, Ronsdorf Markt</b> kommt es zu <b>Haltestellenausfällen</b>.<br /><br /> Dauer: 11.12.26, 11:00 Uhr bis 23.12.26, 23:00 Uhr<br /><br /><p>Für die Linie <b>670</b> in Richtung Wuppertal Ronsdorf Markt gilt:<br />Die Strecke <b>(H) Remscheid, Birgden</b> und <b>(H) Remscheid, Stollen</b> wird nicht bedient.<br />Aufgrund einer Baumaßnahme ist die Ronsdorfer Straße im Bereich Birgden gesperrt.\n\nMontag bis Freitag fährt die Linie 670 bis Clarenbach. Dort besteht stündlich Anschluss an einen Zusatzwagen nach Ronsdorf Markt. Einzelne Abendfahrten verkehren auf dem gewohnten Linienweg.\n\nAm Wochenende fährt die Linie 670 ab Clarenbach über eine Umleitung bis Halbach und anschließend auf dem regulären Linienweg weiter.\n\nDie Haltestellen Birgden und Stollen entfallen am Wochenende für die Linien 670 und 660.</p>",
+						"subtitle": "Haltestellenausfälle durch Baumaßnahme",
+						"title": "Haltestellenausfälle durch Baumaßnahme",
+						"smsText": "Linien 660, 670 - Haltestellenausfälle - Zwischen (H) Remscheid, Clarenbach und (H) Wuppertal, Ronsdorf Markt - Grund: Baumaßnahme"
+					}
+				],
+				"properties": {
+					"wmlText": "Linien 660, 670 - Haltestellenausfälle - Zwischen (H) Remscheid, Clarenbach und (H) Wuppertal, Ronsdorf Markt - Grund: Baumaßnahme",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "a6ee11ee-b087-55eb-9f64-3125a8fa4121",
+					"eventRef": "3b8794315e35d4e9390a39dff299dd37",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "11/12/2026 11:00 - 23/12/2026 23:00",
+					"providerCode": "SR"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "swr:16670: :R:",
+							"destination": {
+								"name": "Wuppertal Ronsdorf Markt",
+								"type": "stop"
+							},
+							"name": "Bus 670",
+							"number": "670",
+							"description": "Honsberg - Remscheid Mitte - Steinberg - Clarenbach - Halbach - Wuppertal Ronsdorf",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "16",
+								"name": "Stadtwerke Remscheid"
+							}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05120:12065",
+							"isGlobalId": true,
+							"name": "Remscheid, Halbach",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5120000:39",
+								"name": "Remscheid",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20012065"
+							}
+						},
+						{
+							"id": "de:05120:12173",
+							"isGlobalId": true,
+							"name": "Remscheid, Stollen",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5120000:39",
+								"name": "Remscheid",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20012173"
+							}
+						},
+						{
+							"id": "de:05120:12014",
+							"isGlobalId": true,
+							"name": "Remscheid, Birgden",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5120000:39",
+								"name": "Remscheid",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20012014"
+							}
+						},
+						{
+							"id": "de:05120:12027",
+							"isGlobalId": true,
+							"name": "Remscheid, Clarenbach",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5120000:39",
+								"name": "Remscheid",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20012027"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopBlocking",
+				"id": "STOAG-ems-58190",
+				"version": 1,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-12-14T12:56:00Z",
+					"availability": {
+						"from": "2026-12-14T12:00:00Z",
+						"to": "2027-03-31T12:30:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-12-14T12:00:00Z",
+							"to": "2027-03-31T12:30:00Z"
+						}
+					],
+					"expiration": "2027-03-31T12:30:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Haltestellenausfall durch Haltestellensperrung",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/5c7f3106-1d06-5b04-bc69-3dff132d7cb1",
+						"content": "<b>Linien 955, 962, E405 und E433: </b>An der <b>(H) Oberhausen (Rheinl), Feldhofstr.</b> kommt es zu <b>einem Haltestellenausfall</b>.<br /><br /> Dauer: 14.12.26, 13:00 Uhr bis 31.03.27, 14:30 Uhr<br /><br />\n\n\n\n\n\nFür die Linien <b> E405, E433, 955 und 962 </b> gilt:<br />Die Haltestelle <b>(H) Oberhausen (Rheinl), Feldhofstr.</b> wird nicht angefahren. Vollsperrung Mathildestraße",
+						"subtitle": "Haltestellenausfall durch Haltestellensperrung",
+						"title": "Haltestellenausfall durch Haltestellensperrung",
+						"smsText": "Linien 955, 962, E405, E433 - Haltestellenausfall - (H) Oberhausen (Rheinl), Feldhofstr. - Grund: Haltestellensperrung - Linien 955, 962, E405, E433 - Haltestellenausfall - Grund: Haltestellensperrung"
+					}
+				],
+				"properties": {
+					"wmlText": "Linien 955, 962, E405, E433 - Haltestellenausfall - (H) Oberhausen (Rheinl), Feldhofstr. - Grund: Haltestellensperrung - Linien 955, 962, E405, E433 - Haltestellenausfall - Grund: Haltestellensperrung",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "5c7f3106-1d06-5b04-bc69-3dff132d7cb1",
+					"eventRef": "41e984604fda6c41c607c601894ad7a3",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "14/12/2026 13:00 - 31/03/2027 14:30",
+					"providerCode": "STOAG"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "sto:15405: :H:",
+							"destination": {
+								"name": "OB Sterkrade Bf.",
+								"type": "stop"
+							},
+							"name": "Niederflurbus E405",
+							"number": "E405",
+							"description": "Everslohstr. - Jägersiedlung - Sterkrade Bf",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "sto:15433:A:H:",
+							"destination": {
+								"name": "OB Holten Markt",
+								"type": "stop"
+							},
+							"name": "Niederflurbus E433",
+							"number": "E433",
+							"description": "Sterkrade Bf - Hagelkreuz - OB-Holten Bf - Holten Markt",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "sto:15955:A:H:",
+							"destination": {
+								"name": "OB Heinrich-Böll-Gesamtschule",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 955",
+							"number": "955",
+							"description": "A.-Frank-Realsch. - OB-Hbf. - Buschhsn. Sterkrade Bf. - Alsfeld - Heinr.-Böll-GS",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "sto:15955:A:R:",
+							"destination": {
+								"name": "Oberhausen Anne-Frank-RS",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 955",
+							"number": "955",
+							"description": "Heinr.-Böll-GS - Alsfeld - Sterkrade Bf. - Buschhsn. - OB-Hbf. - A.-Frank-Realschule",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "sto:15962: :R:",
+							"destination": {
+								"name": "OB Sterkrade Bf.",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 962",
+							"number": "962",
+							"description": "Kleekamp - Königshardt - Luchscenter - Sterkrade Bf.",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						},
+						{
+							"id": "sto:15962: :H:",
+							"destination": {
+								"name": "Oberhausen Kleekamp",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 962",
+							"number": "962",
+							"description": "Sterkrade Bf. - Luchscenter - Königshardt - Kleekamp",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05119:14179",
+							"isGlobalId": true,
+							"name": "Oberhausen (Rheinl), Feldhofstr.",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5119000:20",
+								"name": "Oberhausen (Rheinl)",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20014179"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "lineInfo",
+				"id": "STOAG-ems-58255",
+				"version": 17,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-12-15T14:53:00Z",
+					"availability": {
+						"from": "2026-11-18T03:00:00Z",
+						"to": "2026-12-20T02:53:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-12-19T07:53:00Z",
+							"to": "2026-12-20T02:53:00Z"
+						}
+					],
+					"expiration": "2026-12-20T02:53:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Änderungen im Regelfahrplan durch erhöhtes Verkehrsaufkommen",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/95a110be-5106-51d4-b3b5-bf8d6b19c071",
+						"content": "<div>\n<div> </div>\n<div>Sehr geehrte Fahrgäste, </div>\n<div>in der Vorweihnachtszeit kann es in Oberhausen rund um das Westfield Centro zu Verkehrsproblemen kommen. Sollte es aufgrund von Verspätungen zu größeren Beeinträchtigungen im Fahrplan kommen, wird der Linienweg der Linie 961 geändert. Die Linie fährt zwischen den (H) Hansastr. und Osterfeld Mitte eine Umleitung über die ÖPNV-Trasse . Auf dem Abschnitt zwischen den beiden Haltestellen wird ein Ersatzverkehr mit Kleinbussen gefahren.</div>\n</div>",
+						"subtitle": "Änderungen im Regelfahrplan durch erhöhtes Verkehrsaufkommen",
+						"title": "Änderungen im Regelfahrplan durch erhöhtes Verkehrsaufkommen",
+						"smsText": "Linie 961 - Änderungen im Regelfahrplan - (H) Oberhausen (Rheinl), Wehrstr. - Grund: erhöhtes Verkehrsaufkommen"
+					}
+				],
+				"properties": {
+					"wmlText": "Linie 961 - Änderungen im Regelfahrplan - (H) Oberhausen (Rheinl), Wehrstr. - Grund: erhöhtes Verkehrsaufkommen",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "95a110be-5106-51d4-b3b5-bf8d6b19c071",
+					"eventRef": "0f83363a5c9eb492bd32c3e7e4d70e9d",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "19/12/2026 08:53 - 20/12/2026 03:53",
+					"providerCode": "STOAG"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "sto:15961:A:H:",
+							"destination": {
+								"name": "Oberhausen Spechtstr.",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 961",
+							"number": "961",
+							"description": "Wehrstr. - OB-Hbf. - Neue Mitte - Osterfeld - Tackenberg - Spechtstr.",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {
+								"id": "15",
+								"name": "STOAG"
+							}
+						},
+						{
+							"id": "sto:15961:A:R:",
+							"destination": {
+								"name": "Oberhausen Wehrstr.",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 961",
+							"number": "961",
+							"description": "Spechtstr. - Tackenberg - Osterf. - Neue Mitte - OB-Hbf. - Wehrstr.",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {
+								"id": "15",
+								"name": "STOAG"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "lineInfo",
+				"id": "SWK-ems-57596",
+				"version": 5215942,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-11-27T11:08:00Z",
+					"availability": {
+						"from": "2026-12-01T02:00:00Z",
+						"to": "2027-01-16T03:00:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-12-01T02:00:00Z",
+							"to": "2027-01-16T03:00:00Z"
+						}
+					],
+					"expiration": "2027-01-16T03:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Linie 044, 047: Vollsperrung des Fuß- und Radwegs im Bereich der Eisenbahnbrücke „Hausbend“ in Krefeld-Linn",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/9ba6cd68-0e2d-5722-b8be-945d880e084d",
+						"content": "<div>Ab Dienstag, 01.12.2026, bis voraussichtlich Dienstag, 15.01.2027 können Fußgänger dabei kostenlos die Straßenbahnlinie 044 <br />sowie die Buslinie 047 ausschließlich zwischen den Haltestellen „Rembertstraße“ und „Linn Bahnhof“ nutzen. Für Fahrten <br />außerhalb des genannten Bereichs ist ein regulär erworbenes Ticket erforderlich.</div>",
+						"subtitle": "Linie 044, 047: Vollsperrung des Fuß- und Radwegs im Bereich der Eisenbahnbrücke „Hausbend“ in Krefeld-Linn",
+						"title": "Linie 044, 047: Vollsperrung des Fuß- und Radwegs im Bereich der Eisenbahnbrücke „Hausbend“ in Krefeld-Linn",
+						"smsText": "Linien 044, 047 - Zusätzliches Fahrtenangebot - Zwischen (H) Krefeld, Linn Bf und (H) Krefeld, Rembertstraße - Grund: Baumaßnahme"
+					}
+				],
+				"properties": {
+					"wmlText": "Linien 044, 047 - Zusätzliches Fahrtenangebot - Zwischen (H) Krefeld, Linn Bf und (H) Krefeld, Rembertstraße - Grund: Baumaßnahme",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "9ba6cd68-0e2d-5722-b8be-945d880e084d",
+					"eventRef": "d3fffe77c54095bc7e8c7d887b9045c6",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "01/12/2026 03:00 - 16/01/2027 04:00",
+					"providerCode": "SWK"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "swk:01044: :R:",
+							"destination": {
+								"name": "Krefeld Hauptbahnhof Süd",
+								"type": "stop"
+							},
+							"name": "Straßenbahn 044",
+							"number": "044",
+							"description": "KR-Hüls - Krefeld Hbf - Linn - KR-Rheinhafen",
+							"product": {
+								"id": 1,
+								"class": 4,
+								"iconId": 4
+							},
+							"operator": {
+								"id": "02",
+								"name": "St. Werke Krefeld"
+							}
+						},
+						{
+							"id": "swk:01044: :H:",
+							"destination": {
+								"name": "Krefeld Obergplatz",
+								"type": "stop"
+							},
+							"name": "Straßenbahn 044",
+							"number": "044",
+							"description": "KR-Rheinhafen - Linn - Krefeld Hbf - KR-Hüls",
+							"product": {
+								"id": 1,
+								"class": 4,
+								"iconId": 4
+							},
+							"operator": {
+								"id": "02",
+								"name": "St. Werke Krefeld"
+							}
+						},
+						{
+							"id": "swk:02047: :R:",
+							"destination": {
+								"name": "Krefeld Breuershofstraße",
+								"type": "stop"
+							},
+							"name": "Bus 047",
+							"number": "047",
+							"description": "Gellep-Stratum - Linn - Bockum - Oppum - Fischeln - Gew.Fischeln",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "02",
+								"name": "St. Werke Krefeld"
+							}
+						},
+						{
+							"id": "swk:02047: :H:",
+							"destination": {
+								"name": "Krefeld Fegeteschstr.",
+								"type": "stop"
+							},
+							"name": "Bus 047",
+							"number": "047",
+							"description": "Gew.Fischeln - Fischeln - Oppum - Bockum - Linn - Gellep-Stratum",
+							"product": {
+								"id": 2,
+								"class": 5,
+								"iconId": 3
+							},
+							"operator": {
+								"id": "02",
+								"name": "St. Werke Krefeld"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "stopInfo",
+				"id": "VER-ems-53863",
+				"version": 14240886,
+				"priority": "high",
+				"timestamps": {
+					"creation": "2026-09-03T11:44:00Z",
+					"availability": {
+						"from": "2026-09-03T01:59:00Z",
+						"to": "2027-02-26T22:59:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-09-14T01:59:00Z",
+							"to": "2027-02-26T23:00:00Z"
+						}
+					],
+					"expiration": "2027-02-26T23:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "Haltestellenausfall durch Baumaßnahme",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/7d085395-f1c7-5928-a61c-875407da68bf",
+						"content": "<b>Linie 558: </b>An der <b>(H) Sprockhövel, Eickerstr.</b> kommt es zu <b>einem Haltestellenausfall</b>.\n<br /><br /> Dauer: 14.09.26, 03:59 Uhr bis 26.02.27, 23:59 Uhr",
+						"subtitle": "Haltestellenausfall durch Baumaßnahme",
+						"title": "Haltestellenausfall durch Baumaßnahme",
+						"smsText": "Linie 558 - Haltestellenausfall - (H) Sprockhövel, Eickerstr. - Grund: Baumaßnahme"
+					}
+				],
+				"properties": {
+					"wmlText": "Linie 558 - Haltestellenausfall - (H) Sprockhövel, Eickerstr. - Grund: Baumaßnahme",
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "7d085395-f1c7-5928-a61c-875407da68bf",
+					"eventRef": "448fbc6e44809523f0a3e49960b39b32",
+					"AlertCause": "unknown",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "14/09/2026 03:59 - 27/02/2027 00:00",
+					"providerCode": "VER"
+				},
+				"affected": {
+					"lines": [
+						{
+							"id": "ver:45558: :R:",
+							"destination": {
+								"name": "Niedersprockhövel Kirche",
+								"type": "stop"
+							},
+							"name": "Niederflurbus 558",
+							"number": "558",
+							"description": "Hattingen Mitte - Niedersprockhövel Kirche",
+							"product": {
+								"id": 13,
+								"class": 5,
+								"iconId": 5
+							},
+							"operator": {}
+						}
+					],
+					"stops": [
+						{
+							"id": "de:05954:8270",
+							"isGlobalId": true,
+							"name": "Sprockhövel, Eickerstr.",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5954028:40",
+								"name": "Sprockhövel",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20008270"
+							}
+						}
+					]
+				}
+			},
+			{
+				"type": "infrastructure",
+				"id": "VRR-de:05111:18250:41",
+				"version": 12,
+				"priority": "normal",
+				"timestamps": {
+					"creation": "2026-12-18T01:06:00Z",
+					"availability": {
+						"from": "2026-12-18T01:06:00Z",
+						"to": "2026-12-19T01:00:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-12-18T01:06:00Z",
+							"to": "2026-12-19T01:00:00Z"
+						}
+					],
+					"expiration": "2026-12-19T01:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "D-Kirchplatz U: Rolltreppe außer Betrieb.",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/cf0543c1-ca9d-50d1-b52c-00731fa85cca",
+						"content": "An der Haltestelle <b>D-Kirchplatz U</b> ist die Rolltreppe zwischen Eingang Elisabethstraße und Zwischengeschoss bis auf Weiteres außer Betrieb.",
+						"subtitle": "D-Kirchplatz U: Rolltreppe außer Betrieb.",
+						"title": "D-Kirchplatz U: Rolltreppe außer Betrieb."
+					}
+				],
+				"properties": {
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "cf0543c1-ca9d-50d1-b52c-00731fa85cca",
+					"eventRef": "e763895b3aa886f508cf5e52343bafff",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "18/12/2026 02:06 - 19/12/2026 02:00",
+					"providerCode": "VRR"
+				},
+				"affected": {
+					"stops": [
+						{
+							"id": "de:05111:18250",
+							"isGlobalId": true,
+							"name": "Düsseldorf, Kirchplatz U",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5111000:6",
+								"name": "Düsseldorf",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20018250"
+							}
+						}
+					],
+					"Infrastructures": [
+						{
+							"name": "de:05111:18250:E2090216",
+							"status": "INACTIVE",
+							"type": "ESCALATOR",
+							"infrastructureIds": [
+								{
+									"provider": "osm",
+									"id": "385712960"
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"type": "infrastructure",
+				"id": "VRR-de:05111:18250:43",
+				"version": 26,
+				"priority": "normal",
+				"timestamps": {
+					"creation": "2026-12-18T01:06:00Z",
+					"availability": {
+						"from": "2026-12-18T01:06:00Z",
+						"to": "2026-12-19T01:00:00Z"
+					},
+					"validity": [
+						{
+							"from": "2026-12-18T01:06:00Z",
+							"to": "2026-12-19T01:00:00Z"
+						}
+					],
+					"expiration": "2026-12-19T01:00:59Z"
+				},
+				"infoLinks": [
+					{
+						"urlText": "D-Kirchplatz U: Rolltreppe außer Betrieb.",
+						"url": "https://ems-web.westfalenfahrplan.de/info-link/25d45a78-7fb0-5229-b053-84a2b85fcd63",
+						"content": "An der Haltestelle <b>D-Kirchplatz U</b> ist die Rolltreppe von Zwischengeschoss nach Eingang Fürstenwall/ Friedrichstraße bis auf Weiteres außer Betrieb.",
+						"subtitle": "D-Kirchplatz U: Rolltreppe außer Betrieb.",
+						"title": "D-Kirchplatz U: Rolltreppe außer Betrieb."
+					}
+				],
+				"properties": {
+					"source": {
+						"id": "NWL-PROD-EMS",
+						"name": "NWL-PROD-EMS",
+						"type": "Produktiv EMS"
+					},
+					"producerRef": "NWL",
+					"deviceRef": "90c5ffc296ae4988a3f121a28b08ea6a",
+					"messageRef": "25d45a78-7fb0-5229-b053-84a2b85fcd63",
+					"eventRef": "c4009364df1b58b16a50a3764445f474",
+					"publisher": "ems.comm.addinfo",
+					"incidentDateTime": "18/12/2026 02:06 - 19/12/2026 02:00",
+					"providerCode": "VRR"
+				},
+				"affected": {
+					"stops": [
+						{
+							"id": "de:05111:18250",
+							"isGlobalId": true,
+							"name": "Düsseldorf, Kirchplatz U",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5111000:6",
+								"name": "Düsseldorf",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "20018250"
+							}
+						}
+					],
+					"Infrastructures": [
+						{
+							"name": "de:05111:18250:E2090218",
+							"status": "INACTIVE",
+							"type": "ESCALATOR",
+							"infrastructureIds": [
+								{
+									"provider": "osm",
+									"id": "385712953"
+								}
+							]
+						}
+					]
+				}
+			}
+		],
+		"affected": {
+			"lines": [
+				{
+					"id": "bgs:34370: :R:",
+					"destination": {
+						"name": "Bochum Stiepeler Dorfkirche",
+						"type": "stop"
+					},
+					"name": "Niederflurbus 370",
+					"number": "370",
+					"description": "DO-Lütgendortmund - BO-Werne - Langendreer-West - Querenburg - Stiepel",
+					"product": {
+						"id": 13,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "bgs:34370: :H:",
+					"destination": {
+						"name": "Dortmund Lütgendortmund S",
+						"type": "stop"
+					},
+					"name": "Niederflurbus 370",
+					"number": "370",
+					"description": "BO-Stiepel - Querenburg - Langendreer-West - Werne - DO-Lütgendortmund",
+					"product": {
+						"id": 13,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "bgs:34N14: :H:",
+					"destination": {
+						"name": "GE Buer Rathaus",
+						"type": "stop"
+					},
+					"name": "Niederflurbus NE14",
+					"number": "NE14",
+					"description": "GE- Rotthausen - Gelsenkirchen Hbf - Heßler - Horst - Beckhausen - Buer Rathaus",
+					"product": {
+						"id": 13,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "bgs:34N14: :R:",
+					"destination": {
+						"name": "Gelsenkirchen Landschede",
+						"type": "stop"
+					},
+					"name": "Niederflurbus NE14",
+					"number": "NE14",
+					"description": "GE-Buer Rathaus - Beckhausen - Horst - Heßler - Gelsenkirchen Hbf - Rotthausen",
+					"product": {
+						"id": 13,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "bgs:34381: :H:",
+					"destination": {
+						"name": "Gelsenkirchen Kirschblütenweg",
+						"type": "stop"
+					},
+					"name": "Niederflurbus 381",
+					"number": "381",
+					"description": "GE-Resse/GE-Buer - Erle - Schalke - Gelsenkirchen Hbf - Rotthausen",
+					"product": {
+						"id": 13,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "bgs:34381: :R:",
+					"destination": {
+						"name": "Gelsenkirchen Marktstr.",
+						"type": "stop"
+					},
+					"name": "Niederflurbus 381",
+					"number": "381",
+					"description": "GE-Rotthausen - Gelsenkirchen Hbf - Schalke - Erle - Resse/Buer",
+					"product": {
+						"id": 13,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38100: :R:",
+					"destination": {
+						"name": "Dortmund  Hörde Bf",
+						"type": "stop"
+					},
+					"name": "Bus 400",
+					"number": "400",
+					"product": {
+						"id": 2,
+						"class": 5,
+						"iconId": 3
+					},
+					"operator": {
+						"id": "38",
+						"name": "DSW Bus"
+					}
+				},
+				{
+					"id": "dsw:38100: :H:",
+					"destination": {
+						"name": "Dortmund Märkische Straße",
+						"type": "stop"
+					},
+					"name": "Bus 400",
+					"number": "400",
+					"product": {
+						"id": 2,
+						"class": 5,
+						"iconId": 3
+					},
+					"operator": {
+						"id": "38",
+						"name": "DSW Bus"
+					}
+				},
+				{
+					"id": "dsw:38101: :R:",
+					"destination": {
+						"name": "Dortmund Funkenburg",
+						"type": "stop"
+					},
+					"name": "Bus 401",
+					"number": "401",
+					"product": {
+						"id": 2,
+						"class": 5,
+						"iconId": 3
+					},
+					"operator": {
+						"id": "38",
+						"name": "DSW Bus"
+					}
+				},
+				{
+					"id": "dsw:38101: :H:",
+					"destination": {
+						"name": "Dortmund Stadthaus S U",
+						"type": "stop"
+					},
+					"name": "Bus 401",
+					"number": "401",
+					"product": {
+						"id": 2,
+						"class": 5,
+						"iconId": 3
+					},
+					"operator": {
+						"id": "38",
+						"name": "DSW Bus"
+					}
+				},
+				{
+					"id": "dsw:38201: :H:",
+					"destination": {
+						"name": "Brambauer, Verkehrshof",
+						"type": "stop"
+					},
+					"name": "NE NE1",
+					"number": "NE1",
+					"description": "Reinoldikirche - Brambauer Verkehrshof",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38201: :R:",
+					"destination": {
+						"name": "Dortmund Reinoldikirche",
+						"type": "stop"
+					},
+					"name": "NE NE1",
+					"number": "NE1",
+					"description": "Brambauer Verkehrshof - Reinoldikirche",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38202: :R:",
+					"destination": {
+						"name": "Dortmund Reinoldikirche",
+						"type": "stop"
+					},
+					"name": "NE NE2",
+					"number": "NE2",
+					"description": "Droote - Reinoldikirche",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38202: :H:",
+					"destination": {
+						"name": "Dortmund, Droote",
+						"type": "stop"
+					},
+					"name": "NE NE2",
+					"number": "NE2",
+					"description": "Reinoldikirche - Droote",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38203: :H:",
+					"destination": {
+						"name": "Dortmund Dollersweg",
+						"type": "stop"
+					},
+					"name": "NE NE3",
+					"number": "NE3",
+					"description": "Reinoldikirche - Dollersweg",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38203: :R:",
+					"destination": {
+						"name": "Dortmund Hbf",
+						"type": "stop"
+					},
+					"name": "NE NE3",
+					"number": "NE3",
+					"description": "Dollersweg - Dortmund Hbf",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38204: :H:",
+					"destination": {
+						"name": "Dortmund Lübckerhofstraße",
+						"type": "stop"
+					},
+					"name": "NE NE4",
+					"number": "NE4",
+					"description": "Reinoldikirche - Lübckerhofstraße",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38204: :R:",
+					"destination": {
+						"name": "Dortmund Reinoldikirche",
+						"type": "stop"
+					},
+					"name": "NE NE4",
+					"number": "NE4",
+					"description": "Lübckerhofstraße - Reinoldikirche",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38205: :R:",
+					"destination": {
+						"name": "Dortmund Brünningh.Betriebshof",
+						"type": "stop"
+					},
+					"name": "NE NE5",
+					"number": "NE5",
+					"description": "Heideweg - Brünninghausen Betriebshof",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38205: :H:",
+					"destination": {
+						"name": "Dortmund Heideweg",
+						"type": "stop"
+					},
+					"name": "NE NE5",
+					"number": "NE5",
+					"description": "Reinoldikirche - Heideweg",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38206: :H:",
+					"destination": {
+						"name": "Dortmund Hacheneyer Kirchweg",
+						"type": "stop"
+					},
+					"name": "NE NE6",
+					"number": "NE6",
+					"description": "Reinoldikirche - Hacheneyer Kirchweg",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38206: :R:",
+					"destination": {
+						"name": "Dortmund Reinoldikirche",
+						"type": "stop"
+					},
+					"name": "NE NE6",
+					"number": "NE6",
+					"description": "Reichsmark - Reinoldikirche",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38207: :H:",
+					"destination": {
+						"name": "Dortmund Gablonzstraße",
+						"type": "stop"
+					},
+					"name": "NE NE7",
+					"number": "NE7",
+					"description": "Reinoldikirche - Gablonzstraße",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38207: :R:",
+					"destination": {
+						"name": "Dortmund Reinoldikirche",
+						"type": "stop"
+					},
+					"name": "NE NE7",
+					"number": "NE7",
+					"description": "Gablonzstraße - Reinoldikirche",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38208: :R:",
+					"destination": {
+						"name": "Dortmund Reinoldikirche",
+						"type": "stop"
+					},
+					"name": "NE NE8",
+					"number": "NE8",
+					"description": "DO-Universität - Reinoldikirche",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38208: :H:",
+					"destination": {
+						"name": "Dortmund Universität S",
+						"type": "stop"
+					},
+					"name": "NE NE8",
+					"number": "NE8",
+					"description": "Dortmund Hbf - DO-Universität",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38209: :H:",
+					"destination": {
+						"name": "Dortmund Lütgendortmund S",
+						"type": "stop"
+					},
+					"name": "NE NE9",
+					"number": "NE9",
+					"description": "Reinoldikirche - DO-Lütgendortmund",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38209: :R:",
+					"destination": {
+						"name": "Dortmund Reinoldikirche",
+						"type": "stop"
+					},
+					"name": "NE NE9",
+					"number": "NE9",
+					"description": "DO-Lütgendortmund - Reinoldikirche",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38211: :H:",
+					"destination": {
+						"name": "CAS Ickern Markt",
+						"type": "stop"
+					},
+					"name": "NE NE11",
+					"number": "NE11",
+					"description": "Reinoldikirche - Ickern Markt",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				},
+				{
+					"id": "dsw:38211: :R:",
+					"destination": {
+						"name": "Dortmund Reinoldikirche",
+						"type": "stop"
+					},
+					"name": "NE NE11",
+					"number": "NE11",
+					"description": "Ickern Markt - Reinoldikirche",
+					"product": {
+						"id": 5,
+						"class": 5,
+						"iconId": 5
+					},
+					"operator": {}
+				}
+			],
+			"stops": [
+				{
+					"id": "de:05911:5084",
+					"isGlobalId": true,
+					"name": "Bochum, Auf den Scheffeln",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5911000:3",
+						"name": "Bochum",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "20005084"
+					}
+				},
+				{
+					"id": "de:05513:5031",
+					"isGlobalId": true,
+					"name": "Gelsenkirchen, Rotthausen Bf",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5513000:9",
+						"name": "Gelsenkirchen",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "20005031"
+					}
+				},
+				{
+					"id": "de:05913:398",
+					"isGlobalId": true,
+					"name": "Dortmund, Reinoldikirche",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5913000:22",
+						"name": "Dortmund",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "20000398"
+					}
+				},
+				{
+					"id": "de:05913:1193",
+					"isGlobalId": true,
+					"name": "Dortmund, IKEA",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5913000:22",
+						"name": "Dortmund",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "20001193"
+					}
+				},
+				{
+					"id": "de:05913:620",
+					"isGlobalId": true,
+					"name": "Dortmund, Oberbank",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5913000:22",
+						"name": "Dortmund",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "20000620"
+					}
+				},
+				{
+					"id": "de:05112:16620",
+					"isGlobalId": true,
+					"name": "Duisburg, Uni Nord",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5112000:20",
+						"name": "Duisburg",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "20016620"
+					}
+				},
+				{
+					"id": "de:05112:16192",
+					"isGlobalId": true,
+					"name": "Duisburg, Uni Nord-Lotharstr.",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5112000:20",
+						"name": "Duisburg",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "20016192"
+					}
+				},
+				{
+					"id": "de:05966:70679",
+					"isGlobalId": true,
+					"name": "Attendorn, Kölner Tor",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5966004:1",
+						"name": "Attendorn",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23570679"
+					}
+				},
+				{
+					"id": "de:05970:60913",
+					"isGlobalId": true,
+					"name": "Allenbach (Kr Siegen), Sieben Eichen",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5970020:2",
+						"name": "Allenbach (Kr Siegen)",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23560913"
+					}
+				},
+				{
+					"id": "de:05754:5841",
+					"isGlobalId": true,
+					"name": "Gütersloh, Marienfelder Straße",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5754008:6",
+						"name": "Gütersloh",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005841"
+					}
+				},
+				{
+					"id": "de:05754:5874",
+					"isGlobalId": true,
+					"name": "Gütersloh, Pestalozzistraße",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5754008:6",
+						"name": "Gütersloh",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005874"
+					}
+				},
+				{
+					"id": "de:05754:5785",
+					"isGlobalId": true,
+					"name": "Gütersloh, Haegestraße",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5754008:6",
+						"name": "Gütersloh",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005785"
+					}
+				},
+				{
+					"id": "de:05754:5741",
+					"isGlobalId": true,
+					"name": "Gütersloh, Brockhäger Straße",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5754008:6",
+						"name": "Gütersloh",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005741"
+					}
+				},
+				{
+					"id": "de:05774:7098",
+					"isGlobalId": true,
+					"name": "Paderborn, Pontanusstraße",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5774032:24",
+						"name": "Paderborn",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23207098"
+					}
+				},
+				{
+					"id": "de:05774:7123",
+					"isGlobalId": true,
+					"name": "Paderborn, Westfriedhof",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5774032:24",
+						"name": "Paderborn",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23207123"
+					}
+				},
+				{
+					"id": "de:05554:61452",
+					"isGlobalId": true,
+					"name": "Epe (Westf), Am Königsweg",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5554020:6",
+						"name": "Epe (Westf)",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24061452"
+					}
+				},
+				{
+					"id": "de:05554:64231",
+					"isGlobalId": true,
+					"name": "Epe (Westf), Rübezahlsiedlung",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5554020:6",
+						"name": "Epe (Westf)",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24064231"
+					}
+				},
+				{
+					"id": "de:05554:16681",
+					"isGlobalId": true,
+					"name": "Epe (Westf), In den Kämpen",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5554020:6",
+						"name": "Epe (Westf)",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24016681"
+					}
+				},
+				{
+					"id": "de:05554:16525",
+					"isGlobalId": true,
+					"name": "Epe (Westf), Nienkamp",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5554020:6",
+						"name": "Epe (Westf)",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24016525"
+					}
+				},
+				{
+					"id": "de:05554:16524",
+					"isGlobalId": true,
+					"name": "Epe (Westf), Georgschule",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5554020:6",
+						"name": "Epe (Westf)",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24016524"
+					}
+				},
+				{
+					"id": "de:05554:16680",
+					"isGlobalId": true,
+					"name": "Epe (Westf), Wilhelmstr.",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5554020:6",
+						"name": "Epe (Westf)",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24016680"
+					}
+				},
+				{
+					"id": "de:05958:11377",
+					"isGlobalId": true,
+					"name": "Scharfenberg(Brilon), Franz-Rinsche-Straße",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5958012:17",
+						"name": "Scharfenberg(Brilon)",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24011377"
+					}
+				},
+				{
+					"id": "de:05570:14680",
+					"isGlobalId": true,
+					"name": "Ahlen (Westf), Rathaus",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5570004:1",
+						"name": "Ahlen (Westf)",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24014680"
+					}
+				},
+				{
+					"id": "de:05515:40756",
+					"isGlobalId": true,
+					"name": "Münster (Westf), Holtschulte",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5515000:29",
+						"name": "Münster (Westf)",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24040756"
+					}
+				},
+				{
+					"id": "de:05566:13531",
+					"isGlobalId": true,
+					"name": "Westerkappeln, Merschweg",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5566092:11",
+						"name": "Westerkappeln",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24013531"
+					}
+				},
+				{
+					"id": "de:05978:17607",
+					"isGlobalId": true,
+					"name": "Oberaden, Preußenweg",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5978004:5",
+						"name": "Oberaden",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24017607"
+					}
+				},
+				{
+					"id": "de:05978:17608",
+					"isGlobalId": true,
+					"name": "Oberaden, Wasserstr.",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5978004:5",
+						"name": "Oberaden",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24017608"
+					}
+				},
+				{
+					"id": "de:05978:17609",
+					"isGlobalId": true,
+					"name": "Oberaden, Zeche Haus Aden",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5978004:5",
+						"name": "Oberaden",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "24017609"
+					}
+				},
+				{
+					"id": "de:05170:36314",
+					"isGlobalId": true,
+					"name": "Moers, Baerler Straße",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5170024:21",
+						"name": "Moers",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "20036314"
+					}
+				},
+				{
+					"id": "de:05170:36298",
+					"isGlobalId": true,
+					"name": "Moers, Königlicher Hof",
+					"type": "stop",
+					"parent": {
+						"id": "placeID:5170024:21",
+						"name": "Moers",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "20036298"
+					}
+				}
+			]
+		}
+	},
+	"_recordedAt": "2026-12-18T23:14:14.119Z"
+}

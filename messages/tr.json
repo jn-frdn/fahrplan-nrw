@@ -1,0 +1,475 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"app_name": "Fahrplan",
+	"app_tagline": "NRW için otobüs ve tren saatleri",
+	"nav_label": "Ana menü",
+	"nav_plan": "Planla",
+	"nav_departures": "Kalkışlar",
+	"nav_nearby": "Yakınımda",
+	"nav_saved": "Kaydedilenler",
+	"nav_disruptions": "Aksaklıklar",
+	"nav_about": "Hakkında ve gizlilik",
+	"nav_back": "Geri",
+	"nav_skip": "İçeriğe geç",
+	"action_close": "Kapat",
+	"action_cancel": "Vazgeç",
+	"action_save": "Kaydet",
+	"action_delete": "Sil",
+	"action_done": "Tamam",
+	"action_rename": "Yeniden adlandır",
+	"action_remove": "Kaldır",
+	"action_move_up": "Yukarı taşı",
+	"action_move_down": "Aşağı taşı",
+	"action_refresh": "Yenile",
+	"list_earlier": "Daha erken",
+	"list_later": "Daha geç",
+	"loading": "Yükleniyor…",
+	"language_label": "Dil",
+	"place_from": "Nereden",
+	"place_to": "Nereye",
+	"place_placeholder": "Durak, adres veya yer",
+	"place_clear": "Temizle",
+	"place_suggestions": "Öneriler",
+	"place_searching": "Aranıyor…",
+	"place_nothing_found": "“{query}” için sonuç bulunamadı.",
+	"place_kind_stop": "Durak",
+	"place_kind_address": "Adres",
+	"place_kind_poi": "İlgi noktası",
+	"place_kind_street": "Sokak",
+	"place_kind_coord": "Konum",
+	"place_kind_other": "Yer",
+	"place_my_location": "Konumum",
+	"place_use_location": "Konumumu kullan",
+	"place_save": "Yeri kaydet",
+	"place_saved": "Yer kaydedildi",
+	"geo_locating": "Konumun bulunuyor…",
+	"geo_denied": "Konum erişimi engellendi. Tarayıcı ayarlarından izin ver ya da bunun yerine bir yer ara.",
+	"geo_unavailable": "Konumun bulunamadı. Tekrar dene ya da bir yer ara.",
+	"geo_timeout": "Konum bulma çok uzun sürdü. Tekrar dene.",
+	"geo_explain": "Yakınındaki durakları göstermek için uygulama tarayıcından bir kez konumunu ister. Konumun yalnızca bu arama için kullanılır ve kaydedilmez.",
+	"geo_allow": "Yakınımdaki durakları göster",
+	"geo_search_instead": "Bunun yerine durak ara",
+	"plan_title": "Yolculuk planla",
+	"plan_swap": "Başlangıç ve varış yerini değiştir",
+	"plan_when": "Ne zaman",
+	"time_now": "Şimdi",
+	"time_depart": "Kalkış",
+	"time_arrive": "Varış",
+	"time_date": "Tarih",
+	"time_time": "Saat",
+	"time_today": "Bugün",
+	"time_tomorrow": "Yarın",
+	"when_now": "Şimdi kalkış",
+	"when_depart": "Kalkış {time}",
+	"when_arrive": "En geç {time} varış",
+	"plan_search": "Ara",
+	"plan_need_from": "Nereden başlayacağını seç.",
+	"plan_need_to": "Nereye gitmek istediğini seç.",
+	"plan_same_place": "Başlangıç ve varış yeri aynı.",
+	"chips_saved": "Kayıtlı yerler",
+	"chips_recent": "Son kullanılanlar",
+	"chip_menu": "{name} için seçenekler",
+	"options_button": "Seçenekler",
+	"options_changed": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} seçenek değiştirildi",
+				"countPlural=*": "{count} seçenek değiştirildi"
+			}
+		}
+	],
+	"options_title": "Yolculuk seçenekleri",
+	"options_modes": "Ulaşım türleri",
+	"mode_regional": "Bölgesel trenler",
+	"mode_longDistance": "Şehirlerarası trenler (ICE/IC/EC)",
+	"mode_longDistance_hint": "Deutschlandticket ile geçerli değil",
+	"mode_sbahn": "S-Bahn (banliyö treni)",
+	"mode_tram": "Hafif raylı (Stadtbahn), metro, tramvay",
+	"mode_bus": "Otobüsler",
+	"mode_onDemand": "Talebe bağlı ulaşım (AST, Rufbus, TaxiBus)",
+	"options_maxChanges": "En fazla aktarma",
+	"options_maxChanges_any": "Fark etmez",
+	"options_changeSpeed": "Aktarma hızı",
+	"options_changeSpeed_hint": "Her aktarma için daha fazla ya da daha az süre",
+	"speed_slow": "Yavaş",
+	"speed_normal": "Normal",
+	"speed_fast": "Hızlı",
+	"options_prefer": "Tercih",
+	"prefer_fastest": "En hızlı",
+	"prefer_fewestChanges": "En az aktarma",
+	"prefer_leastWalking": "En az yürüme",
+	"options_stepFree": "Engelsiz",
+	"options_stepFree_hint": "Tekerlekli sandalyeye uygun güzergâhlar: merdiven ve yürüyen merdiven yok",
+	"options_reset": "Sıfırla",
+	"options_summary_label": "Etkin seçenekler",
+	"options_summary_modes": "{modes} hariç",
+	"options_summary_mode_regional": "bölgesel tren",
+	"options_summary_mode_longDistance": "şehirlerarası tren",
+	"options_summary_mode_sbahn": "S-Bahn",
+	"options_summary_mode_tram": "tramvay",
+	"options_summary_mode_bus": "otobüs",
+	"options_summary_mode_onDemand": "talebe bağlı ulaşım",
+	"options_summary_maxChanges": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["count", "countPlural"],
+			"match": {
+				"count=0, countPlural=*": "yalnızca aktarmasız",
+				"count=*, countPlural=one": "en fazla {count} aktarma",
+				"count=*, countPlural=*": "en fazla {count} aktarma"
+			}
+		}
+	],
+	"options_summary_changeSpeed": [
+		{
+			"declarations": ["input speed"],
+			"selectors": ["speed"],
+			"match": {
+				"speed=slow": "yavaş aktarma",
+				"speed=fast": "hızlı aktarma",
+				"speed=*": "normal aktarma"
+			}
+		}
+	],
+	"options_summary_prefer": [
+		{
+			"declarations": ["input prefer"],
+			"selectors": ["prefer"],
+			"match": {
+				"prefer=fewestChanges": "en az aktarma",
+				"prefer=leastWalking": "en az yürüme",
+				"prefer=*": "en hızlı"
+			}
+		}
+	],
+	"options_summary_stepFree": "engelsiz",
+	"duration_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} dakika",
+				"countPlural=*": "{count} dakika"
+			}
+		}
+	],
+	"duration_hours": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} saat",
+				"countPlural=*": "{count} saat"
+			}
+		}
+	],
+	"duration_hours_minutes": "{hours} {minutes}",
+	"duration_short_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} dk",
+				"countPlural=*": "{count} dk"
+			}
+		}
+	],
+	"duration_short_hours": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} sa",
+				"countPlural=*": "{count} sa"
+			}
+		}
+	],
+	"duration_short_hours_minutes": "{hours} {minutes}",
+	"changes_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["count", "countPlural"],
+			"match": {
+				"count=0, countPlural=*": "aktarmasız",
+				"count=*, countPlural=one": "{count} aktarma",
+				"count=*, countPlural=*": "{count} aktarma"
+			}
+		}
+	],
+	"stops_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} durak",
+				"countPlural=*": "{count} durak"
+			}
+		}
+	],
+	"departures_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} kalkış",
+				"countPlural=*": "{count} kalkış"
+			}
+		}
+	],
+	"time_day_offset": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} gün sonra",
+				"countPlural=*": "{count} gün sonra"
+			}
+		}
+	],
+	"time_planned": "planlanan {time}",
+	"time_expected": "beklenen {time}",
+	"journey_spoken": "Kalkış {departure}, varış {arrival}, {duration}, {changes}",
+	"delay_on_time": "zamanında",
+	"delay_late_spoken": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} dakika gecikmeli",
+				"countPlural=*": "{count} dakika gecikmeli"
+			}
+		}
+	],
+	"delay_early_spoken": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} dakika erken",
+				"countPlural=*": "{count} dakika erken"
+			}
+		}
+	],
+	"delay_cancelled": "İptal",
+	"delay_cancelled_spoken": "iptal edildi",
+	"delay_planned": "tarifeye göre",
+	"delay_planned_spoken": "canlı veri yok, tarifedeki saat",
+	"updated_just_now": "Az önce güncellendi",
+	"updated_seconds_ago": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} saniye önce güncellendi",
+				"countPlural=*": "{count} saniye önce güncellendi"
+			}
+		}
+	],
+	"updated_minutes_ago": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} dakika önce güncellendi",
+				"countPlural=*": "{count} dakika önce güncellendi"
+			}
+		}
+	],
+	"results_title": "Bağlantılar",
+	"results_none": "Bağlantı bulunamadı.",
+	"results_none_hint": "Başka bir saat ya da yakındaki bir durağı dene.",
+	"results_none_options": "Bu seçeneklerle bağlantı yok.",
+	"results_without_options": "Seçenekler olmadan ara",
+	"results_no_earlier": "Daha erken bağlantı yok.",
+	"results_no_later": "Daha geç bağlantı yok.",
+	"results_has_notes": "Aksaklık bildirimi var",
+	"results_route": "Nereden: {from}, nereye: {to}",
+	"results_leave_at": "Kalkış {time}",
+	"results_arrive_by": "En geç varış {time}",
+	"results_edit": "Aramayı değiştir",
+	"results_tight_change": "Kısa aktarma",
+	"results_added": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} bağlantı daha gösteriliyor",
+				"countPlural=*": "{count} bağlantı daha gösteriliyor"
+			}
+		}
+	],
+	"journey_lines": "Hatlar: {lines}",
+	"connection_title": "Bağlantı ayrıntıları",
+	"connection_gone": "Bu bağlantı artık tarifede yok.",
+	"connection_back": "Bağlantılara dön",
+	"connection_steps": "Yolculuk adımları",
+	"leg_towards": "{direction} yönünde",
+	"leg_line_towards": "{line}, {direction} yönünde",
+	"leg_departs": "Kalkış {time}, {stop}",
+	"leg_arrives": "Varış {time}, {stop}",
+	"leg_show_stops": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} durağı göster",
+				"countPlural=*": "{count} durağı göster"
+			}
+		}
+	],
+	"leg_hide_stops": "Durakları gizle",
+	"walk_step": "{duration} yürüme ({distance})",
+	"walk_step_no_distance": "{duration} yürüme",
+	"stay_on_board": "Araçta kal",
+	"stay_on_board_detail": "{line} olarak {direction} yönünde devam ediyor",
+	"change_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Aktarma için {count} dakika",
+				"countPlural=*": "Aktarma için {count} dakika"
+			}
+		}
+	],
+	"change_tight": "Aktarma süresi çok kısa: bu bağlantıyı kaçırabilirsin.",
+	"leg_cancelled_note": "Bu sefer iptal edildi. Başka bir bağlantı ara.",
+	"platform": "Peron {platform}",
+	"platform_short": "Peron {platform}",
+	"notes_heading": "Bildirimler",
+	"note_show": "Ayrıntıları göster",
+	"note_hide": "Ayrıntıları gizle",
+	"note_link": "Daha fazla bilgi",
+	"data_in_german": "Bildirimler yayımlandığı gibi Almanca gösterilir.",
+	"share": "Paylaş",
+	"share_title": "Bağlantı: {from} → {to}",
+	"copy_link": "Linki kopyala",
+	"link_copied": "Link kopyalandı",
+	"copy_failed": "Link kopyalanamadı.",
+	"trip_save": "Yolculuğu kaydet",
+	"trip_saved": "Yolculuk kaydedildi",
+	"connection_save_places": "Yer olarak da kaydet",
+	"save_invalid": "Bu kaydedilemiyor.",
+	"save_name_place": "Bu yere bir ad ver",
+	"save_name_place_example": "ör. Ev",
+	"save_place_on_device": "Konumun yalnızca bu cihazda, bu adla kaydedilir.",
+	"departures_here": "Buradan kalkışlar",
+	"map_route": "Güzergâh haritası",
+	"map_nearby": "Yakınındaki durakların haritası",
+	"map_loading": "Harita yükleniyor…",
+	"map_unavailable": "Harita yüklenemedi.",
+	"map_start": "Başlangıç",
+	"map_destination": "Varış",
+	"map_change": "Aktarma",
+	"map_you": "Buradasın",
+	"map_gesture_touch": "Haritayı kaydırmak için iki parmağını kullan",
+	"map_gesture_ctrl": "Haritayı yakınlaştırmak için Ctrl + kaydırma kullan",
+	"map_gesture_cmd": "Haritayı yakınlaştırmak için ⌘ + kaydırma kullan",
+	"departures_pick": "Durak seç",
+	"departures_saved_stops": "Kayıtlı duraklar",
+	"departures_none": "Kalkış bulunamadı.",
+	"departures_none_filtered": "Bu filtreye uyan kalkış yok.",
+	"loading_departures": "Kalkışlar yükleniyor…",
+	"filter_label": "Filtre",
+	"filter_all": "Tümü",
+	"filter_lines": "Hatlar",
+	"filter_platforms": "Peronlar",
+	"col_line": "Hat",
+	"col_direction": "Yön",
+	"col_platform": "Peron",
+	"stop_save": "Durağı kaydet",
+	"stop_saved": "Durak kaydedildi",
+	"stop_unsave": "Kaydedilenlerden kaldır",
+	"ride_your_stop": "Durağın",
+	"ride_stops": "Duraklar",
+	"ride_passed": "geçildi",
+	"ride_gone": "Bu sefer artık tarifede yok.",
+	"nearby_list": "Yakındaki duraklar",
+	"nearby_none": "Yakında durak bulunamadı.",
+	"nearby_distance": "{distance} · yürüyerek {duration}",
+	"nearby_next": "Sonraki kalkışlar",
+	"nearby_no_departures": "Yakın zamanda kalkış yok.",
+	"saved_places": "Yerler",
+	"saved_recent": "Son aranan yerler",
+	"saved_stops": "Duraklar",
+	"saved_trips": "Yolculuklar",
+	"saved_settings": "Ayarlar",
+	"saved_empty_places": "Henüz kayıtlı yer yok. Arama alanından bir yer kaydet.",
+	"saved_empty_recent": "Aradığın yerler burada görünür.",
+	"saved_empty_stops": "Henüz kayıtlı durak yok. Kalkış tablosundan bir durak kaydet.",
+	"saved_empty_trips": "Henüz kayıtlı yolculuk yok. Bir bağlantının ayrıntılarından kaydet.",
+	"saved_name": "Ad",
+	"saved_delete_confirm": "“{name}” silinsin mi?",
+	"saved_full": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Bu liste dolu ({count} kayıt). Yenisini eklemek için birini kaldır.",
+				"countPlural=*": "Bu liste dolu ({count} kayıt). Yenisini eklemek için birini kaldır."
+			}
+		}
+	],
+	"saved_backup": "Yedekleme",
+	"saved_export": "Dosyaya aktar",
+	"saved_export_hint": "Kayıtlı yerlerini, duraklarını, yolculuklarını ve ayarlarını dosya olarak indirir. Dosya cihazında kalır.",
+	"saved_import": "Dosyadan içe aktar",
+	"saved_import_hint": "Dışa aktardığın bir dosyayı geri yükler. Bu cihazda kayıtlı her şeyin yerini alır.",
+	"import_confirm": "Bu cihazda kayıtlı her şey dosyadakilerle değiştirilsin mi?",
+	"import_done": "İçe aktarıldı.",
+	"import_invalid": "Bu dosya bu uygulamanın bir yedeği değil. Hiçbir şey değiştirilmedi.",
+	"import_version": "Bu yedek uygulamanın başka bir sürümüne ait ve okunamıyor. Hiçbir şey değiştirilmedi.",
+	"import_unreadable": "Dosya okunamadı. Hiçbir şey değiştirilmedi.",
+	"storage_unavailable": "Tarayıcın bu uygulamanın bir şey kaydetmesine izin vermiyor (gizli mod ya da dolu depolama). Kaydettiklerin sayfayı kapatınca kaybolur.",
+	"disruptions_intro": "Son baktığın hatlarla ilgili güncel bildirimler.",
+	"disruptions_search": "Hat ara",
+	"disruptions_search_placeholder": "ör. RE 6 veya 25",
+	"disruptions_loading": "Aksaklıklar yükleniyor…",
+	"disruptions_none": "Hatlarında güncel aksaklık yok.",
+	"disruptions_no_lines": "Kalkışlarda ve bağlantılarda baktığın hatlar burada görünür. Ya da bir hat ara.",
+	"disruptions_no_match": "“{query}” için aksaklık yok.",
+	"disruptions_valid": "Geçerlilik: {from} – {to}",
+	"disruptions_valid_from": "{from} itibarıyla",
+	"disruptions_valid_until": "{to} tarihine kadar",
+	"disruptions_lines": "Hatlar: {lines}",
+	"about_intro": "Kuzey Ren-Vestfalya'da (NRW) otobüs ve trenler için ücretsiz, bağımsız ve canlı saatler gösteren bir yolculuk planlayıcısı.",
+	"about_unofficial": "Bu uygulama hiçbir ulaşım şirketiyle ilişkili değildir.",
+	"about_credit": "Tarife verileri: westfalenfahrplan.de (NWL). Tüm bilgiler garanti verilmeksizin sunulur.",
+	"about_map_credit": "Harita: © OpenStreetMap katkıda bulunanlar, Protomaps. Harita yazı tipi: Noto Sans (SIL Open Font License). Harita simgeleri: Mapzen'in Tangram simgeleri (MIT lisansı).",
+	"privacy_heading": "Gizliliğin",
+	"privacy_no_tracking": "Hesap yok, analiz yok, reklam yok. Uygulamanın kendisi çerez kullanmaz.",
+	"privacy_local": "Uygulama bu cihazda, tarayıcının localStorage alanında (anahtar fahrplan:v1) ayarlarını ve dilini, kayıtlı yerleri, durakları ve yolculukları, ayrıca son yerleri ve hatları saklar. Bu veriler cihazdan hiç çıkmaz. Aşağıdaki “Tüm verilerimi sil” ile veya tarayıcıda bu sitenin verilerini temizleyerek silebilirsin.",
+	"privacy_cache": "Bir service worker, uygulamanın kendi dosyalarının (kod, simgeler, metinler) kopyasını tutar; böylece uygulama çevrimdışı da açılır. Kişisel veri içermez.",
+	"privacy_location": "Konumun yalnızca 📍 simgesine dokunduğunda ve yalnızca yakınındaki durakları bulmak için kullanılır. Sadece westfalenfahrplan.de'ye (durak aramasında bir koordinat olarak) gönderilir; yeri kaydetmezsen saklanmaz.",
+	"privacy_leaves_heading": "Cihazından neler çıkar ve kime gider",
+	"privacy_timetable": "Tarife soruları (aradığın metin, durak kimlikleri, konumunu kullanırsan bir koordinat, saatler ve seçenekler) doğrudan tarayıcından westfalenfahrplan.de'ye (Nahverkehr Westfalen-Lippe) gider. İşletmecisi IP adresini, tarayıcı türünü ve bu istekleri görür; kendi gizlilik politikası geçerlidir. Bu istekleri biz hiç görmeyiz.",
+	"privacy_tiles": "Harita karoları kendi sunucumuzdan gelir (Cloudflare üzerinden ulaşılır); böylece hiçbir harita şirketi nereye baktığını görmez. Karo adresi baktığın harita alanını içerir; bu yüzden Cloudflare o alanı IP adresinle birlikte görür. Karo sunucusunun kendisi erişim kaydı tutmaz; Cloudflare karoları en fazla 7 gün önbellekte tutar.",
+	"privacy_hosting": "Cloudflare bu siteyi ve harita karolarını sunar. Her barındırıcı gibi her istekte IP adresini, istenen adresi (# işaretinden sonraki kısım hariç), tarayıcı türünü, saati ve bağlantı bilgilerini (TLS) işler ve güvenlik kayıtlarını sınırlı süre saklayabilir. Bağlantı başarısız olursa tarayıcılar Cloudflare'a bir hata raporu da gönderebilir. Uygulama hiçbir analiz betiği yüklemez. Cloudflare, AB-ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır; bkz. cloudflare.com/privacypolicy.",
+	"privacy_links": "Linkler bilgi sızdırmaz: yerler linkin # işaretinden sonraki kısmında tutulur ve tarayıcılar bu kısmı sunuculara asla göndermez. Uygulama diğer sitelere referrer bilgisi de göndermez.",
+	"privacy_csp": "Uygulama yalnızca kendi adreslerimizle ve westfalenfahrplan.de ile iletişim kurabilir. Bunu tarayıcın zorunlu kılar.",
+	"privacy_cookies": "Uygulama çerez kullanmaz, ancak Cloudflare kendi güvenlik çerezlerini koyabilir: bot koruması (Bot Fight Mode) cf_clearance veya __cf_bm gibi bir çerez koyabilir; Cloudflare sana bir güvenlik kontrolü gösterirse bu kontrol cf_clearance koyar (yaklaşık 30 dakika geçerli). Yalnızca siteyi korurlar; reklam için ya da seni siteler arasında izlemek için kullanılmazlar. Tarayıcının çerez alıp almayacağına Cloudflare karar verir.",
+	"notice_label": "Depolama bilgisi",
+	"notice_text": "Bu uygulama ayarlarını ve kayıtlı yerlerini yalnızca bu cihazda saklar ve hiçbir yere göndermez. Çerez kullanmaz; siteyi sunan Cloudflare bir güvenlik çerezi koyabilir.",
+	"notice_ok": "Tamam",
+	"notice_more": "Gizlilik",
+	"contact_heading": "İletişim",
+	"about_contact": "Sorun, fikrin ya da fark ettiğin bir hata mı var? {CONTACT_EMAIL} adresine yaz.",
+	"about_translation_feedback": "Bir çeviri hatası mı buldun? Yukarıdaki adrese yaz.",
+	"delete_heading": "Verilerini sil",
+	"delete_text": "Bu cihazdaki tüm kayıtlı yerleri, durakları, yolculukları, son aramaları ve ayarları kaldırır.",
+	"delete_button": "Tüm verilerimi sil",
+	"delete_confirm": "Bu cihazda kayıtlı her şey silinsin mi? Bu işlem geri alınamaz.",
+	"delete_done": "Bu cihazdaki tüm veriler silindi.",
+	"error_no_answer": "Yolculuk planlayıcısı yanıt vermedi. Tekrar dene.",
+	"error_retry": "Tekrar dene",
+	"error_offline": "Çevrimdışısın. Tarife bilgileri için internet bağlantısı gerekir.",
+	"offline_badge": "Çevrimdışı",
+	"error_generic": "Bir şeyler ters gitti. Tekrar dene.",
+	"error_bad_link": "Bu link eksik ya da bozuk.",
+	"error_not_found": "Bu sayfa yok.",
+	"error_go_plan": "Planlamaya git",
+	"loading_connections": "Bağlantılar aranıyor…",
+	"offline_notice": "Çevrimdışısın. Uygulama açılmaya devam eder, ancak tarife verileri için internet gerekir."
+}

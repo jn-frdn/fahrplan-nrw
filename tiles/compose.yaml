@@ -1,0 +1,24 @@
+services:
+  fahrplan-tiles:
+    image: protomaps/go-pmtiles:v1.31.2
+    container_name: fahrplan-tiles
+    command: serve /data --port=8080 --cors=https://fahrplan.01j.uk --public-url=https://fahrplan-tiles.01j.uk --cache-size=256
+    volumes:
+      - ${HOME}/.local/state/fahrplan/tiles:/data:ro
+    networks: [proxy]
+    user: '1000:1000'
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ['no-new-privileges:true']
+    cpus: '0.5'
+    mem_limit: 256m
+    restart: unless-stopped
+    logging: { driver: none }
+    healthcheck:
+      test: ['CMD', '/go-pmtiles', 'show', '/data/nrw.pmtiles'] # image has no shell/curl; checks the archive is readable
+      interval: 60s
+      timeout: 5s
+      retries: 3
+networks:
+  proxy:
+    external: true

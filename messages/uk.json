@@ -1,0 +1,511 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"app_name": "Fahrplan",
+	"app_tagline": "Розклад автобусів і поїздів у NRW",
+	"nav_label": "Основна навігація",
+	"nav_plan": "Маршрут",
+	"nav_departures": "Відправлення",
+	"nav_nearby": "Поруч",
+	"nav_saved": "Збережене",
+	"nav_disruptions": "Збої",
+	"nav_about": "Про застосунок і приватність",
+	"nav_back": "Назад",
+	"nav_skip": "Перейти до вмісту",
+	"action_close": "Закрити",
+	"action_cancel": "Скасувати",
+	"action_save": "Зберегти",
+	"action_delete": "Видалити",
+	"action_done": "Готово",
+	"action_rename": "Перейменувати",
+	"action_remove": "Прибрати",
+	"action_move_up": "Перемістити вгору",
+	"action_move_down": "Перемістити вниз",
+	"action_refresh": "Оновити",
+	"list_earlier": "Раніше",
+	"list_later": "Пізніше",
+	"loading": "Завантаження…",
+	"language_label": "Мова",
+	"place_from": "Звідки",
+	"place_to": "Куди",
+	"place_placeholder": "Зупинка, адреса або місце",
+	"place_clear": "Очистити",
+	"place_suggestions": "Варіанти",
+	"place_searching": "Пошук…",
+	"place_nothing_found": "За запитом «{query}» нічого не знайдено.",
+	"place_kind_stop": "Зупинка",
+	"place_kind_address": "Адреса",
+	"place_kind_poi": "Об’єкт",
+	"place_kind_street": "Вулиця",
+	"place_kind_coord": "Точка на мапі",
+	"place_kind_other": "Місце",
+	"place_my_location": "Моє місцезнаходження",
+	"place_use_location": "Використати моє місцезнаходження",
+	"place_save": "Зберегти місце",
+	"place_saved": "Місце збережено",
+	"geo_locating": "Визначаємо твоє місцезнаходження…",
+	"geo_denied": "Доступ до місцезнаходження заборонено. Дозволь його в налаштуваннях браузера або знайди місце через пошук.",
+	"geo_unavailable": "Не вдалося визначити твоє місцезнаходження. Спробуй ще раз або знайди місце через пошук.",
+	"geo_timeout": "Визначення місцезнаходження тривало занадто довго. Спробуй ще раз.",
+	"geo_explain": "Щоб показати зупинки поруч, застосунок один раз запитає в браузера твоє місцезнаходження. Воно використовується лише для цього пошуку й не зберігається.",
+	"geo_allow": "Показати зупинки поруч",
+	"geo_search_instead": "Знайти зупинку через пошук",
+	"plan_title": "Побудувати маршрут",
+	"plan_swap": "Поміняти місцями «звідки» й «куди»",
+	"plan_when": "Коли",
+	"time_now": "Зараз",
+	"time_depart": "Відправлення",
+	"time_arrive": "Прибуття",
+	"time_date": "Дата",
+	"time_time": "Час",
+	"time_today": "Сьогодні",
+	"time_tomorrow": "Завтра",
+	"when_now": "Відправлення зараз",
+	"when_depart": "Відправлення о {time}",
+	"when_arrive": "Прибуття до {time}",
+	"plan_search": "Знайти",
+	"plan_need_from": "Вибери, звідки ти їдеш.",
+	"plan_need_to": "Вибери, куди ти їдеш.",
+	"plan_same_place": "«Звідки» й «куди» збігаються.",
+	"chips_saved": "Збережені місця",
+	"chips_recent": "Нещодавні",
+	"chip_menu": "Дії для {name}",
+	"options_button": "Параметри",
+	"options_changed": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "змінено {count} параметр",
+				"countPlural=few": "змінено {count} параметри",
+				"countPlural=many": "змінено {count} параметрів",
+				"countPlural=*": "змінено {count} параметра"
+			}
+		}
+	],
+	"options_title": "Параметри поїздки",
+	"options_modes": "Види транспорту",
+	"mode_regional": "Регіональні поїзди",
+	"mode_longDistance": "Поїзди далекого сполучення (ICE/IC/EC)",
+	"mode_longDistance_hint": "Не діє з Deutschlandticket",
+	"mode_sbahn": "S-Bahn (міська електричка)",
+	"mode_tram": "Швидкісний трамвай (Stadtbahn), метро, трамвай",
+	"mode_bus": "Автобуси",
+	"mode_onDemand": "Транспорт за викликом (AST, Rufbus, TaxiBus)",
+	"options_maxChanges": "Максимум пересадок",
+	"options_maxChanges_any": "Без обмежень",
+	"options_changeSpeed": "Швидкість пересадки",
+	"options_changeSpeed_hint": "Більше чи менше часу на кожну пересадку",
+	"speed_slow": "Повільно",
+	"speed_normal": "Звичайно",
+	"speed_fast": "Швидко",
+	"options_prefer": "Перевага",
+	"prefer_fastest": "Найшвидший",
+	"prefer_fewestChanges": "Менше пересадок",
+	"prefer_leastWalking": "Менше пішки",
+	"options_stepFree": "Без сходинок",
+	"options_stepFree_hint": "Маршрути для візків: без сходів і ескалаторів",
+	"options_reset": "Скинути",
+	"options_summary_label": "Активні параметри",
+	"options_summary_modes": "Без {modes}",
+	"options_summary_mode_regional": "регіональних поїздів",
+	"options_summary_mode_longDistance": "поїздів далекого сполучення",
+	"options_summary_mode_sbahn": "S-Bahn",
+	"options_summary_mode_tram": "трамваїв",
+	"options_summary_mode_bus": "автобусів",
+	"options_summary_mode_onDemand": "транспорту за викликом",
+	"options_summary_maxChanges": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["count", "countPlural"],
+			"match": {
+				"count=0, countPlural=*": "лише без пересадок",
+				"count=*, countPlural=one": "максимум {count} пересадка",
+				"count=*, countPlural=few": "максимум {count} пересадки",
+				"count=*, countPlural=many": "максимум {count} пересадок",
+				"count=*, countPlural=*": "максимум {count} пересадки"
+			}
+		}
+	],
+	"options_summary_changeSpeed": [
+		{
+			"declarations": ["input speed"],
+			"selectors": ["speed"],
+			"match": {
+				"speed=slow": "повільні пересадки",
+				"speed=fast": "швидкі пересадки",
+				"speed=*": "звичайні пересадки"
+			}
+		}
+	],
+	"options_summary_prefer": [
+		{
+			"declarations": ["input prefer"],
+			"selectors": ["prefer"],
+			"match": {
+				"prefer=fewestChanges": "менше пересадок",
+				"prefer=leastWalking": "менше пішки",
+				"prefer=*": "найшвидше"
+			}
+		}
+	],
+	"options_summary_stepFree": "без сходинок",
+	"duration_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} хвилина",
+				"countPlural=few": "{count} хвилини",
+				"countPlural=many": "{count} хвилин",
+				"countPlural=*": "{count} хвилини"
+			}
+		}
+	],
+	"duration_hours": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} година",
+				"countPlural=few": "{count} години",
+				"countPlural=many": "{count} годин",
+				"countPlural=*": "{count} години"
+			}
+		}
+	],
+	"duration_hours_minutes": "{hours} {minutes}",
+	"duration_short_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} хв",
+				"countPlural=few": "{count} хв",
+				"countPlural=many": "{count} хв",
+				"countPlural=*": "{count} хв"
+			}
+		}
+	],
+	"duration_short_hours": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} год",
+				"countPlural=few": "{count} год",
+				"countPlural=many": "{count} год",
+				"countPlural=*": "{count} год"
+			}
+		}
+	],
+	"duration_short_hours_minutes": "{hours} {minutes}",
+	"changes_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["count", "countPlural"],
+			"match": {
+				"count=0, countPlural=*": "без пересадок",
+				"count=*, countPlural=one": "{count} пересадка",
+				"count=*, countPlural=few": "{count} пересадки",
+				"count=*, countPlural=many": "{count} пересадок",
+				"count=*, countPlural=*": "{count} пересадки"
+			}
+		}
+	],
+	"stops_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} зупинка",
+				"countPlural=few": "{count} зупинки",
+				"countPlural=many": "{count} зупинок",
+				"countPlural=*": "{count} зупинки"
+			}
+		}
+	],
+	"departures_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} відправлення",
+				"countPlural=few": "{count} відправлення",
+				"countPlural=many": "{count} відправлень",
+				"countPlural=*": "{count} відправлення"
+			}
+		}
+	],
+	"time_day_offset": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "через {count} день",
+				"countPlural=few": "через {count} дні",
+				"countPlural=many": "через {count} днів",
+				"countPlural=*": "через {count} дня"
+			}
+		}
+	],
+	"time_planned": "за розкладом {time}",
+	"time_expected": "очікується о {time}",
+	"journey_spoken": "Відправлення о {departure}, прибуття о {arrival}, {duration}, {changes}",
+	"delay_on_time": "вчасно",
+	"delay_late_spoken": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "запізнюється на {count} хвилину",
+				"countPlural=few": "запізнюється на {count} хвилини",
+				"countPlural=many": "запізнюється на {count} хвилин",
+				"countPlural=*": "запізнюється на {count} хвилини"
+			}
+		}
+	],
+	"delay_early_spoken": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "раніше на {count} хвилину",
+				"countPlural=few": "раніше на {count} хвилини",
+				"countPlural=many": "раніше на {count} хвилин",
+				"countPlural=*": "раніше на {count} хвилини"
+			}
+		}
+	],
+	"delay_cancelled": "Скасовано",
+	"delay_cancelled_spoken": "скасовано",
+	"delay_planned": "за розкладом",
+	"delay_planned_spoken": "немає даних у реальному часі, час за розкладом",
+	"updated_just_now": "Щойно оновлено",
+	"updated_seconds_ago": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Оновлено {count} секунду тому",
+				"countPlural=few": "Оновлено {count} секунди тому",
+				"countPlural=many": "Оновлено {count} секунд тому",
+				"countPlural=*": "Оновлено {count} секунди тому"
+			}
+		}
+	],
+	"updated_minutes_ago": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Оновлено {count} хвилину тому",
+				"countPlural=few": "Оновлено {count} хвилини тому",
+				"countPlural=many": "Оновлено {count} хвилин тому",
+				"countPlural=*": "Оновлено {count} хвилини тому"
+			}
+		}
+	],
+	"results_title": "Маршрути",
+	"results_none": "Маршрутів не знайдено.",
+	"results_none_hint": "Спробуй інший час або зупинку поблизу.",
+	"results_none_options": "З цими параметрами маршрутів немає.",
+	"results_without_options": "Шукати без параметрів",
+	"results_no_earlier": "Раніших маршрутів немає.",
+	"results_no_later": "Пізніших маршрутів немає.",
+	"results_has_notes": "Є повідомлення про збої",
+	"results_route": "Звідки: {from}, куди: {to}",
+	"results_leave_at": "Відправлення о {time}",
+	"results_arrive_by": "Прибуття до {time}",
+	"results_edit": "Змінити пошук",
+	"results_tight_change": "Пересадка впритул",
+	"results_added": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Показано ще {count} маршрут",
+				"countPlural=few": "Показано ще {count} маршрути",
+				"countPlural=many": "Показано ще {count} маршрутів",
+				"countPlural=*": "Показано ще {count} маршруту"
+			}
+		}
+	],
+	"journey_lines": "Лінії: {lines}",
+	"connection_title": "Деталі маршруту",
+	"connection_gone": "Цього маршруту вже немає в розкладі.",
+	"connection_back": "Назад до маршрутів",
+	"connection_steps": "Етапи поїздки",
+	"leg_towards": "у напрямку {direction}",
+	"leg_line_towards": "{line} у напрямку {direction}",
+	"leg_departs": "Відправлення о {time}, {stop}",
+	"leg_arrives": "Прибуття о {time}, {stop}",
+	"leg_show_stops": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Показати {count} зупинку",
+				"countPlural=few": "Показати {count} зупинки",
+				"countPlural=many": "Показати {count} зупинок",
+				"countPlural=*": "Показати {count} зупинки"
+			}
+		}
+	],
+	"leg_hide_stops": "Сховати зупинки",
+	"walk_step": "Пішки: {duration} ({distance})",
+	"walk_step_no_distance": "Пішки: {duration}",
+	"stay_on_board": "Не виходь",
+	"stay_on_board_detail": "Далі їде як {line} у напрямку {direction}",
+	"change_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} хвилина на пересадку",
+				"countPlural=few": "{count} хвилини на пересадку",
+				"countPlural=many": "{count} хвилин на пересадку",
+				"countPlural=*": "{count} хвилини на пересадку"
+			}
+		}
+	],
+	"change_tight": "Пересадка впритул: можеш не встигнути.",
+	"leg_cancelled_note": "Цей рейс скасовано. Пошукай інше сполучення.",
+	"platform": "Платформа {platform}",
+	"platform_short": "пл. {platform}",
+	"notes_heading": "Повідомлення",
+	"note_show": "Докладніше",
+	"note_hide": "Згорнути",
+	"note_link": "Докладніше на сайті",
+	"data_in_german": "Повідомлення показано німецькою, як в оригіналі.",
+	"share": "Поділитися",
+	"share_title": "Маршрут: {from} → {to}",
+	"copy_link": "Скопіювати посилання",
+	"link_copied": "Посилання скопійовано",
+	"copy_failed": "Не вдалося скопіювати посилання.",
+	"trip_save": "Зберегти маршрут",
+	"trip_saved": "Маршрут збережено",
+	"connection_save_places": "Зберегти також як місця",
+	"save_invalid": "Не вдається зберегти.",
+	"save_name_place": "Назви це місце",
+	"save_name_place_example": "наприклад, Дім",
+	"save_place_on_device": "Твоє місцезнаходження збережеться лише на цьому пристрої під цією назвою.",
+	"departures_here": "Відправлення звідси",
+	"map_route": "Мапа маршруту",
+	"map_nearby": "Мапа зупинок поруч із тобою",
+	"map_loading": "Завантаження мапи…",
+	"map_unavailable": "Не вдалося завантажити мапу.",
+	"map_start": "Старт",
+	"map_destination": "Пункт призначення",
+	"map_change": "Пересадка",
+	"map_you": "Ти тут",
+	"map_gesture_touch": "Пересувай мапу двома пальцями",
+	"map_gesture_ctrl": "Масштабуй мапу: Ctrl + прокручування",
+	"map_gesture_cmd": "Масштабуй мапу: ⌘ + прокручування",
+	"departures_pick": "Вибери зупинку",
+	"departures_saved_stops": "Збережені зупинки",
+	"departures_none": "Відправлень не знайдено.",
+	"departures_none_filtered": "Немає відправлень за цим фільтром.",
+	"loading_departures": "Завантажуємо відправлення…",
+	"filter_label": "Фільтр",
+	"filter_all": "Усі",
+	"filter_lines": "Лінії",
+	"filter_platforms": "Платформи",
+	"col_line": "Лінія",
+	"col_direction": "Напрямок",
+	"col_platform": "Платформа",
+	"stop_save": "Зберегти зупинку",
+	"stop_saved": "Зупинку збережено",
+	"stop_unsave": "Прибрати зі збереженого",
+	"ride_your_stop": "Твоя зупинка",
+	"ride_stops": "Зупинки",
+	"ride_passed": "пройдена",
+	"ride_gone": "Цього рейсу вже немає в розкладі.",
+	"nearby_list": "Зупинки поблизу",
+	"nearby_none": "Зупинок поблизу не знайдено.",
+	"nearby_distance": "{distance} · {duration} пішки",
+	"nearby_next": "Найближчі відправлення",
+	"nearby_no_departures": "Найближчим часом відправлень немає.",
+	"saved_places": "Місця",
+	"saved_recent": "Нещодавні місця",
+	"saved_stops": "Зупинки",
+	"saved_trips": "Маршрути",
+	"saved_settings": "Налаштування",
+	"saved_empty_places": "Збережених місць поки немає. Збережи місце з поля пошуку.",
+	"saved_empty_recent": "Тут з’являться місця з твоїх пошуків.",
+	"saved_empty_stops": "Збережених зупинок поки немає. Збережи зупинку на її табло відправлень.",
+	"saved_empty_trips": "Збережених маршрутів поки немає. Збережи маршрут на сторінці поїздки.",
+	"saved_name": "Назва",
+	"saved_delete_confirm": "Видалити «{name}»?",
+	"saved_full": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Список заповнено ({count} запис). Видали один, щоб додати новий.",
+				"countPlural=few": "Список заповнено ({count} записи). Видали один, щоб додати новий.",
+				"countPlural=many": "Список заповнено ({count} записів). Видали один, щоб додати новий.",
+				"countPlural=*": "Список заповнено ({count} запису). Видали один, щоб додати новий."
+			}
+		}
+	],
+	"saved_backup": "Резервна копія",
+	"saved_export": "Експорт у файл",
+	"saved_export_hint": "Завантажує збережені місця, зупинки, маршрути й налаштування у файл. Файл залишається на твоєму пристрої.",
+	"saved_import": "Імпорт із файлу",
+	"saved_import_hint": "Відновлює експортований файл. Він замінить усе, що збережено на цьому пристрої.",
+	"import_confirm": "Замінити все збережене на цьому пристрої вмістом файлу?",
+	"import_done": "Імпорт виконано.",
+	"import_invalid": "Цей файл не є резервною копією цього застосунку. Нічого не змінено.",
+	"import_version": "Цю копію створено іншою версією застосунку, її не вдається прочитати. Нічого не змінено.",
+	"import_unreadable": "Не вдалося прочитати файл. Нічого не змінено.",
+	"storage_unavailable": "Браузер не дозволяє застосунку нічого зберігати (приватний режим або переповнене сховище). Збережене зникне, коли ти закриєш сторінку.",
+	"disruptions_intro": "Актуальні повідомлення про лінії з твоїх нещодавніх пошуків.",
+	"disruptions_search": "Знайти лінію",
+	"disruptions_search_placeholder": "наприклад, RE 6 або 25",
+	"disruptions_loading": "Завантажуємо повідомлення про збої…",
+	"disruptions_none": "На твоїх лініях зараз збоїв немає.",
+	"disruptions_no_lines": "Тут з’являться лінії з табло й маршрутів, які ти переглядаєш. Або знайди лінію через пошук.",
+	"disruptions_no_match": "Збоїв за запитом «{query}» немає.",
+	"disruptions_valid": "Діє {from} – {to}",
+	"disruptions_valid_from": "З {from}",
+	"disruptions_valid_until": "До {to}",
+	"disruptions_lines": "Лінії: {lines}",
+	"about_intro": "Безкоштовний незалежний планувальник поїздок автобусами й поїздами в Північному Рейні-Вестфалії (NRW) з даними в реальному часі.",
+	"about_unofficial": "Цей застосунок не пов’язаний із жодною транспортною компанією.",
+	"about_credit": "Дані розкладу: westfalenfahrplan.de (NWL). Уся інформація без гарантії.",
+	"about_map_credit": "Мапа: © учасники OpenStreetMap, Protomaps. Шрифт мапи: Noto Sans (SIL Open Font License). Значки мапи: значки Tangram від Mapzen (ліцензія MIT).",
+	"privacy_heading": "Твоя приватність",
+	"privacy_no_tracking": "Без акаунтів, аналітики та реклами. Сам застосунок не встановлює cookie.",
+	"privacy_local": "На цьому пристрої застосунок зберігає в localStorage браузера (ключ fahrplan:v1) ваші налаштування й мову, збережені місця, зупинки та поїздки, а також нещодавні місця й лінії. Ці дані ніколи не залишають пристрій. Видалити їх можна кнопкою «Видалити всі мої дані» нижче або очистивши дані цього сайту в браузері.",
+	"privacy_cache": "Service worker зберігає копію власних файлів застосунку (код, значки, тексти), щоб він відкривався й без мережі. Особистих даних там немає.",
+	"privacy_location": "Ваше місцеперебування використовується лише після натискання 📍 і лише для пошуку зупинок поруч. Воно надсилається тільки на westfalenfahrplan.de (як координата в пошуку зупинок) і не зберігається, доки ви самі не збережете місце.",
+	"privacy_leaves_heading": "Що залишає твій пристрій і кому",
+	"privacy_timetable": "Запити розкладу (ваш пошуковий текст, ID зупинок, координата при використанні місцеперебування, час і параметри) йдуть напряму з браузера на westfalenfahrplan.de (Nahverkehr Westfalen-Lippe). Його оператор бачить вашу IP-адресу, тип браузера та ці запити; діє його власна політика конфіденційності. Ми цих запитів ніколи не бачимо.",
+	"privacy_tiles": "Тайли мапи надходять із нашого власного сервера (через Cloudflare), тому жодна картографічна компанія не бачить, куди ви дивитесь. Адреса тайла містить ділянку мапи, яку ви переглядаєте, тож Cloudflare бачить цю ділянку разом з вашою IP-адресою. Сам сервер тайлів не веде журналів доступу; Cloudflare кешує тайли до 7 днів.",
+	"privacy_hosting": "Cloudflare доставляє цей сайт і тайли мапи. Як і будь-який хостинг, під час кожного запиту він обробляє вашу IP-адресу, запитану адресу (без частини після #), тип браузера, час і дані з'єднання (TLS) та може обмежений час зберігати журнали безпеки. Якщо з'єднання не вдається, браузери можуть також надіслати Cloudflare звіт про помилку. Застосунок не завантажує скриптів аналітики. Cloudflare сертифіковано за Рамковою програмою захисту даних ЄС–США; див. cloudflare.com/privacypolicy.",
+	"privacy_links": "Посилання нічого не видають: місця зберігаються в частині посилання після #, яку браузери ніколи не надсилають на сервери, а застосунок не передає іншим сайтам referrer.",
+	"privacy_csp": "Застосунок може звертатися лише до наших власних адрес і westfalenfahrplan.de. Це забезпечує сам браузер.",
+	"privacy_cookies": "Застосунок не встановлює cookie, але Cloudflare може встановлювати власні cookie безпеки: захист від ботів (Bot Fight Mode) може встановити cookie на кшталт cf_clearance або __cf_bm, а перевірка безпеки, якщо Cloudflare її покаже, встановлює cf_clearance (діє близько 30 хвилин). Вони лише захищають сайт і не використовуються ні для реклами, ні для стеження за вами між сайтами. Чи отримає ваш браузер cookie, вирішує Cloudflare.",
+	"notice_label": "Інформація про зберігання даних",
+	"notice_text": "Застосунок зберігає налаштування та збережені місця лише на цьому пристрої й нікуди їх не надсилає. Він не встановлює cookie; Cloudflare, що доставляє сайт, може встановити cookie безпеки.",
+	"notice_ok": "OK",
+	"notice_more": "Конфіденційність",
+	"contact_heading": "Контакт",
+	"about_contact": "Є запитання, ідеї чи знайшлася помилка? Пиши на {CONTACT_EMAIL}.",
+	"about_translation_feedback": "Знайшлася помилка в перекладі? Напиши на адресу вище.",
+	"delete_heading": "Видалити свої дані",
+	"delete_text": "Видаляє з цього пристрою всі збережені місця, зупинки, маршрути, нещодавні пошуки й налаштування.",
+	"delete_button": "Видалити всі мої дані",
+	"delete_confirm": "Видалити все, що збережено на цьому пристрої? Це не можна скасувати.",
+	"delete_done": "Усі дані на цьому пристрої видалено.",
+	"error_no_answer": "Сервіс розкладів не відповів. Спробуй ще раз.",
+	"error_retry": "Повторити",
+	"error_offline": "Немає підключення до інтернету. Для розкладу потрібен інтернет.",
+	"offline_badge": "Офлайн",
+	"error_generic": "Щось пішло не так. Спробуй ще раз.",
+	"error_bad_link": "Посилання неповне або пошкоджене.",
+	"error_not_found": "Такої сторінки немає.",
+	"error_go_plan": "До побудови маршруту",
+	"loading_connections": "Шукаємо маршрути…",
+	"offline_notice": "Ти офлайн. Застосунок і далі відкривається, але даним розкладу потрібен інтернет."
+}

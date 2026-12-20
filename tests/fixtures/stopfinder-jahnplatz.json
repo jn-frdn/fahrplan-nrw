@@ -1,0 +1,54 @@
+{
+	"version": "11.0.6.72",
+	"systemMessages": [
+		{
+			"type": "error",
+			"module": "BROKER",
+			"code": -8011,
+			"text": ""
+		}
+	],
+	"locations": [
+		{
+			"id": "de:05711:5272",
+			"isGlobalId": true,
+			"name": "Bielefeld, Jahnplatz",
+			"disassembledName": "Jahnplatz",
+			"coord": [52.023695, 8.534112],
+			"type": "stop",
+			"matchQuality": 962,
+			"isBest": true,
+			"productClasses": [3, 5, 6],
+			"parent": {
+				"id": "placeID:5711000:7",
+				"name": "Bielefeld",
+				"type": "locality"
+			},
+			"properties": {
+				"stopId": "23005272",
+				"mainLocality": "Bielefeld"
+			}
+		},
+		{
+			"id": "de:05974:62047",
+			"isGlobalId": true,
+			"name": "Bad Sassendorf, Sassendorf, Jahnplatz",
+			"disassembledName": "Sassendorf, Jahnplatz",
+			"coord": [51.585228, 8.16998],
+			"type": "stop",
+			"matchQuality": 874,
+			"isBest": false,
+			"productClasses": [5, 6, 10, 19],
+			"parent": {
+				"id": "placeID:5974008:1",
+				"name": "Bad Sassendorf",
+				"type": "locality"
+			},
+			"properties": {
+				"stopId": "24062047",
+				"mainLocality": "Bad Sassendorf"
+			}
+		}
+	],
+	"_recordedAt": "2026-12-18T23:14:10.840Z"
+}

@@ -1,0 +1,1602 @@
+{
+	"version": "11.0.6.72",
+	"systemMessages": [
+		{
+			"type": "error",
+			"module": "BROKER",
+			"code": -8010,
+			"text": "destination: "
+		}
+	],
+	"journeys": [
+		{
+			"rating": 0,
+			"isAdditional": false,
+			"interchanges": 0,
+			"legs": [
+				{
+					"duration": 120,
+					"origin": {
+						"isGlobalId": true,
+						"id": "de:05711:5500:83:84",
+						"name": "Bielefeld, Hauptbahnhof (U)",
+						"disassembledName": "Gleis 4 (U)",
+						"type": "platform",
+						"coord": [52.028791, 8.534678],
+						"niveau": -3,
+						"parent": {
+							"isGlobalId": true,
+							"id": "de:05711:5500",
+							"name": "Bielefeld, Hauptbahnhof (U)",
+							"disassembledName": "Hauptbahnhof (U)",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5711000:7",
+								"name": "Bielefeld",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23005500"
+							},
+							"coord": [52.028952, 8.533268],
+							"niveau": 0
+						},
+						"productClasses": [0, 3, 5, 6, 13, 17],
+						"departureTimeBaseTimetable": "2026-12-20T07:51:00Z",
+						"departureTimePlanned": "2026-12-20T07:51:00Z",
+						"departureTimeEstimated": "2026-12-20T07:51:00Z",
+						"properties": {
+							"downloads": [
+								{
+									"type": "RM",
+									"url": "FILELOAD?Filename=NWL_6B25BE441_0ORIG_BielefeldHauptbahnhofU.pdf"
+								},
+								{
+									"type": "SM",
+									"url": "owl/u5500_NWL_Bielefeld-Hbf_Baustelle.pdf"
+								}
+							],
+							"AREA_NIVEAU_DIVA": "-3",
+							"stoppingPointPlanned": "Gleis 4 (U)",
+							"areaGid": "de:05711:5500:83",
+							"area": "83",
+							"platform": "84",
+							"platformName": "Gleis 4 (U)",
+							"plannedPlatformName": "Gleis 4 (U)",
+							"accessArray": [
+								{
+									"stoppointAccess": {
+										"equipment": 0,
+										"maxWeight": 0,
+										"distanceTrack": 0,
+										"lengthAvail": 0,
+										"widthAvail": 0,
+										"attributes": 0,
+										"stepFromStreet": 0
+									}
+								}
+							]
+						}
+					},
+					"destination": {
+						"isGlobalId": true,
+						"id": "de:05711:5272:81:81",
+						"name": "Bielefeld, Jahnplatz (U)",
+						"disassembledName": "Gleis 1",
+						"type": "platform",
+						"coord": [52.02406, 8.534094],
+						"niveau": -2,
+						"parent": {
+							"isGlobalId": true,
+							"id": "de:05711:5272",
+							"name": "Bielefeld, Jahnplatz (U)",
+							"disassembledName": "Jahnplatz (U)",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5711000:7",
+								"name": "Bielefeld",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23005272"
+							},
+							"coord": [52.023695, 8.534112],
+							"niveau": 0
+						},
+						"productClasses": [3, 5, 6],
+						"arrivalTimeBaseTimetable": "2026-12-20T07:53:00Z",
+						"arrivalTimePlanned": "2026-12-20T07:53:00Z",
+						"arrivalTimeEstimated": "2026-12-20T07:53:00Z",
+						"properties": {
+							"downloads": [
+								{
+									"type": "RM",
+									"url": "FILELOAD?Filename=NWL_6B25BE442_0DEST_BielefeldJahnplatzU.pdf"
+								}
+							],
+							"AREA_NIVEAU_DIVA": "-2",
+							"stoppingPointPlanned": "Gleis 1",
+							"areaGid": "de:05711:5272:81",
+							"area": "81",
+							"platform": "81",
+							"platformName": "Gleis 1",
+							"plannedPlatformName": "Gleis 1",
+							"accessArray": [
+								{
+									"stoppointAccess": {
+										"equipment": 0,
+										"maxWeight": 0,
+										"distanceTrack": 0,
+										"lengthAvail": 0,
+										"widthAvail": 0,
+										"attributes": 0,
+										"stepFromStreet": 0
+									}
+								}
+							]
+						}
+					},
+					"transportation": {
+						"id": "owl:31001: :R:6_0",
+						"name": "Stadtbahn 1",
+						"disassembledName": "1",
+						"number": "1",
+						"product": {
+							"id": 1,
+							"class": 3,
+							"name": "Stadtbahn",
+							"iconId": 4
+						},
+						"operator": {
+							"code": "moBiel",
+							"id": "14",
+							"name": "moBiel"
+						},
+						"destination": {
+							"id": "23005503",
+							"name": "Bielefeld, Senne",
+							"type": "stop"
+						},
+						"properties": {
+							"isSTT": true,
+							"tripCode": 32,
+							"timetablePeriod": "Jahresfahrplan ab 01.01.2026",
+							"mtSubcode": "409",
+							"lineDisplay": "LINE",
+							"globalId": "de:NWL:05711|Stadtbahn|1:",
+							"OperatorURL": "www.mobiel.de"
+						}
+					},
+					"stopSequence": [
+						{
+							"isGlobalId": true,
+							"id": "de:05711:5500:83:84",
+							"name": "Bielefeld, Hauptbahnhof (U)",
+							"disassembledName": "Gleis 4 (U)",
+							"type": "platform",
+							"coord": [52.028791, 8.534678],
+							"niveau": -3,
+							"parent": {
+								"isGlobalId": true,
+								"id": "de:05711:5500",
+								"name": "Bielefeld, Hauptbahnhof (U)",
+								"disassembledName": "Hauptbahnhof (U)",
+								"type": "stop",
+								"parent": {
+									"id": "placeID:5711000:7",
+									"name": "Bielefeld",
+									"type": "locality"
+								},
+								"properties": {
+									"stopId": "23005500"
+								},
+								"coord": [52.028952, 8.533268],
+								"niveau": 0
+							},
+							"productClasses": [0, 3, 5, 6, 13, 17],
+							"properties": {
+								"AREA_NIVEAU_DIVA": "-3",
+								"stoppingPointPlanned": "Gleis 4 (U)",
+								"areaGid": "de:05711:5500:83",
+								"area": "83",
+								"platform": "84",
+								"platformName": "Gleis 4 (U)",
+								"plannedPlatformName": "Gleis 4 (U)",
+								"accessArray": [
+									{
+										"stoppointAccess": {
+											"equipment": 0,
+											"maxWeight": 0,
+											"distanceTrack": 0,
+											"lengthAvail": 0,
+											"widthAvail": 0,
+											"attributes": 0,
+											"stepFromStreet": 0
+										}
+									}
+								],
+								"zone": "owl:60011;vgm:;vph:60011;vrr:"
+							},
+							"departureTimePlanned": "2026-12-20T07:51:00Z"
+						},
+						{
+							"isGlobalId": true,
+							"id": "de:05711:5272:81:81",
+							"name": "Bielefeld, Jahnplatz (U)",
+							"disassembledName": "Gleis 1",
+							"type": "platform",
+							"coord": [52.02406, 8.534094],
+							"niveau": -2,
+							"parent": {
+								"isGlobalId": true,
+								"id": "de:05711:5272",
+								"name": "Bielefeld, Jahnplatz (U)",
+								"disassembledName": "Jahnplatz (U)",
+								"type": "stop",
+								"parent": {
+									"id": "placeID:5711000:7",
+									"name": "Bielefeld",
+									"type": "locality"
+								},
+								"properties": {
+									"stopId": "23005272"
+								},
+								"coord": [52.023695, 8.534112],
+								"niveau": 0
+							},
+							"productClasses": [3, 5, 6],
+							"properties": {
+								"AREA_NIVEAU_DIVA": "-2",
+								"stoppingPointPlanned": "Gleis 1",
+								"areaGid": "de:05711:5272:81",
+								"area": "81",
+								"platform": "81",
+								"platformName": "Gleis 1",
+								"plannedPlatformName": "Gleis 1",
+								"accessArray": [
+									{
+										"stoppointAccess": {
+											"equipment": 0,
+											"maxWeight": 0,
+											"distanceTrack": 0,
+											"lengthAvail": 0,
+											"widthAvail": 0,
+											"attributes": 0,
+											"stepFromStreet": 0
+										}
+									}
+								],
+								"zone": "owl:60011;vph:60011"
+							},
+							"arrivalTimePlanned": "2026-12-20T07:53:00Z"
+						}
+					],
+					"infos": [],
+					"coords": [
+						[52.0288, 8.534724],
+						[52.028356, 8.534933],
+						[52.028114, 8.535037],
+						[52.027904, 8.535109],
+						[52.027731, 8.535153],
+						[52.027518, 8.5352],
+						[52.027276, 8.535244],
+						[52.027038, 8.535272],
+						[52.026963, 8.535276],
+						[52.026884, 8.535274],
+						[52.026665, 8.535239],
+						[52.026338, 8.535153],
+						[52.026, 8.535055],
+						[52.025509, 8.534863],
+						[52.024942, 8.53453],
+						[52.024726, 8.53443],
+						[52.024517, 8.534323],
+						[52.024065, 8.534081]
+					],
+					"fare": {
+						"zones": [
+							{
+								"net": "",
+								"toLeg": 0,
+								"fromLeg": 0,
+								"neutralZone": "",
+								"zones": [],
+								"zonesUnited": [["60000"]]
+							}
+						]
+					},
+					"properties": {
+						"vehicleAccess": [
+							{
+								"height": 0,
+								"halfWidth": 0,
+								"doorWidth": 0,
+								"attributes": 536870912,
+								"areaToStay": 0,
+								"areaToMove": 0
+							}
+						]
+					}
+				}
+			],
+			"fare": {
+				"zones": [
+					{
+						"net": "wtb",
+						"toLeg": 0,
+						"fromLeg": 0,
+						"neutralZone": "",
+						"zones": [["60011"]],
+						"zonesUnited": [["60000"]]
+					}
+				]
+			},
+			"daysOfService": {
+				"rvb": "183060C0478C183060C183070C1830601E183060"
+			}
+		},
+		{
+			"rating": 0,
+			"isAdditional": false,
+			"interchanges": 0,
+			"legs": [
+				{
+					"duration": 120,
+					"origin": {
+						"isGlobalId": true,
+						"id": "de:05711:5500:81:83",
+						"name": "Bielefeld, Hauptbahnhof (U)",
+						"disassembledName": "Gleis 2 (U)",
+						"type": "platform",
+						"coord": [52.028526, 8.534876],
+						"niveau": -2,
+						"parent": {
+							"isGlobalId": true,
+							"id": "de:05711:5500",
+							"name": "Bielefeld, Hauptbahnhof (U)",
+							"disassembledName": "Hauptbahnhof (U)",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5711000:7",
+								"name": "Bielefeld",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23005500"
+							},
+							"coord": [52.028952, 8.533268],
+							"niveau": 0
+						},
+						"productClasses": [0, 3, 5, 6, 13, 17],
+						"departureTimeBaseTimetable": "2026-12-20T08:01:00Z",
+						"departureTimePlanned": "2026-12-20T08:01:00Z",
+						"departureTimeEstimated": "2026-12-20T08:01:00Z",
+						"properties": {
+							"downloads": [
+								{
+									"type": "RM",
+									"url": "FILELOAD?Filename=NWL_6B25BE443_0ORIG_BielefeldHauptbahnhofU.pdf"
+								},
+								{
+									"type": "SM",
+									"url": "owl/u5500_NWL_Bielefeld-Hbf_Baustelle.pdf"
+								}
+							],
+							"AREA_NIVEAU_DIVA": "-2",
+							"stoppingPointPlanned": "Gleis 2 (U)",
+							"areaGid": "de:05711:5500:81",
+							"area": "81",
+							"platform": "83",
+							"platformName": "Gleis 2 (U)",
+							"plannedPlatformName": "Gleis 2 (U)",
+							"accessArray": [
+								{
+									"stoppointAccess": {
+										"equipment": 0,
+										"maxWeight": 0,
+										"distanceTrack": 0,
+										"lengthAvail": 0,
+										"widthAvail": 0,
+										"attributes": 0,
+										"stepFromStreet": 0
+									}
+								}
+							]
+						}
+					},
+					"destination": {
+						"isGlobalId": true,
+						"id": "de:05711:5272:81:81",
+						"name": "Bielefeld, Jahnplatz (U)",
+						"disassembledName": "Gleis 1",
+						"type": "platform",
+						"coord": [52.02406, 8.534094],
+						"niveau": -2,
+						"parent": {
+							"isGlobalId": true,
+							"id": "de:05711:5272",
+							"name": "Bielefeld, Jahnplatz (U)",
+							"disassembledName": "Jahnplatz (U)",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5711000:7",
+								"name": "Bielefeld",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23005272"
+							},
+							"coord": [52.023695, 8.534112],
+							"niveau": 0
+						},
+						"productClasses": [3, 5, 6],
+						"arrivalTimeBaseTimetable": "2026-12-20T08:03:00Z",
+						"arrivalTimePlanned": "2026-12-20T08:03:00Z",
+						"arrivalTimeEstimated": "2026-12-20T08:03:00Z",
+						"properties": {
+							"downloads": [
+								{
+									"type": "RM",
+									"url": "FILELOAD?Filename=NWL_6B25BE444_0DEST_BielefeldJahnplatzU.pdf"
+								}
+							],
+							"AREA_NIVEAU_DIVA": "-2",
+							"stoppingPointPlanned": "Gleis 1",
+							"areaGid": "de:05711:5272:81",
+							"area": "81",
+							"platform": "81",
+							"platformName": "Gleis 1",
+							"plannedPlatformName": "Gleis 1",
+							"accessArray": [
+								{
+									"stoppointAccess": {
+										"equipment": 0,
+										"maxWeight": 0,
+										"distanceTrack": 0,
+										"lengthAvail": 0,
+										"widthAvail": 0,
+										"attributes": 0,
+										"stepFromStreet": 0
+									}
+								}
+							]
+						}
+					},
+					"transportation": {
+						"id": "owl:31003: :R:6_0",
+						"name": "Stadtbahn 3",
+						"disassembledName": "3",
+						"number": "3",
+						"product": {
+							"id": 1,
+							"class": 3,
+							"name": "Stadtbahn",
+							"iconId": 4
+						},
+						"operator": {
+							"code": "moBiel",
+							"id": "14",
+							"name": "moBiel"
+						},
+						"destination": {
+							"id": "23010502",
+							"name": "Bielefeld, Dürkopp Tor 6",
+							"type": "stop"
+						},
+						"properties": {
+							"isSTT": true,
+							"tripCode": 56,
+							"timetablePeriod": "Jahresfahrplan ab 01.01.2026",
+							"mtSubcode": "409",
+							"lineDisplay": "LINE",
+							"globalId": "de:NWL:05711|Stadtbahn|3:",
+							"OperatorURL": "www.mobiel.de"
+						}
+					},
+					"stopSequence": [
+						{
+							"isGlobalId": true,
+							"id": "de:05711:5500:81:83",
+							"name": "Bielefeld, Hauptbahnhof (U)",
+							"disassembledName": "Gleis 2 (U)",
+							"type": "platform",
+							"coord": [52.028526, 8.534876],
+							"niveau": -2,
+							"parent": {
+								"isGlobalId": true,
+								"id": "de:05711:5500",
+								"name": "Bielefeld, Hauptbahnhof (U)",
+								"disassembledName": "Hauptbahnhof (U)",
+								"type": "stop",
+								"parent": {
+									"id": "placeID:5711000:7",
+									"name": "Bielefeld",
+									"type": "locality"
+								},
+								"properties": {
+									"stopId": "23005500"
+								},
+								"coord": [52.028952, 8.533268],
+								"niveau": 0
+							},
+							"productClasses": [0, 3, 5, 6, 13, 17],
+							"properties": {
+								"AREA_NIVEAU_DIVA": "-2",
+								"stoppingPointPlanned": "Gleis 2 (U)",
+								"areaGid": "de:05711:5500:81",
+								"area": "81",
+								"platform": "83",
+								"platformName": "Gleis 2 (U)",
+								"plannedPlatformName": "Gleis 2 (U)",
+								"accessArray": [
+									{
+										"stoppointAccess": {
+											"equipment": 0,
+											"maxWeight": 0,
+											"distanceTrack": 0,
+											"lengthAvail": 0,
+											"widthAvail": 0,
+											"attributes": 0,
+											"stepFromStreet": 0
+										}
+									}
+								],
+								"zone": "owl:60011;vgm:;vph:60011;vrr:"
+							},
+							"departureTimePlanned": "2026-12-20T08:01:00Z"
+						},
+						{
+							"isGlobalId": true,
+							"id": "de:05711:5272:81:81",
+							"name": "Bielefeld, Jahnplatz (U)",
+							"disassembledName": "Gleis 1",
+							"type": "platform",
+							"coord": [52.02406, 8.534094],
+							"niveau": -2,
+							"parent": {
+								"isGlobalId": true,
+								"id": "de:05711:5272",
+								"name": "Bielefeld, Jahnplatz (U)",
+								"disassembledName": "Jahnplatz (U)",
+								"type": "stop",
+								"parent": {
+									"id": "placeID:5711000:7",
+									"name": "Bielefeld",
+									"type": "locality"
+								},
+								"properties": {
+									"stopId": "23005272"
+								},
+								"coord": [52.023695, 8.534112],
+								"niveau": 0
+							},
+							"productClasses": [3, 5, 6],
+							"properties": {
+								"AREA_NIVEAU_DIVA": "-2",
+								"stoppingPointPlanned": "Gleis 1",
+								"areaGid": "de:05711:5272:81",
+								"area": "81",
+								"platform": "81",
+								"platformName": "Gleis 1",
+								"plannedPlatformName": "Gleis 1",
+								"accessArray": [
+									{
+										"stoppointAccess": {
+											"equipment": 0,
+											"maxWeight": 0,
+											"distanceTrack": 0,
+											"lengthAvail": 0,
+											"widthAvail": 0,
+											"attributes": 0,
+											"stepFromStreet": 0
+										}
+									}
+								],
+								"zone": "owl:60011;vph:60011"
+							},
+							"arrivalTimePlanned": "2026-12-20T08:03:00Z"
+						}
+					],
+					"infos": [],
+					"coords": [
+						[52.028523, 8.534855],
+						[52.028356, 8.534933],
+						[52.028114, 8.535037],
+						[52.027904, 8.535109],
+						[52.027731, 8.535153],
+						[52.027518, 8.5352],
+						[52.027276, 8.535244],
+						[52.027038, 8.535272],
+						[52.026963, 8.535276],
+						[52.026884, 8.535274],
+						[52.026665, 8.535239],
+						[52.026338, 8.535153],
+						[52.026, 8.535055],
+						[52.025509, 8.534863],
+						[52.024942, 8.53453],
+						[52.024726, 8.53443],
+						[52.024517, 8.534323],
+						[52.024065, 8.534081]
+					],
+					"fare": {
+						"zones": [
+							{
+								"net": "",
+								"toLeg": 0,
+								"fromLeg": 0,
+								"neutralZone": "",
+								"zones": [],
+								"zonesUnited": [["60000"]]
+							}
+						]
+					},
+					"properties": {
+						"vehicleAccess": [
+							{
+								"height": 0,
+								"halfWidth": 0,
+								"doorWidth": 0,
+								"attributes": 536870912,
+								"areaToStay": 0,
+								"areaToMove": 0
+							}
+						]
+					}
+				}
+			],
+			"fare": {
+				"zones": [
+					{
+						"net": "wtb",
+						"toLeg": 0,
+						"fromLeg": 0,
+						"neutralZone": "",
+						"zones": [["60011"]],
+						"zonesUnited": [["60000"]]
+					}
+				]
+			},
+			"daysOfService": {
+				"rvb": "183060C1478C183060C183070C1830601E183060"
+			}
+		},
+		{
+			"rating": 0,
+			"isAdditional": false,
+			"interchanges": 0,
+			"legs": [
+				{
+					"duration": 120,
+					"origin": {
+						"isGlobalId": true,
+						"id": "de:05711:5500:83:84",
+						"name": "Bielefeld, Hauptbahnhof (U)",
+						"disassembledName": "Gleis 4 (U)",
+						"type": "platform",
+						"coord": [52.028791, 8.534678],
+						"niveau": -3,
+						"parent": {
+							"isGlobalId": true,
+							"id": "de:05711:5500",
+							"name": "Bielefeld, Hauptbahnhof (U)",
+							"disassembledName": "Hauptbahnhof (U)",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5711000:7",
+								"name": "Bielefeld",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23005500"
+							},
+							"coord": [52.028952, 8.533268],
+							"niveau": 0
+						},
+						"productClasses": [0, 3, 5, 6, 13, 17],
+						"departureTimeBaseTimetable": "2026-12-20T08:06:00Z",
+						"departureTimePlanned": "2026-12-20T08:06:00Z",
+						"departureTimeEstimated": "2026-12-20T08:06:00Z",
+						"properties": {
+							"downloads": [
+								{
+									"type": "RM",
+									"url": "FILELOAD?Filename=NWL_6B25BE441_0ORIG_BielefeldHauptbahnhofU.pdf"
+								},
+								{
+									"type": "SM",
+									"url": "owl/u5500_NWL_Bielefeld-Hbf_Baustelle.pdf"
+								}
+							],
+							"AREA_NIVEAU_DIVA": "-3",
+							"stoppingPointPlanned": "Gleis 4 (U)",
+							"areaGid": "de:05711:5500:83",
+							"area": "83",
+							"platform": "84",
+							"platformName": "Gleis 4 (U)",
+							"plannedPlatformName": "Gleis 4 (U)",
+							"accessArray": [
+								{
+									"stoppointAccess": {
+										"equipment": 0,
+										"maxWeight": 0,
+										"distanceTrack": 0,
+										"lengthAvail": 0,
+										"widthAvail": 0,
+										"attributes": 0,
+										"stepFromStreet": 0
+									}
+								}
+							]
+						}
+					},
+					"destination": {
+						"isGlobalId": true,
+						"id": "de:05711:5272:81:81",
+						"name": "Bielefeld, Jahnplatz (U)",
+						"disassembledName": "Gleis 1",
+						"type": "platform",
+						"coord": [52.02406, 8.534094],
+						"niveau": -2,
+						"parent": {
+							"isGlobalId": true,
+							"id": "de:05711:5272",
+							"name": "Bielefeld, Jahnplatz (U)",
+							"disassembledName": "Jahnplatz (U)",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5711000:7",
+								"name": "Bielefeld",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23005272"
+							},
+							"coord": [52.023695, 8.534112],
+							"niveau": 0
+						},
+						"productClasses": [3, 5, 6],
+						"arrivalTimeBaseTimetable": "2026-12-20T08:08:00Z",
+						"arrivalTimePlanned": "2026-12-20T08:08:00Z",
+						"arrivalTimeEstimated": "2026-12-20T08:08:00Z",
+						"properties": {
+							"downloads": [
+								{
+									"type": "RM",
+									"url": "FILELOAD?Filename=NWL_6B25BE442_0DEST_BielefeldJahnplatzU.pdf"
+								}
+							],
+							"AREA_NIVEAU_DIVA": "-2",
+							"stoppingPointPlanned": "Gleis 1",
+							"areaGid": "de:05711:5272:81",
+							"area": "81",
+							"platform": "81",
+							"platformName": "Gleis 1",
+							"plannedPlatformName": "Gleis 1",
+							"accessArray": [
+								{
+									"stoppointAccess": {
+										"equipment": 0,
+										"maxWeight": 0,
+										"distanceTrack": 0,
+										"lengthAvail": 0,
+										"widthAvail": 0,
+										"attributes": 0,
+										"stepFromStreet": 0
+									}
+								}
+							]
+						}
+					},
+					"transportation": {
+						"id": "owl:31001: :R:6_0",
+						"name": "Stadtbahn 1",
+						"disassembledName": "1",
+						"number": "1",
+						"product": {
+							"id": 1,
+							"class": 3,
+							"name": "Stadtbahn",
+							"iconId": 4
+						},
+						"operator": {
+							"code": "moBiel",
+							"id": "14",
+							"name": "moBiel"
+						},
+						"destination": {
+							"id": "23005503",
+							"name": "Bielefeld, Senne",
+							"type": "stop"
+						},
+						"properties": {
+							"isSTT": true,
+							"tripCode": 34,
+							"timetablePeriod": "Jahresfahrplan ab 01.01.2026",
+							"mtSubcode": "409",
+							"lineDisplay": "LINE",
+							"globalId": "de:NWL:05711|Stadtbahn|1:",
+							"OperatorURL": "www.mobiel.de"
+						}
+					},
+					"stopSequence": [
+						{
+							"isGlobalId": true,
+							"id": "de:05711:5500:83:84",
+							"name": "Bielefeld, Hauptbahnhof (U)",
+							"disassembledName": "Gleis 4 (U)",
+							"type": "platform",
+							"coord": [52.028791, 8.534678],
+							"niveau": -3,
+							"parent": {
+								"isGlobalId": true,
+								"id": "de:05711:5500",
+								"name": "Bielefeld, Hauptbahnhof (U)",
+								"disassembledName": "Hauptbahnhof (U)",
+								"type": "stop",
+								"parent": {
+									"id": "placeID:5711000:7",
+									"name": "Bielefeld",
+									"type": "locality"
+								},
+								"properties": {
+									"stopId": "23005500"
+								},
+								"coord": [52.028952, 8.533268],
+								"niveau": 0
+							},
+							"productClasses": [0, 3, 5, 6, 13, 17],
+							"properties": {
+								"AREA_NIVEAU_DIVA": "-3",
+								"stoppingPointPlanned": "Gleis 4 (U)",
+								"areaGid": "de:05711:5500:83",
+								"area": "83",
+								"platform": "84",
+								"platformName": "Gleis 4 (U)",
+								"plannedPlatformName": "Gleis 4 (U)",
+								"accessArray": [
+									{
+										"stoppointAccess": {
+											"equipment": 0,
+											"maxWeight": 0,
+											"distanceTrack": 0,
+											"lengthAvail": 0,
+											"widthAvail": 0,
+											"attributes": 0,
+											"stepFromStreet": 0
+										}
+									}
+								],
+								"zone": "owl:60011;vgm:;vph:60011;vrr:"
+							},
+							"departureTimePlanned": "2026-12-20T08:06:00Z"
+						},
+						{
+							"isGlobalId": true,
+							"id": "de:05711:5272:81:81",
+							"name": "Bielefeld, Jahnplatz (U)",
+							"disassembledName": "Gleis 1",
+							"type": "platform",
+							"coord": [52.02406, 8.534094],
+							"niveau": -2,
+							"parent": {
+								"isGlobalId": true,
+								"id": "de:05711:5272",
+								"name": "Bielefeld, Jahnplatz (U)",
+								"disassembledName": "Jahnplatz (U)",
+								"type": "stop",
+								"parent": {
+									"id": "placeID:5711000:7",
+									"name": "Bielefeld",
+									"type": "locality"
+								},
+								"properties": {
+									"stopId": "23005272"
+								},
+								"coord": [52.023695, 8.534112],
+								"niveau": 0
+							},
+							"productClasses": [3, 5, 6],
+							"properties": {
+								"AREA_NIVEAU_DIVA": "-2",
+								"stoppingPointPlanned": "Gleis 1",
+								"areaGid": "de:05711:5272:81",
+								"area": "81",
+								"platform": "81",
+								"platformName": "Gleis 1",
+								"plannedPlatformName": "Gleis 1",
+								"accessArray": [
+									{
+										"stoppointAccess": {
+											"equipment": 0,
+											"maxWeight": 0,
+											"distanceTrack": 0,
+											"lengthAvail": 0,
+											"widthAvail": 0,
+											"attributes": 0,
+											"stepFromStreet": 0
+										}
+									}
+								],
+								"zone": "owl:60011;vph:60011"
+							},
+							"arrivalTimePlanned": "2026-12-20T08:08:00Z"
+						}
+					],
+					"infos": [],
+					"coords": [
+						[52.0288, 8.534724],
+						[52.028356, 8.534933],
+						[52.028114, 8.535037],
+						[52.027904, 8.535109],
+						[52.027731, 8.535153],
+						[52.027518, 8.5352],
+						[52.027276, 8.535244],
+						[52.027038, 8.535272],
+						[52.026963, 8.535276],
+						[52.026884, 8.535274],
+						[52.026665, 8.535239],
+						[52.026338, 8.535153],
+						[52.026, 8.535055],
+						[52.025509, 8.534863],
+						[52.024942, 8.53453],
+						[52.024726, 8.53443],
+						[52.024517, 8.534323],
+						[52.024065, 8.534081]
+					],
+					"fare": {
+						"zones": [
+							{
+								"net": "",
+								"toLeg": 0,
+								"fromLeg": 0,
+								"neutralZone": "",
+								"zones": [],
+								"zonesUnited": [["60000"]]
+							}
+						]
+					},
+					"properties": {
+						"vehicleAccess": [
+							{
+								"height": 0,
+								"halfWidth": 0,
+								"doorWidth": 0,
+								"attributes": 536870912,
+								"areaToStay": 0,
+								"areaToMove": 0
+							}
+						]
+					}
+				}
+			],
+			"fare": {
+				"zones": [
+					{
+						"net": "wtb",
+						"toLeg": 0,
+						"fromLeg": 0,
+						"neutralZone": "",
+						"zones": [["60011"]],
+						"zonesUnited": [["60000"]]
+					}
+				]
+			},
+			"daysOfService": {
+				"rvb": "183060C0478C183060C183070C1830601E183060"
+			}
+		},
+		{
+			"rating": 0,
+			"isAdditional": false,
+			"interchanges": 0,
+			"legs": [
+				{
+					"duration": 120,
+					"origin": {
+						"isGlobalId": true,
+						"id": "de:05711:5500:83:84",
+						"name": "Bielefeld, Hauptbahnhof (U)",
+						"disassembledName": "Gleis 4 (U)",
+						"type": "platform",
+						"coord": [52.028791, 8.534678],
+						"niveau": -3,
+						"parent": {
+							"isGlobalId": true,
+							"id": "de:05711:5500",
+							"name": "Bielefeld, Hauptbahnhof (U)",
+							"disassembledName": "Hauptbahnhof (U)",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5711000:7",
+								"name": "Bielefeld",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23005500"
+							},
+							"coord": [52.028952, 8.533268],
+							"niveau": 0
+						},
+						"productClasses": [0, 3, 5, 6, 13, 17],
+						"departureTimeBaseTimetable": "2026-12-20T08:09:00Z",
+						"departureTimePlanned": "2026-12-20T08:09:00Z",
+						"departureTimeEstimated": "2026-12-20T08:09:00Z",
+						"properties": {
+							"downloads": [
+								{
+									"type": "RM",
+									"url": "FILELOAD?Filename=NWL_6B25BE445_0ORIG_BielefeldHauptbahnhofU.pdf"
+								},
+								{
+									"type": "SM",
+									"url": "owl/u5500_NWL_Bielefeld-Hbf_Baustelle.pdf"
+								}
+							],
+							"AREA_NIVEAU_DIVA": "-3",
+							"stoppingPointPlanned": "Gleis 4 (U)",
+							"areaGid": "de:05711:5500:83",
+							"area": "83",
+							"platform": "84",
+							"platformName": "Gleis 4 (U)",
+							"plannedPlatformName": "Gleis 4 (U)",
+							"accessArray": [
+								{
+									"stoppointAccess": {
+										"equipment": 0,
+										"maxWeight": 0,
+										"distanceTrack": 0,
+										"lengthAvail": 0,
+										"widthAvail": 0,
+										"attributes": 0,
+										"stepFromStreet": 0
+									}
+								}
+							]
+						}
+					},
+					"destination": {
+						"isGlobalId": true,
+						"id": "de:05711:5272:81:81",
+						"name": "Bielefeld, Jahnplatz (U)",
+						"disassembledName": "Gleis 1",
+						"type": "platform",
+						"coord": [52.02406, 8.534094],
+						"niveau": -2,
+						"parent": {
+							"isGlobalId": true,
+							"id": "de:05711:5272",
+							"name": "Bielefeld, Jahnplatz (U)",
+							"disassembledName": "Jahnplatz (U)",
+							"type": "stop",
+							"parent": {
+								"id": "placeID:5711000:7",
+								"name": "Bielefeld",
+								"type": "locality"
+							},
+							"properties": {
+								"stopId": "23005272"
+							},
+							"coord": [52.023695, 8.534112],
+							"niveau": 0
+						},
+						"productClasses": [3, 5, 6],
+						"arrivalTimeBaseTimetable": "2026-12-20T08:11:00Z",
+						"arrivalTimePlanned": "2026-12-20T08:11:00Z",
+						"arrivalTimeEstimated": "2026-12-20T08:11:00Z",
+						"properties": {
+							"downloads": [
+								{
+									"type": "RM",
+									"url": "FILELOAD?Filename=NWL_6B25BE446_0DEST_BielefeldJahnplatzU.pdf"
+								}
+							],
+							"AREA_NIVEAU_DIVA": "-2",
+							"stoppingPointPlanned": "Gleis 1",
+							"areaGid": "de:05711:5272:81",
+							"area": "81",
+							"platform": "81",
+							"platformName": "Gleis 1",
+							"plannedPlatformName": "Gleis 1",
+							"accessArray": [
+								{
+									"stoppointAccess": {
+										"equipment": 0,
+										"maxWeight": 0,
+										"distanceTrack": 0,
+										"lengthAvail": 0,
+										"widthAvail": 0,
+										"attributes": 0,
+										"stepFromStreet": 0
+									}
+								}
+							]
+						}
+					},
+					"transportation": {
+						"id": "owl:31002: :R:6_0",
+						"name": "Stadtbahn 2",
+						"disassembledName": "2",
+						"number": "2",
+						"product": {
+							"id": 1,
+							"class": 3,
+							"name": "Stadtbahn",
+							"iconId": 4
+						},
+						"operator": {
+							"code": "moBiel",
+							"id": "14",
+							"name": "moBiel"
+						},
+						"destination": {
+							"id": "23005081",
+							"name": "Bielefeld, Sieker",
+							"type": "stop"
+						},
+						"properties": {
+							"isSTT": true,
+							"tripCode": 615,
+							"timetablePeriod": "Jahresfahrplan ab 01.01.2026",
+							"mtSubcode": "409",
+							"lineDisplay": "LINE",
+							"globalId": "de:NWL:05711|Stadtbahn|2:",
+							"OperatorURL": "www.mobiel.de"
+						}
+					},
+					"stopSequence": [
+						{
+							"isGlobalId": true,
+							"id": "de:05711:5500:83:84",
+							"name": "Bielefeld, Hauptbahnhof (U)",
+							"disassembledName": "Gleis 4 (U)",
+							"type": "platform",
+							"coord": [52.028791, 8.534678],
+							"niveau": -3,
+							"parent": {
+								"isGlobalId": true,
+								"id": "de:05711:5500",
+								"name": "Bielefeld, Hauptbahnhof (U)",
+								"disassembledName": "Hauptbahnhof (U)",
+								"type": "stop",
+								"parent": {
+									"id": "placeID:5711000:7",
+									"name": "Bielefeld",
+									"type": "locality"
+								},
+								"properties": {
+									"stopId": "23005500"
+								},
+								"coord": [52.028952, 8.533268],
+								"niveau": 0
+							},
+							"productClasses": [0, 3, 5, 6, 13, 17],
+							"properties": {
+								"AREA_NIVEAU_DIVA": "-3",
+								"stoppingPointPlanned": "Gleis 4 (U)",
+								"areaGid": "de:05711:5500:83",
+								"area": "83",
+								"platform": "84",
+								"platformName": "Gleis 4 (U)",
+								"plannedPlatformName": "Gleis 4 (U)",
+								"accessArray": [
+									{
+										"stoppointAccess": {
+											"equipment": 0,
+											"maxWeight": 0,
+											"distanceTrack": 0,
+											"lengthAvail": 0,
+											"widthAvail": 0,
+											"attributes": 0,
+											"stepFromStreet": 0
+										}
+									}
+								],
+								"zone": "owl:60011;vgm:;vph:60011;vrr:"
+							},
+							"departureTimePlanned": "2026-12-20T08:09:00Z"
+						},
+						{
+							"isGlobalId": true,
+							"id": "de:05711:5272:81:81",
+							"name": "Bielefeld, Jahnplatz (U)",
+							"disassembledName": "Gleis 1",
+							"type": "platform",
+							"coord": [52.02406, 8.534094],
+							"niveau": -2,
+							"parent": {
+								"isGlobalId": true,
+								"id": "de:05711:5272",
+								"name": "Bielefeld, Jahnplatz (U)",
+								"disassembledName": "Jahnplatz (U)",
+								"type": "stop",
+								"parent": {
+									"id": "placeID:5711000:7",
+									"name": "Bielefeld",
+									"type": "locality"
+								},
+								"properties": {
+									"stopId": "23005272"
+								},
+								"coord": [52.023695, 8.534112],
+								"niveau": 0
+							},
+							"productClasses": [3, 5, 6],
+							"properties": {
+								"AREA_NIVEAU_DIVA": "-2",
+								"stoppingPointPlanned": "Gleis 1",
+								"areaGid": "de:05711:5272:81",
+								"area": "81",
+								"platform": "81",
+								"platformName": "Gleis 1",
+								"plannedPlatformName": "Gleis 1",
+								"accessArray": [
+									{
+										"stoppointAccess": {
+											"equipment": 0,
+											"maxWeight": 0,
+											"distanceTrack": 0,
+											"lengthAvail": 0,
+											"widthAvail": 0,
+											"attributes": 0,
+											"stepFromStreet": 0
+										}
+									}
+								],
+								"zone": "owl:60011;vph:60011"
+							},
+							"arrivalTimePlanned": "2026-12-20T08:11:00Z"
+						}
+					],
+					"infos": [],
+					"coords": [
+						[52.0288, 8.534724],
+						[52.028356, 8.534933],
+						[52.028114, 8.535037],
+						[52.027904, 8.535109],
+						[52.027731, 8.535153],
+						[52.027518, 8.5352],
+						[52.027276, 8.535244],
+						[52.027038, 8.535272],
+						[52.026963, 8.535276],
+						[52.026884, 8.535274],
+						[52.026665, 8.535239],
+						[52.026338, 8.535153],
+						[52.026, 8.535055],
+						[52.025509, 8.534863],
+						[52.024942, 8.53453],
+						[52.024726, 8.53443],
+						[52.024517, 8.534323],
+						[52.024065, 8.534081]
+					],
+					"fare": {
+						"zones": [
+							{
+								"net": "",
+								"toLeg": 0,
+								"fromLeg": 0,
+								"neutralZone": "",
+								"zones": [],
+								"zonesUnited": [["60000"]]
+							}
+						]
+					},
+					"properties": {
+						"vehicleAccess": [
+							{
+								"height": 0,
+								"halfWidth": 0,
+								"doorWidth": 0,
+								"attributes": 536870912,
+								"areaToStay": 0,
+								"areaToMove": 0
+							}
+						]
+					}
+				}
+			],
+			"fare": {
+				"zones": [
+					{
+						"net": "wtb",
+						"toLeg": 0,
+						"fromLeg": 0,
+						"neutralZone": "",
+						"zones": [["60011"]],
+						"zonesUnited": [["60000"]]
+					}
+				]
+			},
+			"daysOfService": {
+				"rvb": "18306000478C1830004183070000000000000000"
+			}
+		},
+		{
+			"isAdditional": false,
+			"interchanges": 0,
+			"legs": [
+				{
+					"duration": 562,
+					"distance": 470,
+					"origin": {
+						"isGlobalId": true,
+						"id": "de:05711:5500",
+						"name": "Bielefeld, Hauptbahnhof",
+						"disassembledName": "Hauptbahnhof",
+						"type": "stop",
+						"coord": [52.028427, 8.533959],
+						"parent": {
+							"id": "placeID:5711000:7",
+							"name": "Bielefeld",
+							"type": "locality"
+						},
+						"departureTimePlanned": "2026-12-20T08:00:00Z",
+						"departureTimeEstimated": "2026-12-20T08:00:00Z",
+						"properties": {
+							"stopId": "23005500",
+							"downloads": [
+								{
+									"type": "RM",
+									"url": "FILELOAD?Filename=NWL_6B25BE440_0ORIG_DEST_BielefeldHauptbahnhof-Jahnplatz.pdf"
+								},
+								{
+									"type": "SM",
+									"url": "owl/u5500_NWL_Bielefeld-Hbf_Baustelle.pdf"
+								}
+							]
+						}
+					},
+					"destination": {
+						"isGlobalId": true,
+						"id": "de:05711:5272",
+						"name": "Bielefeld, Jahnplatz",
+						"disassembledName": "Jahnplatz",
+						"type": "stop",
+						"coord": [52.024823, 8.534076],
+						"parent": {
+							"id": "placeID:5711000:7",
+							"name": "Bielefeld",
+							"type": "locality"
+						},
+						"arrivalTimePlanned": "2026-12-20T08:09:22Z",
+						"arrivalTimeEstimated": "2026-12-20T08:09:22Z",
+						"properties": {
+							"stopId": "23005272",
+							"downloads": [
+								{
+									"type": "RM",
+									"url": "FILELOAD?Filename=NWL_6B25BE440_0ORIG_DEST_BielefeldHauptbahnhof-Jahnplatz.pdf"
+								}
+							]
+						}
+					},
+					"transportation": {
+						"product": {
+							"class": 100,
+							"name": "footpath",
+							"iconId": 100
+						},
+						"properties": {
+							"tripCode": 0,
+							"lineDisplay": "LINE"
+						}
+					},
+					"infos": [],
+					"coords": [
+						[52.028427, 8.533959],
+						[52.028427, 8.53395],
+						[52.028421, 8.533959],
+						[52.028399, 8.533896],
+						[52.028371, 8.533923],
+						[52.02799, 8.534238],
+						[52.027791, 8.534399],
+						[52.027636, 8.534534],
+						[52.027327, 8.534786],
+						[52.027266, 8.53484],
+						[52.027244, 8.534822],
+						[52.027183, 8.534786],
+						[52.027161, 8.534759],
+						[52.027144, 8.534732],
+						[52.027111, 8.534678],
+						[52.027095, 8.534642],
+						[52.027067, 8.534633],
+						[52.027039, 8.534615],
+						[52.027017, 8.534606],
+						[52.026995, 8.534633],
+						[52.026956, 8.53466],
+						[52.02694, 8.534714],
+						[52.026923, 8.53475],
+						[52.026868, 8.534822],
+						[52.026719, 8.535001],
+						[52.026697, 8.535019],
+						[52.02668, 8.535028],
+						[52.026658, 8.535028],
+						[52.026553, 8.535001],
+						[52.026503, 8.534974],
+						[52.026304, 8.53492],
+						[52.02626, 8.534929],
+						[52.026155, 8.534902],
+						[52.026105, 8.534894],
+						[52.026083, 8.534885],
+						[52.026056, 8.534885],
+						[52.025962, 8.534867],
+						[52.025984, 8.534768],
+						[52.025553, 8.534696],
+						[52.025459, 8.534669],
+						[52.024967, 8.534444],
+						[52.02495, 8.534435],
+						[52.024806, 8.534372],
+						[52.024828, 8.534067],
+						[52.024823, 8.534076]
+					],
+					"pathDescriptions": [
+						{
+							"turnDirection": "UNKNOWN",
+							"manoeuvre": "ORIGIN",
+							"name": "",
+							"coord": [52.028427, 8.53395],
+							"duration": 0,
+							"cumDuration": 0,
+							"distance": 0,
+							"cumDistance": 0,
+							"fromCoordsIndex": 0,
+							"toCoordsIndex": 1
+						},
+						{
+							"turnDirection": "STRAIGHT",
+							"manoeuvre": "KEEP",
+							"name": "",
+							"coord": [52.028427, 8.53395],
+							"skyDirection": 153,
+							"duration": 1,
+							"cumDuration": 1,
+							"distance": 1,
+							"cumDistance": 1,
+							"fromCoordsIndex": 1,
+							"toCoordsIndex": 2,
+							"properties": {
+								"TRACK_ILLUMINATED": "true"
+							}
+						},
+						{
+							"turnDirection": "RIGHT",
+							"manoeuvre": "TURN",
+							"name": "",
+							"coord": [52.028421, 8.533959],
+							"skyDirection": 243,
+							"duration": 3,
+							"cumDuration": 5,
+							"distance": 4,
+							"cumDistance": 5,
+							"fromCoordsIndex": 2,
+							"toCoordsIndex": 3,
+							"properties": {
+								"OUTDOOR_TYPE": "HIKING_TRAIL",
+								"TRACK_ILLUMINATED": "true"
+							}
+						},
+						{
+							"turnDirection": "LEFT",
+							"manoeuvre": "TURN",
+							"name": "Herbert-Hinnendahl-Straße",
+							"coord": [52.028399, 8.533896],
+							"skyDirection": 153,
+							"duration": 127,
+							"cumDuration": 132,
+							"distance": 141,
+							"cumDistance": 147,
+							"fromCoordsIndex": 3,
+							"toCoordsIndex": 9,
+							"properties": {
+								"TRACK_ILLUMINATED": "true"
+							}
+						},
+						{
+							"turnDirection": "SLIGHT_RIGHT",
+							"manoeuvre": "TURN",
+							"name": "Fußgängerampel",
+							"coord": [52.027266, 8.53484],
+							"skyDirection": 204,
+							"duration": 38,
+							"cumDuration": 171,
+							"distance": 20,
+							"cumDistance": 168,
+							"fromCoordsIndex": 9,
+							"toCoordsIndex": 14,
+							"properties": {
+								"OUTDOOR_TYPE": "TRAFFICLIGHT",
+								"TRACK_ILLUMINATED": "true"
+							}
+						},
+						{
+							"turnDirection": "STRAIGHT",
+							"manoeuvre": "CONTINUE",
+							"name": "Fußgängerampel",
+							"coord": [52.027111, 8.534678],
+							"skyDirection": 226,
+							"duration": 191,
+							"cumDuration": 362,
+							"distance": 124,
+							"cumDistance": 292,
+							"fromCoordsIndex": 14,
+							"toCoordsIndex": 33,
+							"properties": {
+								"OUTDOOR_TYPE": "TRAFFICLIGHT",
+								"TRACK_ILLUMINATED": "true"
+							}
+						},
+						{
+							"turnDirection": "STRAIGHT",
+							"manoeuvre": "CONTINUE",
+							"name": "Fußgängerampel",
+							"coord": [52.026105, 8.534894],
+							"skyDirection": 187,
+							"duration": 54,
+							"cumDuration": 417,
+							"distance": 16,
+							"cumDistance": 308,
+							"fromCoordsIndex": 33,
+							"toCoordsIndex": 36,
+							"properties": {
+								"OUTDOOR_TYPE": "TRAFFICLIGHT",
+								"TRACK_ILLUMINATED": "true"
+							}
+						},
+						{
+							"turnDirection": "RIGHT",
+							"manoeuvre": "TURN",
+							"name": "",
+							"coord": [52.025962, 8.534867],
+							"skyDirection": 294,
+							"duration": 6,
+							"cumDuration": 423,
+							"distance": 7,
+							"cumDistance": 315,
+							"fromCoordsIndex": 36,
+							"toCoordsIndex": 37,
+							"properties": {
+								"OUTDOOR_TYPE": "HIKING_TRAIL",
+								"TRACK_ILLUMINATED": "true"
+							}
+						},
+						{
+							"turnDirection": "LEFT",
+							"manoeuvre": "TURN",
+							"name": "Fußweg",
+							"coord": [52.025984, 8.534768],
+							"skyDirection": 185,
+							"duration": 120,
+							"cumDuration": 544,
+							"distance": 134,
+							"cumDistance": 450,
+							"fromCoordsIndex": 37,
+							"toCoordsIndex": 42,
+							"properties": {
+								"OUTDOOR_TYPE": "HIKING_TRAIL",
+								"TRACK_ILLUMINATED": "true"
+							}
+						},
+						{
+							"turnDirection": "RIGHT",
+							"manoeuvre": "TURN",
+							"name": "Stresemannstraße",
+							"coord": [52.024806, 8.534372],
+							"skyDirection": 277,
+							"duration": 18,
+							"cumDuration": 562,
+							"distance": 20,
+							"cumDistance": 470,
+							"fromCoordsIndex": 42,
+							"toCoordsIndex": 44,
+							"properties": {
+								"TRACK_ILLUMINATED": "true"
+							}
+						}
+					]
+				}
+			],
+			"daysOfService": {
+				"rvb": ""
+			}
+		}
+	],
+	"_recordedAt": "2026-12-18T23:14:12.426Z"
+}

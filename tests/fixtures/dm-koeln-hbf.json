@@ -1,0 +1,859 @@
+{
+	"version": "11.0.6.72",
+	"systemMessages": [],
+	"locations": [
+		{
+			"id": "de:05315:11201",
+			"isGlobalId": true,
+			"name": "Köln, Köln Hbf",
+			"disassembledName": "Köln Hbf",
+			"coord": [50.943032, 6.958727],
+			"type": "stop",
+			"parent": {
+				"id": "placeID:5315000:1",
+				"name": "Köln",
+				"type": "locality"
+			},
+			"assignedStops": [
+				{
+					"id": "de:05315:11201",
+					"isGlobalId": true,
+					"name": "Köln Hbf",
+					"type": "stop",
+					"coord": [50.943032, 6.958727],
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"productClasses": [0, 1, 13],
+					"connectingMode": 100,
+					"properties": {
+						"stopId": "22000008"
+					}
+				},
+				{
+					"id": "de:05315:11212",
+					"isGlobalId": true,
+					"name": "Köln Breslauer Platz/Hbf",
+					"disassembledName": "Breslauer Platz/Hbf",
+					"type": "stop",
+					"coord": [50.943655, 6.959365],
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"productClasses": [4, 5, 17],
+					"connectingMode": 100,
+					"properties": {
+						"stopId": "22000009"
+					}
+				},
+				{
+					"id": "de:05315:11211",
+					"isGlobalId": true,
+					"name": "Köln Dom/Hbf",
+					"disassembledName": "Dom/Hbf",
+					"type": "stop",
+					"coord": [50.941804, 6.957066],
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"productClasses": [4, 5],
+					"connectingMode": 100,
+					"properties": {
+						"stopId": "22000752"
+					}
+				}
+			],
+			"properties": {
+				"stopId": "22000008"
+			}
+		}
+	],
+	"stopEvents": [
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05315:11201",
+				"isGlobalId": true,
+				"name": "Köln Hbf",
+				"disassembledName": "9 D-G",
+				"type": "platform",
+				"pointType": "TRACK",
+				"coord": [50.943032, 6.958727],
+				"properties": {
+					"stopId": "22000008",
+					"area": "8",
+					"platform": "9 D-G",
+					"platformName": "9 D-G",
+					"plannedPlatformName": "9 D-G"
+				},
+				"parent": {
+					"id": "de:05315:11201",
+					"isGlobalId": true,
+					"name": "Köln Hbf",
+					"type": "stop",
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "22000008"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:07:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:07:00Z",
+			"departureTimeEstimated": "2026-12-18T23:14:00Z",
+			"transportation": {
+				"id": "ddb:90RE6: :R:j27",
+				"name": "Regionalzug RE6",
+				"number": "RE6",
+				"product": {
+					"id": 8,
+					"class": 13,
+					"name": "Regionalzug",
+					"iconId": 6
+				},
+				"operator": {
+					"code": "NX",
+					"id": "NX",
+					"name": "National Express"
+				},
+				"destination": {
+					"id": "20000131",
+					"name": "Dortmund Hbf",
+					"type": "stop"
+				},
+				"properties": {
+					"trainName": "RRX Rhein-Ruhr-Express",
+					"trainType": "RE",
+					"trainNumber": "89745",
+					"tripCode": 1015,
+					"lineDisplay": "LINE",
+					"globalId": "de:nrw:re6:"
+				},
+				"origin": {
+					"id": "22000892",
+					"name": "Flughafen Köln/Bonn Bf",
+					"type": "stop"
+				}
+			},
+			"infos": [
+				{
+					"timestamps": {
+						"creation": "2026-12-16T10:27:00Z"
+					},
+					"priority": "normal",
+					"id": "ZTP-NWL-PROD-142758-0",
+					"version": 153,
+					"type": "tripMessage",
+					"properties": {
+						"publisher": "ems.comm.addinfo",
+						"infoType": "tripMessage",
+						"incidentDateTime": "16/12/2026 11:21 - 22/12/2026 05:00"
+					},
+					"infoLinks": [
+						{
+							"urlText": "Strecke von Bochum Hbf nach Dortmund Hbf beeinträchtigt",
+							"url": "https://ems-web.westfalenfahrplan.de/info-link/66e70914-8dbd-5ce9-92ca-8c7e3b4fd86a",
+							"content": "Die Strecke ist aktuell von Bochum Hbf nach Dortmund Hbf beeinträchtigt. Die Beeinträchtigung dauert laut aktueller Prognose voraussichtlich bis in die Morgenstunden des 22.12.2026. Der Grund dafür ist eine Reparatur an der Strecke. Die Züge fahren im betroffenen Bereich langsamer. In der Folge kommt es zu Verspätungen und es kann zu Teilausfällen kommen. Bitte prüfen Sie Ihre Reiseverbindung kurz vor der Abfahrt.",
+							"subtitle": "Strecke von Bochum Hbf nach Dortmund Hbf beeinträchtigt",
+							"title": "Strecke von Bochum Hbf nach Dortmund Hbf beeinträchtigt",
+							"wapText": "Strecke von Bochum Hbf nach Dortmund Hbf beeinträchtigt. Voraussichtliche Dauer bis in die Morgenstunden des 22.12.2026. Grund: Reparatur an der Strecke. Die Züge fahren im betroffenen Bereich langsamer. Es kommt zu Verspätungen und es kann zu Teilausfällen kommen. Bitte Reiseverbindung prüfen.",
+							"smsText": "Strecke von Bochum Hbf nach Dortmund Hbf beeinträchtigt. Voraussichtliche Dauer bis in die Morgenstunden des 22.12.2026. Grund: Reparatur an der Strecke. Die Züge fahren im betroffenen Bereich langsamer. Es kommt zu Verspätungen und es kann zu Teilausfällen kommen. Bitte Reiseverbindung prüfen."
+						}
+					]
+				}
+			],
+			"hints": [
+				{
+					"content": "Linie RE6: WLAN verfügbar",
+					"providerCode": "A__WV",
+					"type": "Timetable",
+					"properties": {
+						"subnet": "ddb"
+					}
+				},
+				{
+					"content": "Linie RE6: Klimaanlage",
+					"providerCode": "A__KL",
+					"type": "Timetable",
+					"properties": {
+						"subnet": "ddb"
+					}
+				}
+			],
+			"properties": {
+				"AVMSTripID": "89745"
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05315:11201",
+				"isGlobalId": true,
+				"name": "Köln Hbf",
+				"type": "platform",
+				"coord": [50.943032, 6.958727],
+				"properties": {
+					"stopId": "22000008",
+					"area": "6",
+					"platform": "4 A-C"
+				},
+				"parent": {
+					"id": "de:05315:11201",
+					"isGlobalId": true,
+					"name": "Köln Hbf",
+					"type": "stop",
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "22000008"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:08:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:08:00Z",
+			"departureTimeEstimated": "2026-12-18T23:26:00Z",
+			"transportation": {
+				"id": "ddb:90RE6: :H:j27",
+				"name": "Regionalzug RE6",
+				"number": "RE6",
+				"product": {
+					"id": 8,
+					"class": 13,
+					"name": "Regionalzug",
+					"iconId": 6
+				},
+				"operator": {
+					"code": "NX",
+					"id": "NX",
+					"name": "National Express"
+				},
+				"destination": {
+					"id": "22000892",
+					"name": "Flughafen Köln/Bonn Bf",
+					"type": "stop"
+				},
+				"properties": {
+					"trainName": "RRX Rhein-Ruhr-Express",
+					"trainType": "RE",
+					"trainNumber": "89738",
+					"tripCode": 404,
+					"lineDisplay": "LINE",
+					"globalId": "de:nrw:re6:"
+				},
+				"origin": {
+					"id": "23004213",
+					"name": "Minden (Westf)",
+					"type": "stop"
+				}
+			},
+			"hints": [
+				{
+					"content": "Linie RE6: WLAN verfügbar",
+					"providerCode": "A__WV",
+					"type": "Timetable",
+					"properties": {
+						"subnet": "ddb"
+					}
+				},
+				{
+					"content": "Linie RE6: Klimaanlage",
+					"providerCode": "A__KL",
+					"type": "Timetable",
+					"properties": {
+						"subnet": "ddb"
+					}
+				},
+				{
+					"content": "Verspätete Bereitstellung des Zuges",
+					"providerCode": "ddb90RE6_H_IncidentCall404_22000008_1",
+					"type": "RTIncidentCall",
+					"properties": {
+						"subnet": "ddb"
+					}
+				}
+			],
+			"properties": {
+				"AVMSTripID": "89738"
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05315:11201:7:81",
+				"isGlobalId": true,
+				"name": "Köln Hbf",
+				"disassembledName": "11 B-C",
+				"type": "platform",
+				"pointType": "TRACK",
+				"coord": [50.94357, 6.959132],
+				"properties": {
+					"stopId": "22000008",
+					"area": "9",
+					"platform": "11",
+					"platformName": "11 B-C",
+					"plannedPlatformName": "11 B-C"
+				},
+				"parent": {
+					"id": "de:05315:11201",
+					"isGlobalId": true,
+					"name": "Köln Hbf",
+					"type": "stop",
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "22000008"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:10:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:10:00Z",
+			"departureTimeEstimated": "2026-12-18T23:18:00Z",
+			"transportation": {
+				"id": "ddb:92S19: :R:j27",
+				"name": "S-Bahn S19",
+				"number": "S19",
+				"product": {
+					"id": 3,
+					"class": 1,
+					"name": "S-Bahn",
+					"iconId": 2
+				},
+				"operator": {
+					"code": "DB",
+					"id": "00",
+					"name": "DB AG"
+				},
+				"destination": {
+					"id": "22009567",
+					"name": "Kerpen Sindorf (S)",
+					"type": "stop"
+				},
+				"properties": {
+					"trainName": "S-Bahn",
+					"trainType": "S",
+					"trainNumber": "32055",
+					"tripCode": 1113,
+					"lineDisplay": "LINE",
+					"globalId": "de:nrw:s19:",
+					"OperatorURL": "https://www.bahn.de"
+				},
+				"origin": {
+					"id": "22001811",
+					"name": "Siegburg Bf",
+					"type": "stop"
+				}
+			},
+			"hints": [
+				{
+					"content": "Linie S19: Teilstrecke nur 2.Kl.",
+					"providerCode": "A___2",
+					"type": "Timetable",
+					"properties": {
+						"subnet": "ddb"
+					}
+				},
+				{
+					"content": "Technischer Defekt an einem anderen Zug",
+					"providerCode": "ddb92S19_R_IncidentCall1113_22000008_1",
+					"type": "RTIncidentCall",
+					"properties": {
+						"subnet": "ddb"
+					}
+				}
+			],
+			"properties": {
+				"AVMSTripID": "32055-8003S-8005556-233700"
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05315:11201",
+				"isGlobalId": true,
+				"name": "Köln Hbf",
+				"disassembledName": "5 A-C",
+				"type": "platform",
+				"pointType": "TRACK",
+				"coord": [50.943032, 6.958727],
+				"properties": {
+					"stopId": "22000008",
+					"area": "6",
+					"platform": "5 A-C",
+					"platformName": "5 A-C",
+					"plannedPlatformName": "5 A-C"
+				},
+				"parent": {
+					"id": "de:05315:11201",
+					"isGlobalId": true,
+					"name": "Köln Hbf",
+					"type": "stop",
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "22000008"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:11:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:11:00Z",
+			"departureTimeEstimated": "2026-12-18T23:50:00Z",
+			"transportation": {
+				"id": "ddb:98X91: :R:j27",
+				"name": "ICE 1522 InterCityExpress",
+				"number": "1522",
+				"description": "Passau - Würzburg - Frankfurt - Koblenz - Köln - Dortmund",
+				"product": {
+					"id": 0,
+					"class": 16,
+					"name": "Zug",
+					"iconId": 6
+				},
+				"operator": {
+					"code": "DBFV",
+					"id": "80",
+					"name": "DB Fernverkehr AG"
+				},
+				"destination": {
+					"id": "20000131",
+					"name": "Dortmund Hbf",
+					"type": "stop"
+				},
+				"properties": {
+					"trainName": "InterCityExpress",
+					"trainType": "ICE",
+					"trainNumber": "1522",
+					"tripCode": 386,
+					"specialFares": "ICE_ROUTE",
+					"lineDisplay": "TRAIN",
+					"attributes": ["HIGHSPEEDTRAIN", "LONG_DISTANCE_TRAINS", "SUPPLEMENT"]
+				},
+				"origin": {
+					"id": "80001020",
+					"name": "Nürnberg Hbf",
+					"type": "stop"
+				}
+			},
+			"hints": [
+				{
+					"content": "Fahrradmitnahme reservierungspflichtig",
+					"providerCode": "A__FR",
+					"type": "Timetable",
+					"properties": {
+						"subnet": "ddb"
+					}
+				},
+				{
+					"content": "Komfort Check-in verfügbar - wenn möglich bitte einchecken",
+					"providerCode": "A__CK",
+					"type": "Timetable",
+					"properties": {
+						"subnet": "ddb"
+					}
+				},
+				{
+					"content": "Verspätetes Personal aus vorheriger Fahrt",
+					"providerCode": "ddb98X91_R_IncidentCall386_22000008_1",
+					"type": "RTIncidentCall",
+					"properties": {
+						"subnet": "ddb"
+					}
+				}
+			],
+			"properties": {
+				"AVMSTripID": "1522-80-8000284-193200",
+				"lineType": ["HIGHSPEEDTRAIN", "LONG_DISTANCE_TRAINS", "SUPPLEMENT"]
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05315:11201:7:81",
+				"isGlobalId": true,
+				"name": "Köln Hbf",
+				"disassembledName": "11 B-C",
+				"type": "platform",
+				"pointType": "TRACK",
+				"coord": [50.94357, 6.959132],
+				"properties": {
+					"stopId": "22000008",
+					"area": "9",
+					"platform": "11",
+					"platformName": "11 B-C",
+					"plannedPlatformName": "11 B-C"
+				},
+				"parent": {
+					"id": "de:05315:11201",
+					"isGlobalId": true,
+					"name": "Köln Hbf",
+					"type": "stop",
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "22000008"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:14:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:14:00Z",
+			"departureTimeEstimated": "2026-12-18T23:14:00Z",
+			"transportation": {
+				"id": "ddb:92S11: :R:j27",
+				"name": "S-Bahn S11",
+				"number": "S11",
+				"product": {
+					"id": 3,
+					"class": 1,
+					"name": "S-Bahn",
+					"iconId": 2
+				},
+				"operator": {
+					"code": "DB",
+					"id": "00",
+					"name": "DB AG"
+				},
+				"destination": {
+					"id": "20018235",
+					"name": "Düsseldorf Hbf",
+					"type": "stop"
+				},
+				"properties": {
+					"trainName": "S-Bahn",
+					"trainType": "S",
+					"trainNumber": "33157",
+					"tripCode": 1199,
+					"lineDisplay": "LINE",
+					"globalId": "de:nrw:s11:",
+					"OperatorURL": "https://www.bahn.de"
+				},
+				"origin": {
+					"id": "22005208",
+					"name": "Bergisch Gladbach (S)",
+					"type": "stop"
+				}
+			},
+			"properties": {
+				"AVMSTripID": "33157-8003S-8000899-235300"
+			}
+		},
+		{
+			"location": {
+				"id": "de:05315:11212:1:11",
+				"isGlobalId": true,
+				"name": "Köln Breslauer Platz/Hbf",
+				"type": "platform",
+				"coord": [50.944374, 6.958736],
+				"properties": {
+					"stopId": "22000009",
+					"area": "6",
+					"platform": "2"
+				},
+				"parent": {
+					"id": "de:05315:11212",
+					"isGlobalId": true,
+					"name": "Köln Breslauer Platz/Hbf",
+					"disassembledName": "Breslauer Platz/Hbf",
+					"type": "stop",
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "22000009"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:15:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:15:00Z",
+			"transportation": {
+				"id": "vrs:01016: :H:697",
+				"name": "Stadtbahn 16",
+				"disassembledName": "16",
+				"number": "16",
+				"product": {
+					"id": 0,
+					"class": 4,
+					"name": "Stadtbahn",
+					"iconId": 4
+				},
+				"destination": {
+					"id": "22000343",
+					"name": "Köln Niehl Sebastianstr.",
+					"type": "stop"
+				},
+				"properties": {
+					"trainNumber": "483",
+					"tripCode": 2560,
+					"lineDisplay": "LINE",
+					"globalId": "de:vrs:16:104"
+				},
+				"origin": {
+					"id": "22000371",
+					"name": "Bonn Bad Godesberg Stadthalle",
+					"type": "stop"
+				}
+			}
+		},
+		{
+			"location": {
+				"id": "de:05315:11211:1:12",
+				"isGlobalId": true,
+				"name": "Köln Dom/Hbf",
+				"type": "platform",
+				"coord": [50.941782, 6.956688],
+				"properties": {
+					"stopId": "22000752",
+					"area": "3",
+					"platform": "2"
+				},
+				"parent": {
+					"id": "de:05315:11211",
+					"isGlobalId": true,
+					"name": "Köln Dom/Hbf",
+					"disassembledName": "Dom/Hbf",
+					"type": "stop",
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "22000752"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:17:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:17:00Z",
+			"transportation": {
+				"id": "vrs:01005: :R:697",
+				"name": "Stadtbahn 5",
+				"disassembledName": "5",
+				"number": "5",
+				"product": {
+					"id": 0,
+					"class": 4,
+					"name": "Stadtbahn",
+					"iconId": 4
+				},
+				"destination": {
+					"id": "22000903",
+					"name": "Köln Ossendorf Sparkasse Am Butzweilerhof",
+					"type": "stop"
+				},
+				"properties": {
+					"trainNumber": "359",
+					"tripCode": 253,
+					"lineDisplay": "LINE",
+					"globalId": "de:vrs:5:104"
+				},
+				"origin": {
+					"id": "22000001",
+					"name": "Köln Heumarkt",
+					"type": "stop"
+				}
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05315:11201",
+				"isGlobalId": true,
+				"name": "Köln Hbf",
+				"type": "platform",
+				"coord": [50.943378, 6.959275],
+				"properties": {
+					"stopId": "22000008",
+					"area": "9"
+				},
+				"parent": {
+					"id": "de:05315:11201",
+					"isGlobalId": true,
+					"name": "Köln Hbf",
+					"type": "stop",
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "22000008"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:17:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:17:00Z",
+			"departureTimeEstimated": "2026-12-18T23:17:00Z",
+			"transportation": {
+				"id": "ddb:92S11: :H:j27",
+				"name": "S-Bahn S11",
+				"number": "S11",
+				"product": {
+					"id": 3,
+					"class": 1,
+					"name": "S-Bahn",
+					"iconId": 2
+				},
+				"operator": {
+					"code": "DB",
+					"id": "00",
+					"name": "DB AG"
+				},
+				"destination": {
+					"id": "22005208",
+					"name": "Bergisch Gladbach (S)",
+					"type": "stop"
+				},
+				"properties": {
+					"trainName": "S-Bahn",
+					"trainType": "S",
+					"trainNumber": "33156",
+					"tripCode": 414,
+					"lineDisplay": "LINE",
+					"globalId": "de:nrw:s11:",
+					"OperatorURL": "https://www.bahn.de"
+				},
+				"origin": {
+					"id": "20018517",
+					"name": "D-Flughafen Terminal S U",
+					"type": "stop"
+				}
+			},
+			"properties": {
+				"AVMSTripID": "33156-8003S-8001580-225400"
+			}
+		},
+		{
+			"location": {
+				"id": "de:05315:11212:2:22",
+				"isGlobalId": true,
+				"name": "Köln Breslauer Platz/Hbf",
+				"type": "platform",
+				"coord": [50.9431, 6.960659],
+				"properties": {
+					"stopId": "22000009",
+					"area": "2",
+					"platform": "1"
+				},
+				"parent": {
+					"id": "de:05315:11212",
+					"isGlobalId": true,
+					"name": "Köln Breslauer Platz/Hbf",
+					"disassembledName": "Breslauer Platz/Hbf",
+					"type": "stop",
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "22000009"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:19:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:19:00Z",
+			"transportation": {
+				"id": "vrs:01132: :R:697",
+				"name": "Bus 132",
+				"disassembledName": "132",
+				"number": "132",
+				"product": {
+					"id": 1,
+					"class": 5,
+					"name": "Bus",
+					"iconId": 3
+				},
+				"destination": {
+					"id": "22000088",
+					"name": "Köln Meschenich Frankenstr.",
+					"type": "stop"
+				},
+				"properties": {
+					"trainNumber": "442",
+					"tripCode": 569,
+					"lineDisplay": "LINE",
+					"globalId": "de:vrs:132:104"
+				},
+				"origin": {
+					"id": "22000009",
+					"name": "Köln Breslauer Platz/Hbf",
+					"type": "stop"
+				}
+			}
+		},
+		{
+			"location": {
+				"id": "de:05315:11212:1:11",
+				"isGlobalId": true,
+				"name": "Köln Breslauer Platz/Hbf",
+				"type": "platform",
+				"coord": [50.944374, 6.958736],
+				"properties": {
+					"stopId": "22000009",
+					"area": "6",
+					"platform": "2"
+				},
+				"parent": {
+					"id": "de:05315:11212",
+					"isGlobalId": true,
+					"name": "Köln Breslauer Platz/Hbf",
+					"disassembledName": "Breslauer Platz/Hbf",
+					"type": "stop",
+					"parent": {
+						"name": "Köln",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "22000009"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:19:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:19:00Z",
+			"transportation": {
+				"id": "vrs:01018: :H:697",
+				"name": "Stadtbahn 18",
+				"disassembledName": "18",
+				"number": "18",
+				"product": {
+					"id": 0,
+					"class": 4,
+					"name": "Stadtbahn",
+					"iconId": 4
+				},
+				"destination": {
+					"id": "22000578",
+					"name": "Köln Buchheim Herler Str.",
+					"type": "stop"
+				},
+				"properties": {
+					"trainNumber": "392",
+					"tripCode": 945,
+					"lineDisplay": "LINE",
+					"globalId": "de:vrs:18:104"
+				},
+				"origin": {
+					"id": "22000687",
+					"name": "Bonn Hbf",
+					"type": "stop"
+				}
+			}
+		}
+	],
+	"_recordedAt": "2026-12-18T23:14:11.376Z"
+}

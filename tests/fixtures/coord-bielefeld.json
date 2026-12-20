@@ -1,0 +1,139 @@
+{
+	"version": "11.0.6.72",
+	"locations": [
+		{
+			"id": "coord:949836:5194577:MRCV:Bielefeld Hbf:0",
+			"name": "Bielefeld Hbf",
+			"coord": [52.029289, 8.532522],
+			"type": "address",
+			"parent": {
+				"id": "placeID:5711000:0",
+				"name": "Bielefeld",
+				"type": "locality"
+			},
+			"assignedStops": [
+				{
+					"id": "de:05711:5500",
+					"isGlobalId": true,
+					"name": "Bielefeld Hbf",
+					"disassembledName": "Hauptbahnhof",
+					"type": "stop",
+					"coord": [52.029234, 8.533321],
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"distance": 106,
+					"duration": 1,
+					"productClasses": [0, 3, 5, 6, 13, 17],
+					"connectingMode": 100,
+					"properties": {
+						"stopId": "23005500"
+					}
+				},
+				{
+					"id": "de:05711:9577",
+					"isGlobalId": true,
+					"name": "Bielefeld, Europa Platz/Hbf",
+					"disassembledName": "Europa Platz/Hbf",
+					"type": "stop",
+					"coord": [52.029549, 8.53201],
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"distance": 126,
+					"duration": 1,
+					"productClasses": [6, 17],
+					"connectingMode": 100,
+					"properties": {
+						"stopId": "23009577"
+					}
+				},
+				{
+					"id": "de:05711:5014",
+					"isGlobalId": true,
+					"name": "Bielefeld, Bahnhofstraße",
+					"disassembledName": "Bahnhofstraße",
+					"type": "stop",
+					"coord": [52.027421, 8.5321],
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"distance": 378,
+					"duration": 5,
+					"productClasses": [5, 6],
+					"connectingMode": 100,
+					"properties": {
+						"stopId": "23005014"
+					}
+				},
+				{
+					"id": "de:05711:9585",
+					"isGlobalId": true,
+					"name": "Bielefeld, Nahariyastraße",
+					"disassembledName": "Nahariyastraße",
+					"type": "stop",
+					"coord": [52.02977, 8.536618],
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"distance": 398,
+					"duration": 6,
+					"productClasses": [5, 6],
+					"connectingMode": 100,
+					"properties": {
+						"stopId": "23009585"
+					}
+				},
+				{
+					"id": "de:05711:5360",
+					"isGlobalId": true,
+					"name": "Bielefeld, Mindener Straße",
+					"disassembledName": "Mindener Straße",
+					"type": "stop",
+					"coord": [52.028609, 8.529297],
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"distance": 462,
+					"duration": 8,
+					"productClasses": [6],
+					"connectingMode": 100,
+					"properties": {
+						"stopId": "23005360"
+					}
+				},
+				{
+					"id": "de:05711:5005",
+					"isGlobalId": true,
+					"name": "Bielefeld, Brökerstraße",
+					"disassembledName": "Brökerstraße",
+					"type": "stop",
+					"coord": [52.031914, 8.537624],
+					"parent": {
+						"id": "placeID:5711000:7",
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"distance": 612,
+					"duration": 9,
+					"productClasses": [5, 6],
+					"connectingMode": 100,
+					"properties": {
+						"stopId": "23005005"
+					}
+				}
+			]
+		}
+	],
+	"_recordedAt": "2026-12-18T23:14:10.974Z"
+}

@@ -1,0 +1,511 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"app_name": "Fahrplan",
+	"app_tagline": "Расписание автобусов и поездов в NRW",
+	"nav_label": "Основная навигация",
+	"nav_plan": "Маршрут",
+	"nav_departures": "Отправления",
+	"nav_nearby": "Рядом",
+	"nav_saved": "Сохранённое",
+	"nav_disruptions": "Сбои",
+	"nav_about": "О приложении и приватность",
+	"nav_back": "Назад",
+	"nav_skip": "Перейти к содержимому",
+	"action_close": "Закрыть",
+	"action_cancel": "Отмена",
+	"action_save": "Сохранить",
+	"action_delete": "Удалить",
+	"action_done": "Готово",
+	"action_rename": "Переименовать",
+	"action_remove": "Убрать",
+	"action_move_up": "Переместить вверх",
+	"action_move_down": "Переместить вниз",
+	"action_refresh": "Обновить",
+	"list_earlier": "Раньше",
+	"list_later": "Позже",
+	"loading": "Загрузка…",
+	"language_label": "Язык",
+	"place_from": "Откуда",
+	"place_to": "Куда",
+	"place_placeholder": "Остановка, адрес или место",
+	"place_clear": "Очистить",
+	"place_suggestions": "Варианты",
+	"place_searching": "Поиск…",
+	"place_nothing_found": "По запросу «{query}» ничего не найдено.",
+	"place_kind_stop": "Остановка",
+	"place_kind_address": "Адрес",
+	"place_kind_poi": "Объект",
+	"place_kind_street": "Улица",
+	"place_kind_coord": "Точка на карте",
+	"place_kind_other": "Место",
+	"place_my_location": "Моё местоположение",
+	"place_use_location": "Использовать моё местоположение",
+	"place_save": "Сохранить место",
+	"place_saved": "Место сохранено",
+	"geo_locating": "Определяем твоё местоположение…",
+	"geo_denied": "Доступ к местоположению запрещён. Разреши его в настройках браузера или найди место через поиск.",
+	"geo_unavailable": "Не удалось определить твоё местоположение. Попробуй ещё раз или найди место через поиск.",
+	"geo_timeout": "Определение местоположения заняло слишком много времени. Попробуй ещё раз.",
+	"geo_explain": "Чтобы показать остановки рядом, приложение один раз запросит у браузера твоё местоположение. Оно используется только для этого поиска и не сохраняется.",
+	"geo_allow": "Показать остановки рядом",
+	"geo_search_instead": "Найти остановку через поиск",
+	"plan_title": "Построить маршрут",
+	"plan_swap": "Поменять местами «откуда» и «куда»",
+	"plan_when": "Когда",
+	"time_now": "Сейчас",
+	"time_depart": "Отправление",
+	"time_arrive": "Прибытие",
+	"time_date": "Дата",
+	"time_time": "Время",
+	"time_today": "Сегодня",
+	"time_tomorrow": "Завтра",
+	"when_now": "Отправление сейчас",
+	"when_depart": "Отправление в {time}",
+	"when_arrive": "Прибытие к {time}",
+	"plan_search": "Найти",
+	"plan_need_from": "Выбери, откуда ты едешь.",
+	"plan_need_to": "Выбери, куда ты едешь.",
+	"plan_same_place": "«Откуда» и «куда» совпадают.",
+	"chips_saved": "Сохранённые места",
+	"chips_recent": "Недавние",
+	"chip_menu": "Действия для {name}",
+	"options_button": "Параметры",
+	"options_changed": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "изменён {count} параметр",
+				"countPlural=few": "изменено {count} параметра",
+				"countPlural=many": "изменено {count} параметров",
+				"countPlural=*": "изменено {count} параметра"
+			}
+		}
+	],
+	"options_title": "Параметры поездки",
+	"options_modes": "Виды транспорта",
+	"mode_regional": "Региональные поезда",
+	"mode_longDistance": "Поезда дальнего следования (ICE/IC/EC)",
+	"mode_longDistance_hint": "Не действует с Deutschlandticket",
+	"mode_sbahn": "S-Bahn (городская электричка)",
+	"mode_tram": "Скоростной трамвай (Stadtbahn), метро, трамвай",
+	"mode_bus": "Автобусы",
+	"mode_onDemand": "Транспорт по вызову (AST, Rufbus, TaxiBus)",
+	"options_maxChanges": "Максимум пересадок",
+	"options_maxChanges_any": "Без ограничений",
+	"options_changeSpeed": "Скорость пересадки",
+	"options_changeSpeed_hint": "Больше или меньше времени на каждую пересадку",
+	"speed_slow": "Медленно",
+	"speed_normal": "Обычно",
+	"speed_fast": "Быстро",
+	"options_prefer": "Предпочтение",
+	"prefer_fastest": "Самый быстрый",
+	"prefer_fewestChanges": "Меньше пересадок",
+	"prefer_leastWalking": "Меньше пешком",
+	"options_stepFree": "Без ступенек",
+	"options_stepFree_hint": "Маршруты для инвалидных колясок: без лестниц и эскалаторов",
+	"options_reset": "Сбросить",
+	"options_summary_label": "Активные параметры",
+	"options_summary_modes": "Без {modes}",
+	"options_summary_mode_regional": "региональных поездов",
+	"options_summary_mode_longDistance": "поездов дальнего следования",
+	"options_summary_mode_sbahn": "S-Bahn",
+	"options_summary_mode_tram": "трамваев",
+	"options_summary_mode_bus": "автобусов",
+	"options_summary_mode_onDemand": "транспорта по вызову",
+	"options_summary_maxChanges": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["count", "countPlural"],
+			"match": {
+				"count=0, countPlural=*": "только без пересадок",
+				"count=*, countPlural=one": "максимум {count} пересадка",
+				"count=*, countPlural=few": "максимум {count} пересадки",
+				"count=*, countPlural=many": "максимум {count} пересадок",
+				"count=*, countPlural=*": "максимум {count} пересадки"
+			}
+		}
+	],
+	"options_summary_changeSpeed": [
+		{
+			"declarations": ["input speed"],
+			"selectors": ["speed"],
+			"match": {
+				"speed=slow": "медленные пересадки",
+				"speed=fast": "быстрые пересадки",
+				"speed=*": "обычные пересадки"
+			}
+		}
+	],
+	"options_summary_prefer": [
+		{
+			"declarations": ["input prefer"],
+			"selectors": ["prefer"],
+			"match": {
+				"prefer=fewestChanges": "меньше пересадок",
+				"prefer=leastWalking": "меньше пешком",
+				"prefer=*": "быстрее всего"
+			}
+		}
+	],
+	"options_summary_stepFree": "без ступенек",
+	"duration_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} минута",
+				"countPlural=few": "{count} минуты",
+				"countPlural=many": "{count} минут",
+				"countPlural=*": "{count} минуты"
+			}
+		}
+	],
+	"duration_hours": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} час",
+				"countPlural=few": "{count} часа",
+				"countPlural=many": "{count} часов",
+				"countPlural=*": "{count} часа"
+			}
+		}
+	],
+	"duration_hours_minutes": "{hours} {minutes}",
+	"duration_short_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} мин",
+				"countPlural=few": "{count} мин",
+				"countPlural=many": "{count} мин",
+				"countPlural=*": "{count} мин"
+			}
+		}
+	],
+	"duration_short_hours": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} ч",
+				"countPlural=few": "{count} ч",
+				"countPlural=many": "{count} ч",
+				"countPlural=*": "{count} ч"
+			}
+		}
+	],
+	"duration_short_hours_minutes": "{hours} {minutes}",
+	"changes_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["count", "countPlural"],
+			"match": {
+				"count=0, countPlural=*": "без пересадок",
+				"count=*, countPlural=one": "{count} пересадка",
+				"count=*, countPlural=few": "{count} пересадки",
+				"count=*, countPlural=many": "{count} пересадок",
+				"count=*, countPlural=*": "{count} пересадки"
+			}
+		}
+	],
+	"stops_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} остановка",
+				"countPlural=few": "{count} остановки",
+				"countPlural=many": "{count} остановок",
+				"countPlural=*": "{count} остановки"
+			}
+		}
+	],
+	"departures_count": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} отправление",
+				"countPlural=few": "{count} отправления",
+				"countPlural=many": "{count} отправлений",
+				"countPlural=*": "{count} отправления"
+			}
+		}
+	],
+	"time_day_offset": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "через {count} день",
+				"countPlural=few": "через {count} дня",
+				"countPlural=many": "через {count} дней",
+				"countPlural=*": "через {count} дня"
+			}
+		}
+	],
+	"time_planned": "по расписанию {time}",
+	"time_expected": "ожидается в {time}",
+	"journey_spoken": "Отправление в {departure}, прибытие в {arrival}, {duration}, {changes}",
+	"delay_on_time": "вовремя",
+	"delay_late_spoken": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "опаздывает на {count} минуту",
+				"countPlural=few": "опаздывает на {count} минуты",
+				"countPlural=many": "опаздывает на {count} минут",
+				"countPlural=*": "опаздывает на {count} минуты"
+			}
+		}
+	],
+	"delay_early_spoken": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "раньше на {count} минуту",
+				"countPlural=few": "раньше на {count} минуты",
+				"countPlural=many": "раньше на {count} минут",
+				"countPlural=*": "раньше на {count} минуты"
+			}
+		}
+	],
+	"delay_cancelled": "Отменено",
+	"delay_cancelled_spoken": "отменено",
+	"delay_planned": "по расписанию",
+	"delay_planned_spoken": "нет данных в реальном времени, время по расписанию",
+	"updated_just_now": "Только что обновлено",
+	"updated_seconds_ago": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Обновлено {count} секунду назад",
+				"countPlural=few": "Обновлено {count} секунды назад",
+				"countPlural=many": "Обновлено {count} секунд назад",
+				"countPlural=*": "Обновлено {count} секунды назад"
+			}
+		}
+	],
+	"updated_minutes_ago": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Обновлено {count} минуту назад",
+				"countPlural=few": "Обновлено {count} минуты назад",
+				"countPlural=many": "Обновлено {count} минут назад",
+				"countPlural=*": "Обновлено {count} минуты назад"
+			}
+		}
+	],
+	"results_title": "Маршруты",
+	"results_none": "Маршруты не найдены.",
+	"results_none_hint": "Попробуй другое время или остановку поблизости.",
+	"results_none_options": "С этими параметрами маршрутов нет.",
+	"results_without_options": "Искать без параметров",
+	"results_no_earlier": "Более ранних маршрутов нет.",
+	"results_no_later": "Более поздних маршрутов нет.",
+	"results_has_notes": "Есть сообщения о сбоях",
+	"results_route": "Откуда: {from}, куда: {to}",
+	"results_leave_at": "Отправление в {time}",
+	"results_arrive_by": "Прибытие к {time}",
+	"results_edit": "Изменить поиск",
+	"results_tight_change": "Пересадка впритык",
+	"results_added": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Показан ещё {count} маршрут",
+				"countPlural=few": "Показаны ещё {count} маршрута",
+				"countPlural=many": "Показано ещё {count} маршрутов",
+				"countPlural=*": "Показано ещё {count} маршрута"
+			}
+		}
+	],
+	"journey_lines": "Линии: {lines}",
+	"connection_title": "Подробности маршрута",
+	"connection_gone": "Этого маршрута больше нет в расписании.",
+	"connection_back": "Назад к маршрутам",
+	"connection_steps": "Этапы поездки",
+	"leg_towards": "в направлении {direction}",
+	"leg_line_towards": "{line} в направлении {direction}",
+	"leg_departs": "Отправление в {time}, {stop}",
+	"leg_arrives": "Прибытие в {time}, {stop}",
+	"leg_show_stops": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Показать {count} остановку",
+				"countPlural=few": "Показать {count} остановки",
+				"countPlural=many": "Показать {count} остановок",
+				"countPlural=*": "Показать {count} остановки"
+			}
+		}
+	],
+	"leg_hide_stops": "Скрыть остановки",
+	"walk_step": "Пешком: {duration} ({distance})",
+	"walk_step_no_distance": "Пешком: {duration}",
+	"stay_on_board": "Не выходи",
+	"stay_on_board_detail": "Дальше идёт как {line} в направлении {direction}",
+	"change_minutes": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "{count} минута на пересадку",
+				"countPlural=few": "{count} минуты на пересадку",
+				"countPlural=many": "{count} минут на пересадку",
+				"countPlural=*": "{count} минуты на пересадку"
+			}
+		}
+	],
+	"change_tight": "Пересадка впритык: можешь не успеть.",
+	"leg_cancelled_note": "Этот рейс отменён. Поищи другое соединение.",
+	"platform": "Платформа {platform}",
+	"platform_short": "пл. {platform}",
+	"notes_heading": "Сообщения",
+	"note_show": "Подробнее",
+	"note_hide": "Свернуть",
+	"note_link": "Подробнее на сайте",
+	"data_in_german": "Сообщения показаны на немецком, как в оригинале.",
+	"share": "Поделиться",
+	"share_title": "Маршрут: {from} → {to}",
+	"copy_link": "Скопировать ссылку",
+	"link_copied": "Ссылка скопирована",
+	"copy_failed": "Не удалось скопировать ссылку.",
+	"trip_save": "Сохранить маршрут",
+	"trip_saved": "Маршрут сохранён",
+	"connection_save_places": "Сохранить и как места",
+	"save_invalid": "Не удаётся сохранить.",
+	"save_name_place": "Назови это место",
+	"save_name_place_example": "например, Дом",
+	"save_place_on_device": "Твоё местоположение сохранится только на этом устройстве под этим названием.",
+	"departures_here": "Отправления отсюда",
+	"map_route": "Карта маршрута",
+	"map_nearby": "Карта остановок рядом с тобой",
+	"map_loading": "Загрузка карты…",
+	"map_unavailable": "Не удалось загрузить карту.",
+	"map_start": "Старт",
+	"map_destination": "Пункт назначения",
+	"map_change": "Пересадка",
+	"map_you": "Ты здесь",
+	"map_gesture_touch": "Двигай карту двумя пальцами",
+	"map_gesture_ctrl": "Масштабируй карту: Ctrl + прокрутка",
+	"map_gesture_cmd": "Масштабируй карту: ⌘ + прокрутка",
+	"departures_pick": "Выбери остановку",
+	"departures_saved_stops": "Сохранённые остановки",
+	"departures_none": "Отправлений не найдено.",
+	"departures_none_filtered": "Нет отправлений по этому фильтру.",
+	"loading_departures": "Загружаем отправления…",
+	"filter_label": "Фильтр",
+	"filter_all": "Все",
+	"filter_lines": "Линии",
+	"filter_platforms": "Платформы",
+	"col_line": "Линия",
+	"col_direction": "Направление",
+	"col_platform": "Платформа",
+	"stop_save": "Сохранить остановку",
+	"stop_saved": "Остановка сохранена",
+	"stop_unsave": "Убрать из сохранённого",
+	"ride_your_stop": "Твоя остановка",
+	"ride_stops": "Остановки",
+	"ride_passed": "пройдена",
+	"ride_gone": "Этого рейса больше нет в расписании.",
+	"nearby_list": "Остановки поблизости",
+	"nearby_none": "Остановок поблизости не найдено.",
+	"nearby_distance": "{distance} · {duration} пешком",
+	"nearby_next": "Ближайшие отправления",
+	"nearby_no_departures": "В ближайшее время отправлений нет.",
+	"saved_places": "Места",
+	"saved_recent": "Недавние места",
+	"saved_stops": "Остановки",
+	"saved_trips": "Маршруты",
+	"saved_settings": "Настройки",
+	"saved_empty_places": "Сохранённых мест пока нет. Сохрани место из поля поиска.",
+	"saved_empty_recent": "Здесь появятся места из твоих поисков.",
+	"saved_empty_stops": "Сохранённых остановок пока нет. Сохрани остановку на её табло отправлений.",
+	"saved_empty_trips": "Сохранённых маршрутов пока нет. Сохрани маршрут на странице поездки.",
+	"saved_name": "Название",
+	"saved_delete_confirm": "Удалить «{name}»?",
+	"saved_full": [
+		{
+			"declarations": ["input count", "local countPlural = count: plural"],
+			"selectors": ["countPlural"],
+			"match": {
+				"countPlural=one": "Список заполнен ({count} запись). Удали одну, чтобы добавить новую.",
+				"countPlural=few": "Список заполнен ({count} записи). Удали одну, чтобы добавить новую.",
+				"countPlural=many": "Список заполнен ({count} записей). Удали одну, чтобы добавить новую.",
+				"countPlural=*": "Список заполнен ({count} записи). Удали одну, чтобы добавить новую."
+			}
+		}
+	],
+	"saved_backup": "Резервная копия",
+	"saved_export": "Экспорт в файл",
+	"saved_export_hint": "Скачивает сохранённые места, остановки, маршруты и настройки в файл. Файл остаётся на твоём устройстве.",
+	"saved_import": "Импорт из файла",
+	"saved_import_hint": "Восстанавливает экспортированный файл. Он заменит всё, что сохранено на этом устройстве.",
+	"import_confirm": "Заменить всё сохранённое на этом устройстве содержимым файла?",
+	"import_done": "Импорт выполнен.",
+	"import_invalid": "Этот файл не резервная копия этого приложения. Ничего не изменено.",
+	"import_version": "Эта копия создана другой версией приложения и не может быть прочитана. Ничего не изменено.",
+	"import_unreadable": "Не удалось прочитать файл. Ничего не изменено.",
+	"storage_unavailable": "Браузер не даёт приложению ничего сохранять (приватный режим или переполненное хранилище). Сохранённое пропадёт, когда ты закроешь страницу.",
+	"disruptions_intro": "Актуальные сообщения по линиям из твоих недавних поисков.",
+	"disruptions_search": "Найти линию",
+	"disruptions_search_placeholder": "например, RE 6 или 25",
+	"disruptions_loading": "Загружаем сообщения о сбоях…",
+	"disruptions_none": "На твоих линиях сейчас сбоев нет.",
+	"disruptions_no_lines": "Здесь появятся линии из табло и маршрутов, которые ты смотришь. Или найди линию через поиск.",
+	"disruptions_no_match": "Сбоев по запросу «{query}» нет.",
+	"disruptions_valid": "Действует {from} – {to}",
+	"disruptions_valid_from": "С {from}",
+	"disruptions_valid_until": "До {to}",
+	"disruptions_lines": "Линии: {lines}",
+	"about_intro": "Бесплатный независимый планировщик поездок на автобусах и поездах по Северному Рейну-Вестфалии (NRW) с данными в реальном времени.",
+	"about_unofficial": "Это приложение не связано ни с одной транспортной компанией.",
+	"about_credit": "Данные расписания: westfalenfahrplan.de (NWL). Вся информация без гарантии.",
+	"about_map_credit": "Карта: © участники OpenStreetMap, Protomaps. Шрифт карты: Noto Sans (SIL Open Font License). Значки карты: значки Tangram от Mapzen (лицензия MIT).",
+	"privacy_heading": "Твоя приватность",
+	"privacy_no_tracking": "Без аккаунтов, аналитики и рекламы. Само приложение не устанавливает cookie.",
+	"privacy_local": "На этом устройстве приложение хранит в localStorage браузера (ключ fahrplan:v1) ваши настройки и язык, сохранённые места, остановки и поездки, а также недавние места и линии. Эти данные никогда не покидают устройство. Удалить их можно кнопкой «Удалить все мои данные» ниже или очистив данные этого сайта в браузере.",
+	"privacy_cache": "Service worker хранит копию собственных файлов приложения (код, значки, тексты), чтобы оно открывалось и без сети. Личных данных там нет.",
+	"privacy_location": "Ваше местоположение используется только после нажатия 📍 и только для поиска остановок рядом. Оно отправляется только на westfalenfahrplan.de (как координата в поиске остановок) и не сохраняется, пока вы сами не сохраните место.",
+	"privacy_leaves_heading": "Что уходит с твоего устройства и кому",
+	"privacy_timetable": "Запросы расписания (ваш поисковый текст, ID остановок, координата при использовании местоположения, время и параметры) идут напрямую из браузера на westfalenfahrplan.de (Nahverkehr Westfalen-Lippe). Его оператор видит ваш IP-адрес, тип браузера и эти запросы; действует его собственная политика конфиденциальности. Мы эти запросы никогда не видим.",
+	"privacy_tiles": "Тайлы карты приходят с нашего собственного сервера (через Cloudflare), поэтому ни одна картографическая компания не видит, куда вы смотрите. Адрес тайла содержит просматриваемый участок карты, поэтому Cloudflare видит этот участок вместе с вашим IP-адресом. Сам сервер тайлов не ведёт журналов доступа; Cloudflare кэширует тайлы до 7 дней.",
+	"privacy_hosting": "Cloudflare доставляет этот сайт и тайлы карты. Как любой хостинг, при каждом запросе он обрабатывает ваш IP-адрес, запрошенный адрес (без части после #), тип браузера, время и данные соединения (TLS) и может ограниченное время хранить журналы безопасности. При сбое соединения браузеры могут также отправить Cloudflare отчёт об ошибке. Приложение не загружает скриптов аналитики. Cloudflare сертифицирован по Рамочной программе защиты данных ЕС–США; см. cloudflare.com/privacypolicy.",
+	"privacy_links": "Ссылки ничего не выдают: места хранятся в части ссылки после #, которую браузеры никогда не отправляют на серверы, а приложение не передаёт другим сайтам referrer.",
+	"privacy_csp": "Приложение может обращаться только к нашим собственным адресам и westfalenfahrplan.de. Это обеспечивает сам браузер.",
+	"privacy_cookies": "Приложение не устанавливает cookie, но Cloudflare может устанавливать собственные cookie безопасности: защита от ботов (Bot Fight Mode) может установить cookie вроде cf_clearance или __cf_bm, а проверка безопасности, если Cloudflare её покажет, устанавливает cf_clearance (действует около 30 минут). Они только защищают сайт и не используются ни для рекламы, ни для слежения за вами между сайтами. Получит ли ваш браузер cookie, решает Cloudflare.",
+	"notice_label": "Информация о хранении данных",
+	"notice_text": "Приложение хранит настройки и сохранённые места только на этом устройстве и никуда их не отправляет. Оно не устанавливает cookie; Cloudflare, доставляющий сайт, может установить cookie безопасности.",
+	"notice_ok": "OK",
+	"notice_more": "Конфиденциальность",
+	"contact_heading": "Контакт",
+	"about_contact": "Есть вопросы, идеи или нашлась ошибка? Пиши на {CONTACT_EMAIL}.",
+	"about_translation_feedback": "Нашлась ошибка в переводе? Напиши на адрес выше.",
+	"delete_heading": "Удалить свои данные",
+	"delete_text": "Удаляет с этого устройства все сохранённые места, остановки, маршруты, недавние поиски и настройки.",
+	"delete_button": "Удалить все мои данные",
+	"delete_confirm": "Удалить всё, что сохранено на этом устройстве? Это нельзя отменить.",
+	"delete_done": "Все данные на этом устройстве удалены.",
+	"error_no_answer": "Сервис расписаний не ответил. Попробуй ещё раз.",
+	"error_retry": "Повторить",
+	"error_offline": "Нет подключения к интернету. Для расписания нужен интернет.",
+	"offline_badge": "Офлайн",
+	"error_generic": "Что-то пошло не так. Попробуй ещё раз.",
+	"error_bad_link": "Ссылка неполная или повреждена.",
+	"error_not_found": "Такой страницы нет.",
+	"error_go_plan": "К построению маршрута",
+	"loading_connections": "Ищем маршруты…",
+	"offline_notice": "Ты не в сети. Приложение по-прежнему открывается, но данным расписания нужен интернет."
+}

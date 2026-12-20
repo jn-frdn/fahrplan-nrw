@@ -1,0 +1,298 @@
+# Message context
+
+One line per message key in `messages/*.json`: where the string appears and what its
+placeholders hold. Keep it in step with the message files (a unit test checks that every key
+has exactly one line here). Tone: short and friendly; German "du"; informal Turkish, Russian
+and Ukrainian (avoid gendered past tense addressed to the user); Modern Standard Arabic; Modern Greek (informal singular where possible, polite plural "εσείς" forms for instructions, no polytonic). Greek plurals have one/other only.
+Stop names, line names and notes are data and stay German; times, platforms and line
+numbers always use Latin digits. Plural messages need every plural category of the language
+(Russian/Ukrainian one/few/many/other, Arabic zero/one/two/few/many/other).
+
+- `app_name`: App name (brand) in the header, title and manifest; not translated.
+- `app_tagline`: Short line under the app name on Plan and in the page description.
+- `nav_label`: Screen-reader name of the bottom bar / side rail.
+- `nav_plan`: Navigation tab: plan a trip (short, one word if possible).
+- `nav_departures`: Navigation tab and heading of the departures board screen.
+- `nav_nearby`: Navigation tab and heading: stops near the user.
+- `nav_saved`: Navigation tab and heading: saved places, stops, trips and settings.
+- `nav_disruptions`: Link (from Saved and alerts) and heading of the disruptions screen.
+- `nav_about`: Link and heading of the About & privacy page.
+- `nav_back`: Back button in a screen header (icon is mirrored in RTL).
+- `nav_skip`: Skip link for keyboard users, first focusable element on every page.
+- `action_close`: Close a sheet, dialog or menu.
+- `action_cancel`: Cancel a dialog (rename, confirm delete, import).
+- `action_save`: Confirm button in the rename / name-a-place dialog.
+- `action_delete`: Delete one saved item (button and confirm button).
+- `action_done`: Close the options panel, keeping the choices.
+- `action_rename`: Rename a saved place (chip menu and Saved list).
+- `action_remove`: Remove a chip / recent place from a list (not destructive for data elsewhere).
+- `action_move_up`: Reorder button in Saved lists: move this item one place up.
+- `action_move_down`: Reorder button in Saved lists: move this item one place down.
+- `action_refresh`: Refresh button on results and departures.
+- `list_earlier`: Button above results: load earlier connections.
+- `list_later`: Button below results and departures: load later ones.
+- `loading`: Generic loading text (also the screen-reader label of skeletons).
+- `language_label`: Label of the language picker (footer on first visit, Saved > Settings).
+- `place_from`: Label of the start field on Plan.
+- `place_to`: Label of the destination field on Plan.
+- `place_placeholder`: Placeholder inside the From/To and stop search fields.
+- `place_clear`: Button that empties a place field.
+- `place_suggestions`: Screen-reader name of the suggestion list under a place field.
+- `place_searching`: Shown while suggestions load.
+- `place_nothing_found`: No suggestions; {query} is what the user typed.
+- `place_kind_stop`: Kind label of a suggestion (also the label of the stop search field).
+- `place_kind_address`: Kind label of a suggestion: a street address.
+- `place_kind_poi`: Kind label of a suggestion: a point of interest (museum, hospital, …).
+- `place_kind_street`: Kind label of a suggestion: a whole street.
+- `place_kind_coord`: Kind label of a coordinate place (a point on the map).
+- `place_kind_other`: Kind label of any other suggestion.
+- `place_my_location`: Name of the place made from the device location (shown in the field).
+- `place_use_location`: The 📍 button in a place field; asks for the location only on tap.
+- `place_save`: Save the chosen place as a named chip.
+- `place_saved`: Confirmation after saving a place.
+- `geo_locating`: Shown while the browser finds the location.
+- `geo_denied`: Location permission refused; the field stays usable.
+- `geo_unavailable`: Location could not be found (no fix, or the browser has no geolocation).
+- `geo_timeout`: Finding the location took longer than 10 s.
+- `geo_explain`: Nearby: explanation shown before asking for the location.
+- `geo_allow`: Nearby: button that asks for the location.
+- `geo_search_instead`: Nearby: fallback link to the stop search when location is refused.
+- `plan_title`: Heading of the Plan screen.
+- `plan_swap`: Button (⇅) that swaps From and To.
+- `plan_when`: Label of the time choice group (Now / Leave at / Arrive by).
+- `time_now`: Time choice: leave now.
+- `time_depart`: Time choice: leave at a chosen time (followed by date and time inputs).
+- `time_arrive`: Time choice: arrive by a chosen time.
+- `time_date`: Label of the date input.
+- `time_time`: Label of the time input; also the Time column of the departures board.
+- `time_today`: Date shortcut / label for today.
+- `time_tomorrow`: Date shortcut / label for tomorrow.
+- `when_now`: Results header: the search is for leaving now.
+- `when_depart`: Results header: leave at {time} (HH:MM).
+- `when_arrive`: Results header: arrive by {time} (HH:MM).
+- `plan_search`: Main button on Plan: search for connections.
+- `plan_need_from`: Validation: no start chosen.
+- `plan_need_to`: Validation: no destination chosen.
+- `plan_same_place`: Validation: start and destination are the same place.
+- `chips_saved`: Screen-reader name of the saved-place chips on Plan.
+- `chips_recent`: Screen-reader name of the recent-place chips on Plan.
+- `chip_menu`: Button on a chip that opens its menu; {name} is the chip label.
+- `options_button`: Button on Plan that opens the trip options panel (a count badge follows).
+- `options_changed`: Screen-reader text of the count badge on the Options button.
+- `options_title`: Heading of the trip options panel.
+- `options_modes`: Options: heading of the transport-mode toggles.
+- `mode_regional`: Mode toggle and filter chip: regional trains (RB, RE).
+- `mode_longDistance`: Mode toggle and filter chip: long-distance trains; keep ICE/IC/EC.
+- `mode_longDistance_hint`: Small text under the long-distance toggle; keep "Deutschlandticket".
+- `mode_sbahn`: Mode toggle and filter chip: S-Bahn (suburban trains); keep "S-Bahn".
+- `mode_tram`: Mode toggle and filter chip: Stadtbahn (light rail), U-Bahn and trams.
+- `mode_bus`: Mode toggle and filter chip: buses.
+- `mode_onDemand`: Mode toggle and filter chip: on-demand services; keep AST, Rufbus, TaxiBus.
+- `options_maxChanges`: Options: heading of the max-changes choice (Any · 0 · 1 · 2 · 3).
+- `options_maxChanges_any`: Max-changes choice: no limit.
+- `options_changeSpeed`: Options: heading of the change-speed choice.
+- `options_changeSpeed_hint`: Options: small text under the change-speed heading.
+- `speed_slow`: Change speed choice: slow (more time to change).
+- `speed_normal`: Change speed choice: normal (default).
+- `speed_fast`: Change speed choice: fast (less time to change).
+- `options_prefer`: Options: heading of the preference choice.
+- `prefer_fastest`: Preference choice: fastest (default).
+- `prefer_fewestChanges`: Preference choice: fewest changes.
+- `prefer_leastWalking`: Preference choice: least walking.
+- `options_stepFree`: Options: step-free toggle.
+- `options_stepFree_hint`: Options: small text under the step-free toggle.
+- `options_reset`: Options: reset every option to the default.
+- `options_summary_label`: Results: screen-reader name of the active-options summary line.
+- `options_summary_modes`: Results summary: modes switched off; {modes} is a list of options_summary_mode_* joined with "and".
+- `options_summary_mode_regional`: Mode name inside options_summary_modes (after "without": ru/uk genitive plural).
+- `options_summary_mode_longDistance`: Mode name inside options_summary_modes (after "without").
+- `options_summary_mode_sbahn`: Mode name inside options_summary_modes (after "without"); keep "S-Bahn".
+- `options_summary_mode_tram`: Mode name inside options_summary_modes (after "without"): trams/Stadtbahn, short.
+- `options_summary_mode_bus`: Mode name inside options_summary_modes (after "without").
+- `options_summary_mode_onDemand`: Mode name inside options_summary_modes (after "without").
+- `options_summary_maxChanges`: Results summary: the max-changes limit; 0 means direct connections only.
+- `options_summary_changeSpeed`: Results summary: the change speed; {speed} is slow or fast.
+- `options_summary_prefer`: Results summary: the preference; {prefer} is fewestChanges or leastWalking.
+- `options_summary_stepFree`: Results summary: step-free routes are on.
+- `duration_minutes`: A duration under an hour, or the minutes part of a longer one (journey, walk). Arabic one/two omit the number.
+- `duration_hours`: The hours part of a duration.
+- `duration_hours_minutes`: Joins duration_hours and duration_minutes, e.g. "1 hour 5 minutes".
+- `duration_short_minutes`: Compact duration on result cards and Nearby, e.g. "19 min".
+- `duration_short_hours`: Compact hours part, e.g. "1 h".
+- `duration_short_hours_minutes`: Joins the compact hours and minutes, e.g. "1 h 25 min".
+- `changes_count`: Number of changes on a result card; 0 means a direct connection.
+- `stops_count`: Number of stops (ride view, stops passed on a leg).
+- `departures_count`: Number of departures shown on a board (screen-reader summary).
+- `time_day_offset`: Screen-reader text for the "+1" marker: arrival {count} days after the departure day.
+- `time_planned`: Screen-reader text for a struck-through planned time; {time} is HH:MM.
+- `time_expected`: Screen-reader text for a live (expected) time; {time} is HH:MM.
+- `journey_spoken`: Screen-reader summary of a result card; times HH:MM, {duration} from formatDuration, {changes} from changes_count.
+- `delay_on_time`: Delay badge (visible and spoken): live time equals the planned time.
+- `delay_late_spoken`: Screen-reader text of a delay badge showing "+N".
+- `delay_early_spoken`: Screen-reader text of a delay badge showing "−N" (running early).
+- `delay_cancelled`: Visible badge on a cancelled ride or connection (shown struck through, never hidden).
+- `delay_cancelled_spoken`: Screen-reader text for a cancelled ride.
+- `delay_planned`: Visible badge when there is no live data: the time is the timetable time (never say "on time").
+- `delay_planned_spoken`: Screen-reader text when there is no live data.
+- `updated_just_now`: Results/departures: data refreshed less than 5 seconds ago.
+- `updated_seconds_ago`: Results/departures: data refreshed {count} seconds ago.
+- `updated_minutes_ago`: Results/departures: data refreshed {count} minutes ago (e.g. the tab was hidden).
+- `results_title`: Heading of the results screen (list of connections).
+- `results_none`: Results: the search found nothing (also for odd or empty answers).
+- `results_none_hint`: Results: tip under results_none.
+- `results_none_options`: Results: nothing found while trip options are active.
+- `results_without_options`: Results: button that repeats the search with default options.
+- `results_no_earlier`: Results: Earlier found nothing new.
+- `results_no_later`: Results: Later found nothing new.
+- `results_has_notes`: Screen-reader text of the ⚠ icon on a result card.
+- `results_route`: Results heading for screen readers; {from} and {to} are stop names (German data, isolated). The visible heading shows them with an arrow.
+- `results_leave_at`: Results header: the search leaves at {time} (HH:MM).
+- `results_arrive_by`: Results header: the search arrives by {time} (HH:MM).
+- `results_edit`: Results: link back to Plan with the same trip filled in.
+- `results_tight_change`: Result card: short hint that a change is now too tight (live times); the long text is change_tight.
+- `results_added`: Results: screen-reader announcement after Earlier/Later; {count} connections were added.
+- `journey_lines`: Part of a result card's screen-reader name; {lines} lists the line names in order ("RE82, RB84").
+- `connection_title`: Heading of the connection detail screen.
+- `connection_gone`: Connection detail: the trip from the link is no longer in the answer.
+- `connection_back`: Link from a gone connection back to the results.
+- `connection_steps`: Connection detail: screen-reader name of the timeline (rides, walks, changes) under the map.
+- `leg_towards`: Direction of a ride; {direction} is a German stop name.
+- `leg_line_towards`: Ride heading and ride view title; {line} like "RE 6", {direction} a German stop name.
+- `leg_departs`: Timeline: departure of a ride; {time} HH:MM, {stop} a German stop name.
+- `leg_arrives`: Timeline: arrival of a ride; {time} HH:MM, {stop} a German stop name.
+- `leg_show_stops`: Timeline: button that expands the {count} stops passed on a ride.
+- `leg_hide_stops`: Timeline: collapse the stops passed.
+- `walk_step`: Timeline: a walk; {duration} from formatDuration, {distance} from formatDistance (e.g. "350 m").
+- `walk_step_no_distance`: Timeline: a walk without a known distance.
+- `stay_on_board`: Timeline: the vehicle continues as another line; stay in it.
+- `stay_on_board_detail`: Timeline: under stay_on_board; {line} like "RE 6", {direction} a German stop name.
+- `change_minutes`: Timeline: time available for a change.
+- `change_tight`: Timeline warning: live times make this change too tight.
+- `leg_cancelled_note`: Timeline: row after a cancelled ride (instead of the time to change); suggests finding another connection.
+- `platform`: (German uses "Steig" for all platforms, rail and bus: a mode-agnostic compromise, since the key cannot tell the mode.) Platform or bay label when only the number/letter is known; {platform} like "4" or "B".
+- `platform_short`: Compact platform label on result cards and boards, e.g. "Pl. 4".
+- `notes_heading`: Heading of the disruption notes for a ride or departure.
+- `note_show`: Expand the full text of a note.
+- `note_hide`: Collapse the full text of a note.
+- `note_link`: Link from a note to its source page (opens westfalenfahrplan.de).
+- `data_in_german`: Small line near notes and disruptions: their texts stay German as published.
+- `share`: Share button (connection, departures): opens the system share sheet.
+- `share_title`: Title passed to the share sheet; {from} and {to} are German place names.
+- `copy_link`: Copy the link of the current screen.
+- `link_copied`: Confirmation after copying a link.
+- `copy_failed`: Copying the link failed (clipboard blocked).
+- `trip_save`: Connection detail: save this From/To pair to Saved trips.
+- `trip_saved`: Confirmation after saving a trip.
+- `connection_save_places`: Save-trip sheet: heading above the start and destination, each with a name field and a Save place button.
+- `save_invalid`: Saving refused because the place or name can't be kept (empty or too long name, broken place); not because a list is full.
+- `save_name_place`: Save-trip sheet: label of the required name field for an end that is the device location ("My location"); it is saved as a named place.
+- `save_name_place_example`: Save-trip sheet: placeholder (example) in the name field for the device location.
+- `save_place_on_device`: Save-trip sheet: under the name field; says the device location is stored only on this device, under the given name.
+- `departures_here`: Link from any stop in a connection to its departures board.
+- `map_route`: Screen-reader name of the map on connection and ride screens.
+- `map_nearby`: Screen-reader name of the map on Nearby.
+- `map_loading`: Shown while the map library and tiles load.
+- `map_unavailable`: The map could not load; the rest of the screen still works.
+- `map_start`: Map marker label: start of the connection.
+- `map_destination`: Map marker label: destination.
+- `map_change`: Map marker label: a change between rides.
+- `map_you`: Map marker label: the device location.
+- `map_gesture_touch`: Map hint (touch screens) when one finger swipes over the map: the page scrolls, two fingers move the map.
+- `map_gesture_ctrl`: Map hint (Windows/Linux) when the mouse wheel scrolls over the map; keep "Ctrl" as the key name on keyboards in that language (de "Strg").
+- `map_gesture_cmd`: Map hint (Mac) when the mouse wheel or trackpad scrolls over the map; keep the ⌘ symbol.
+- `departures_pick`: Departures: prompt before a stop is chosen.
+- `departures_saved_stops`: Departures: heading of the saved stops shortcut list.
+- `departures_none`: Departures: the board is empty.
+- `departures_none_filtered`: Departures: the filter chips hide every departure.
+- `loading_departures`: Departures: loading text.
+- `filter_label`: Departures: screen-reader name of the filter chip row.
+- `filter_all`: Filter chip: show everything.
+- `filter_lines`: Filter group label: lines.
+- `filter_platforms`: Filter group label: platforms / bays.
+- `col_line`: Departures board column / screen-reader label: line.
+- `col_direction`: Departures board column / screen-reader label: direction.
+- `col_platform`: Departures board column / screen-reader label: platform or bay.
+- `stop_save`: Departures: save this stop.
+- `stop_saved`: Confirmation after saving a stop.
+- `stop_unsave`: Departures: remove this stop from Saved.
+- `ride_your_stop`: Ride view: marks the stop where the user boards.
+- `ride_stops`: Ride view: heading of the stop list.
+- `ride_passed`: Ride view: screen-reader text for a stop the vehicle has already passed.
+- `ride_gone`: Ride view: the ride from the link is no longer in the answer.
+- `nearby_list`: Nearby: heading of the list below the map.
+- `nearby_none`: Nearby: no stops around the location.
+- `nearby_distance`: Nearby: distance and walk time to a stop; {distance} like "350 m", {duration} compact like "5 min".
+- `nearby_next`: Nearby: label of the next 2–3 departures under each stop.
+- `nearby_no_departures`: Nearby: a stop has no departures soon.
+- `saved_places`: Saved: heading of the saved places list.
+- `saved_recent`: Saved: heading of the recent places list (last 10).
+- `saved_stops`: Saved: heading of the saved stops list.
+- `saved_trips`: Saved: heading of the saved trips (From/To pairs) list.
+- `saved_settings`: Saved: heading of the settings section (language picker, backup).
+- `saved_empty_places`: Saved: empty state of the places list.
+- `saved_empty_recent`: Saved: empty state of the recent places list.
+- `saved_empty_stops`: Saved: empty state of the stops list.
+- `saved_empty_trips`: Saved: empty state of the trips list.
+- `saved_name`: Label of the name field when naming or renaming a saved place.
+- `saved_delete_confirm`: Confirm deleting one saved item; {name} is its label or stop name.
+- `saved_full`: Saving refused: the list has reached its limit of {count} entries (30, 12, 20 or 10).
+- `saved_backup`: Saved: heading of the export/import section.
+- `saved_export`: Saved: button that downloads everything saved as a JSON file.
+- `saved_export_hint`: Saved: text under the export button.
+- `saved_import`: Saved: button that restores an exported file.
+- `saved_import_hint`: Saved: text under the import button.
+- `import_confirm`: Confirm before an import replaces the saved data.
+- `import_done`: Import succeeded.
+- `import_invalid`: Import refused: not a backup from this app (importJson reason "invalid").
+- `import_version`: Import refused: backup from another schema version (importJson reason "version").
+- `import_unreadable`: Import failed: the browser could not read the chosen file.
+- `offline_notice`: Banner at the top of every screen while the device is offline (the app shell still opens from the cache).
+- `storage_unavailable`: Banner when localStorage fails (private mode, full disk); the app keeps working in memory.
+- `disruptions_intro`: Disruptions: text under the heading.
+- `disruptions_search`: Disruptions: label of the line search field.
+- `disruptions_search_placeholder`: Disruptions: placeholder of the line search field; keep the example line names.
+- `disruptions_loading`: Disruptions: loading text (the feed is large).
+- `disruptions_none`: Disruptions: no current notes for the remembered lines.
+- `disruptions_no_lines`: Disruptions: no remembered lines yet.
+- `disruptions_no_match`: Disruptions: the line search found nothing; {query} is what the user typed.
+- `disruptions_valid`: Disruptions: validity period; {from} and {to} from formatDate (+ time).
+- `disruptions_valid_from`: Disruptions: validity with only a start.
+- `disruptions_valid_until`: Disruptions: validity with only an end.
+- `disruptions_lines`: Disruptions: lines affected by a note; {lines} is a list like "RE 6, 25".
+- `about_intro`: About: first paragraph, what the app is.
+- `about_unofficial`: About: required disclaimer that the app is unofficial.
+- `about_credit`: About and footer: required source credit, links to westfalenfahrplan.de; keep the domain and "NWL".
+- `about_map_credit`: About: map credits required by the licences (OpenStreetMap ODbL, Protomaps, the font's OFL, the icons' MIT licence); keep the names OpenStreetMap, Protomaps, Noto Sans, SIL Open Font License, Tangram, Mapzen, MIT.
+- `privacy_heading`: About: heading of the privacy section.
+- `privacy_no_tracking`: Privacy: the main promise (no accounts, analytics, ads; the app itself sets no cookies).
+- `privacy_local`: Privacy: what is stored in localStorage (key `fahrplan:v1`, keep it verbatim), device only, and how to delete it; the delete button follows below.
+- `privacy_cache`: Privacy: the service worker's cache holds only the app's own files, no personal data.
+- `privacy_location`: Privacy: how the location is used; keep the 📍 emoji.
+- `privacy_leaves_heading`: Privacy: heading of the list of what is sent where.
+- `privacy_timetable`: Privacy: timetable requests go straight from the browser to westfalenfahrplan.de; keep the names.
+- `privacy_tiles`: Privacy: map tiles come from our own server; Cloudflare sees the tile address (map area) and IP; no access logs on the tile server; keep "Cloudflare".
+- `privacy_hosting`: Privacy: what Cloudflare processes per request (IP, URL without #fragment, browser type, time, TLS), security logs, error reports, no analytics script; keep "Cloudflare" and the privacy-policy address.
+- `privacy_cookies`: Privacy: the app sets no cookies, but Cloudflare MAY set security cookies (keep names `cf_clearance`, `__cf_bm`, "Bot Fight Mode" verbatim; keep "may", never state it as certain).
+- `privacy_links`: Privacy: places live in the # part of links; no referrer is sent.
+- `privacy_csp`: Privacy: the Content Security Policy limits where the page may connect.
+- `contact_heading`: About: heading of the contact section.
+- `notice_label`: First-visit notice: accessible name of the small notice region at the bottom.
+- `notice_text`: First-visit notice: one or two sentences: data stays on this device, the app sets no cookies, Cloudflare may set a security cookie.
+- `notice_ok`: First-visit notice: button that dismisses it (short).
+- `notice_more`: First-visit notice: link to the About & privacy page (short, one word).
+- `about_contact`: About: contact line; {CONTACT_EMAIL} is the address (passed in by the page, set at release). Keep the placeholder exactly.
+- `about_translation_feedback`: About: under the contact line; invites translation corrections.
+- `delete_heading`: About: heading of the delete-all section.
+- `delete_text`: About: what the delete-all button removes.
+- `delete_button`: About: the delete-all button.
+- `delete_confirm`: About: confirm before deleting everything.
+- `delete_done`: About: confirmation after deleting everything.
+- `error_no_answer`: Error box: the timetable service failed (network, HTTP error, broken answer). Never show raw errors.
+- `error_retry`: Error box: retry button.
+- `error_offline`: Error box / banner: the device is offline (the app shell still opens).
+- `offline_badge`: Small badge in the header while offline.
+- `error_generic`: Error box: anything else went wrong.
+- `error_bad_link`: A shared link is missing parts or cannot be read.
+- `error_not_found`: Unknown route inside the app.
+- `error_go_plan`: Link from an error page to the Plan screen.
+- `loading_connections`: Results: loading text while connections are searched.

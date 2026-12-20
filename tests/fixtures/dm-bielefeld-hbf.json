@@ -1,0 +1,822 @@
+{
+	"version": "11.0.6.72",
+	"systemMessages": [],
+	"locations": [
+		{
+			"id": "de:05711:5500",
+			"isGlobalId": true,
+			"name": "Bielefeld, Hauptbahnhof",
+			"disassembledName": "Hauptbahnhof",
+			"coord": [52.028952, 8.533268],
+			"type": "stop",
+			"parent": {
+				"id": "placeID:5711000:7",
+				"name": "Bielefeld",
+				"type": "locality"
+			},
+			"assignedStops": [
+				{
+					"id": "de:05711:5500",
+					"isGlobalId": true,
+					"name": "Bielefeld Hbf",
+					"disassembledName": "Hauptbahnhof",
+					"type": "stop",
+					"coord": [52.028952, 8.533268],
+					"parent": {
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"productClasses": [0, 3, 5, 6, 13, 17],
+					"connectingMode": 100,
+					"properties": {
+						"stopId": "23005500"
+					}
+				}
+			],
+			"properties": {
+				"stopId": "23005500",
+				"downloads": [
+					{
+						"type": "SM",
+						"url": "owl/u5500_NWL_Bielefeld-Hbf_Baustelle.pdf",
+						"size": 207
+					}
+				]
+			}
+		}
+	],
+	"stopEvents": [
+		{
+			"realtimeStatus": ["EXTRA_STOPS", "DEVIATION", "MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05711:5500:82:82",
+				"isGlobalId": true,
+				"name": "Bielefeld, Hauptbahnhof (U)",
+				"disassembledName": "Gleis 3 (U)",
+				"type": "platform",
+				"coord": [52.028814, 8.534804],
+				"properties": {
+					"stopId": "23005500",
+					"area": "82",
+					"platform": "82",
+					"platformName": "Gleis 3 (U)",
+					"plannedPlatformName": "Gleis 3 (U)"
+				},
+				"parent": {
+					"id": "de:05711:5500",
+					"isGlobalId": true,
+					"name": "Bielefeld, Hauptbahnhof (U)",
+					"disassembledName": "Hauptbahnhof (U)",
+					"type": "stop",
+					"parent": {
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005500"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:13:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:13:00Z",
+			"departureTimeEstimated": "2026-12-18T23:13:00Z",
+			"transportation": {
+				"id": "owl:31003: :H:6_0",
+				"name": "Stadtbahn 3",
+				"disassembledName": "3",
+				"number": "3",
+				"product": {
+					"id": 1,
+					"class": 3,
+					"name": "Stadtbahn",
+					"iconId": 4
+				},
+				"operator": {
+					"code": "moBiel",
+					"id": "14",
+					"name": "moBiel"
+				},
+				"destination": {
+					"id": "23005520",
+					"name": "Bielefeld, Babenhausen Süd",
+					"type": "stop"
+				},
+				"properties": {
+					"isSTT": true,
+					"tripCode": 216,
+					"mtSubcode": "409",
+					"lineDisplay": "LINE",
+					"globalId": "de:NWL:05711|Stadtbahn|3:",
+					"OperatorURL": "www.mobiel.de"
+				},
+				"origin": {
+					"id": "23005465",
+					"name": "Bielefeld, Rathaus",
+					"type": "stop"
+				}
+			},
+			"properties": {
+				"AVMSTripID": "906005-00096-1"
+			}
+		},
+		{
+			"location": {
+				"id": "de:05711:5500",
+				"isGlobalId": true,
+				"name": "Bielefeld Hbf",
+				"disassembledName": "1",
+				"type": "platform",
+				"pointType": "TRACK",
+				"coord": [52.028952, 8.533268],
+				"properties": {
+					"stopId": "23005500",
+					"area": "91",
+					"platform": "1",
+					"platformName": "1",
+					"plannedPlatformName": "1"
+				},
+				"parent": {
+					"id": "de:05711:5500",
+					"isGlobalId": true,
+					"name": "Bielefeld Hbf",
+					"type": "stop",
+					"parent": {
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005500"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:15:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:15:00Z",
+			"transportation": {
+				"id": "ddb:90E73: :H:j27",
+				"name": "Regionalzug RB73",
+				"disassembledName": "RB73",
+				"number": "RB73",
+				"description": "Bielefeld - Lage - Lemgo-Lüttfeld",
+				"product": {
+					"id": 8,
+					"class": 13,
+					"name": "Regionalzug",
+					"iconId": 6
+				},
+				"operator": {
+					"code": "ERB",
+					"id": "R2",
+					"name": "eurobahn"
+				},
+				"destination": {
+					"id": "23020016",
+					"name": "Lemgo-Lüttfeld",
+					"type": "stop"
+				},
+				"properties": {
+					"trainName": "Der Lipperländer",
+					"trainType": "ERB",
+					"trainNumber": "90261",
+					"tripCode": 23,
+					"lineDisplay": "LINE",
+					"OperatorURL": "https://www.eurobahn.de"
+				},
+				"origin": {
+					"id": "23005500",
+					"name": "Bielefeld Hbf",
+					"type": "stop"
+				}
+			},
+			"hints": [
+				{
+					"content": "Linie RB73: Fahrkartenautomat im Zug",
+					"providerCode": "A__FM",
+					"type": "Timetable",
+					"properties": {
+						"subnet": "ddb"
+					}
+				},
+				{
+					"content": "Linie RB73: Klimaanlage",
+					"providerCode": "A__KL",
+					"type": "Timetable",
+					"properties": {
+						"subnet": "ddb"
+					}
+				},
+				{
+					"content": "Linie RB73: Teilstrecke nur 2.Kl.",
+					"providerCode": "A___2",
+					"type": "Timetable",
+					"properties": {
+						"subnet": "ddb"
+					}
+				}
+			],
+			"properties": {
+				"AVMSTripID": "90261"
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05711:5500:82:82",
+				"isGlobalId": true,
+				"name": "Bielefeld, Hauptbahnhof (U)",
+				"disassembledName": "Gleis 3 (U)",
+				"type": "platform",
+				"coord": [52.028814, 8.534804],
+				"properties": {
+					"stopId": "23005500",
+					"area": "82",
+					"platform": "82",
+					"platformName": "Gleis 3 (U)",
+					"plannedPlatformName": "Gleis 3 (U)"
+				},
+				"parent": {
+					"id": "de:05711:5500",
+					"isGlobalId": true,
+					"name": "Bielefeld, Hauptbahnhof (U)",
+					"disassembledName": "Hauptbahnhof (U)",
+					"type": "stop",
+					"parent": {
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005500"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:15:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:15:00Z",
+			"departureTimeEstimated": "2026-12-18T23:16:36Z",
+			"transportation": {
+				"id": "owl:31004: :H:6_0",
+				"name": "Stadtbahn 4",
+				"disassembledName": "4",
+				"number": "4",
+				"product": {
+					"id": 1,
+					"class": 3,
+					"name": "Stadtbahn",
+					"iconId": 4
+				},
+				"operator": {
+					"code": "moBiel",
+					"id": "14",
+					"name": "moBiel"
+				},
+				"destination": {
+					"id": "23005341",
+					"name": "Bielefeld, Lohmannshof",
+					"type": "stop"
+				},
+				"properties": {
+					"isSTT": true,
+					"tripCode": 166,
+					"mtSubcode": "409",
+					"lineDisplay": "LINE",
+					"globalId": "de:NWL:05711|Stadtbahn|4:",
+					"OperatorURL": "www.mobiel.de"
+				},
+				"origin": {
+					"id": "23005323",
+					"name": "Bielefeld, Stieghorst",
+					"type": "stop"
+				}
+			},
+			"properties": {
+				"AVMSTripID": "485005-00096-1"
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05711:5500:81:83",
+				"isGlobalId": true,
+				"name": "Bielefeld, Hauptbahnhof (U)",
+				"disassembledName": "Gleis 2 (U)",
+				"type": "platform",
+				"coord": [52.028526, 8.534876],
+				"properties": {
+					"stopId": "23005500",
+					"area": "81",
+					"platform": "83",
+					"platformName": "Gleis 2 (U)",
+					"plannedPlatformName": "Gleis 2 (U)"
+				},
+				"parent": {
+					"id": "de:05711:5500",
+					"isGlobalId": true,
+					"name": "Bielefeld, Hauptbahnhof (U)",
+					"disassembledName": "Hauptbahnhof (U)",
+					"type": "stop",
+					"parent": {
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005500"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:16:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:16:00Z",
+			"departureTimeEstimated": "2026-12-18T23:16:12Z",
+			"transportation": {
+				"id": "owl:31003: :R:6_0",
+				"name": "Stadtbahn 3",
+				"disassembledName": "3",
+				"number": "3",
+				"product": {
+					"id": 1,
+					"class": 3,
+					"name": "Stadtbahn",
+					"iconId": 4
+				},
+				"operator": {
+					"code": "moBiel",
+					"id": "14",
+					"name": "moBiel"
+				},
+				"destination": {
+					"id": "23005465",
+					"name": "Bielefeld, Rathaus",
+					"type": "stop"
+				},
+				"properties": {
+					"trainType": "ERB",
+					"isSTT": true,
+					"tripCode": 13,
+					"mtSubcode": "409",
+					"lineDisplay": "LINE",
+					"globalId": "de:NWL:05711|Stadtbahn|3:",
+					"OperatorURL": "www.mobiel.de"
+				},
+				"origin": {
+					"id": "23005520",
+					"name": "Bielefeld, Babenhausen Süd",
+					"type": "stop"
+				}
+			},
+			"properties": {
+				"AVMSTripID": "967005-00096-1"
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05711:5500:81:81",
+				"isGlobalId": true,
+				"name": "Bielefeld, Hauptbahnhof (U)",
+				"disassembledName": "Gleis 1 (U)",
+				"type": "platform",
+				"coord": [52.028869, 8.534498],
+				"properties": {
+					"stopId": "23005500",
+					"area": "81",
+					"platform": "81",
+					"platformName": "Gleis 1 (U)",
+					"plannedPlatformName": "Gleis 1 (U)"
+				},
+				"parent": {
+					"id": "de:05711:5500",
+					"isGlobalId": true,
+					"name": "Bielefeld, Hauptbahnhof (U)",
+					"disassembledName": "Hauptbahnhof (U)",
+					"type": "stop",
+					"parent": {
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005500"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:18:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:18:00Z",
+			"departureTimeEstimated": "2026-12-18T23:18:00Z",
+			"transportation": {
+				"id": "owl:31004: :R:6_0",
+				"name": "Stadtbahn 4",
+				"disassembledName": "4",
+				"number": "4",
+				"product": {
+					"id": 1,
+					"class": 3,
+					"name": "Stadtbahn",
+					"iconId": 4
+				},
+				"operator": {
+					"code": "moBiel",
+					"id": "14",
+					"name": "moBiel"
+				},
+				"destination": {
+					"id": "23005323",
+					"name": "Bielefeld, Stieghorst",
+					"type": "stop"
+				},
+				"properties": {
+					"trainType": "ERB",
+					"isSTT": true,
+					"tripCode": 452,
+					"mtSubcode": "409",
+					"lineDisplay": "LINE",
+					"globalId": "de:NWL:05711|Stadtbahn|4:",
+					"OperatorURL": "www.mobiel.de"
+				},
+				"origin": {
+					"id": "23005341",
+					"name": "Bielefeld, Lohmannshof",
+					"type": "stop"
+				}
+			},
+			"properties": {
+				"AVMSTripID": "588005-00096-1"
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05711:5500:83:84",
+				"isGlobalId": true,
+				"name": "Bielefeld, Hauptbahnhof (U)",
+				"disassembledName": "Gleis 4 (U)",
+				"type": "platform",
+				"coord": [52.028791, 8.534678],
+				"properties": {
+					"stopId": "23005500",
+					"area": "83",
+					"platform": "84",
+					"platformName": "Gleis 4 (U)",
+					"plannedPlatformName": "Gleis 4 (U)"
+				},
+				"parent": {
+					"id": "de:05711:5500",
+					"isGlobalId": true,
+					"name": "Bielefeld, Hauptbahnhof (U)",
+					"disassembledName": "Hauptbahnhof (U)",
+					"type": "stop",
+					"parent": {
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005500"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:21:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:21:00Z",
+			"departureTimeEstimated": "2026-12-18T23:21:00Z",
+			"transportation": {
+				"id": "owl:31001: :R:6_0",
+				"name": "Stadtbahn 1",
+				"disassembledName": "1",
+				"number": "1",
+				"product": {
+					"id": 1,
+					"class": 3,
+					"name": "Stadtbahn",
+					"iconId": 4
+				},
+				"operator": {
+					"code": "moBiel",
+					"id": "14",
+					"name": "moBiel"
+				},
+				"destination": {
+					"id": "23005503",
+					"name": "Bielefeld, Senne",
+					"type": "stop"
+				},
+				"properties": {
+					"trainType": "ERB",
+					"isSTT": true,
+					"tripCode": 161,
+					"mtSubcode": "409",
+					"lineDisplay": "LINE",
+					"globalId": "de:NWL:05711|Stadtbahn|1:",
+					"OperatorURL": "www.mobiel.de"
+				},
+				"origin": {
+					"id": "23005040",
+					"name": "Bielefeld, Schildesche",
+					"type": "stop"
+				}
+			},
+			"properties": {
+				"AVMSTripID": "156005-00096-1"
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05711:5500:82:82",
+				"isGlobalId": true,
+				"name": "Bielefeld, Hauptbahnhof (U)",
+				"disassembledName": "Gleis 3 (U)",
+				"type": "platform",
+				"coord": [52.028814, 8.534804],
+				"properties": {
+					"stopId": "23005500",
+					"area": "82",
+					"platform": "82",
+					"platformName": "Gleis 3 (U)",
+					"plannedPlatformName": "Gleis 3 (U)"
+				},
+				"parent": {
+					"id": "de:05711:5500",
+					"isGlobalId": true,
+					"name": "Bielefeld, Hauptbahnhof (U)",
+					"disassembledName": "Hauptbahnhof (U)",
+					"type": "stop",
+					"parent": {
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005500"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:22:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:22:00Z",
+			"departureTimeEstimated": "2026-12-18T23:22:00Z",
+			"transportation": {
+				"id": "owl:31001: :H:6_0",
+				"name": "Stadtbahn 1",
+				"disassembledName": "1",
+				"number": "1",
+				"product": {
+					"id": 1,
+					"class": 3,
+					"name": "Stadtbahn",
+					"iconId": 4
+				},
+				"operator": {
+					"code": "moBiel",
+					"id": "14",
+					"name": "moBiel"
+				},
+				"destination": {
+					"id": "23005040",
+					"name": "Bielefeld, Schildesche",
+					"type": "stop"
+				},
+				"properties": {
+					"trainType": "ERB",
+					"isSTT": true,
+					"tripCode": 436,
+					"mtSubcode": "409",
+					"lineDisplay": "LINE",
+					"globalId": "de:NWL:05711|Stadtbahn|1:",
+					"OperatorURL": "www.mobiel.de"
+				},
+				"origin": {
+					"id": "23005503",
+					"name": "Bielefeld, Senne",
+					"type": "stop"
+				}
+			},
+			"properties": {
+				"AVMSTripID": "220005-00096-1"
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05711:5500:83:84",
+				"isGlobalId": true,
+				"name": "Bielefeld, Hauptbahnhof (U)",
+				"disassembledName": "Gleis 4 (U)",
+				"type": "platform",
+				"coord": [52.028791, 8.534678],
+				"properties": {
+					"stopId": "23005500",
+					"area": "83",
+					"platform": "84",
+					"platformName": "Gleis 4 (U)",
+					"plannedPlatformName": "Gleis 4 (U)"
+				},
+				"parent": {
+					"id": "de:05711:5500",
+					"isGlobalId": true,
+					"name": "Bielefeld, Hauptbahnhof (U)",
+					"disassembledName": "Hauptbahnhof (U)",
+					"type": "stop",
+					"parent": {
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005500"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:24:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:24:00Z",
+			"departureTimeEstimated": "2026-12-18T23:24:00Z",
+			"transportation": {
+				"id": "owl:31002: :R:6_0",
+				"name": "Stadtbahn 2",
+				"disassembledName": "2",
+				"number": "2",
+				"product": {
+					"id": 1,
+					"class": 3,
+					"name": "Stadtbahn",
+					"iconId": 4
+				},
+				"operator": {
+					"code": "moBiel",
+					"id": "14",
+					"name": "moBiel"
+				},
+				"destination": {
+					"id": "23005081",
+					"name": "Bielefeld, Sieker",
+					"type": "stop"
+				},
+				"properties": {
+					"trainType": "ERB",
+					"isSTT": true,
+					"tripCode": 977,
+					"mtSubcode": "409",
+					"lineDisplay": "LINE",
+					"globalId": "de:NWL:05711|Stadtbahn|2:",
+					"OperatorURL": "www.mobiel.de"
+				},
+				"origin": {
+					"id": "23010456",
+					"name": "Bielefeld, Altenhagen",
+					"type": "stop"
+				}
+			},
+			"properties": {
+				"AVMSTripID": "431005-00096-1"
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05711:5500:71:73",
+				"isGlobalId": true,
+				"name": "Bielefeld Hbf",
+				"disassembledName": "Steig C",
+				"type": "platform",
+				"coord": [52.028488, 8.532809],
+				"properties": {
+					"stopId": "23005500",
+					"area": "72",
+					"platform": "73",
+					"platformName": "Steig C",
+					"plannedPlatformName": "Steig C"
+				},
+				"parent": {
+					"id": "de:05711:5500",
+					"isGlobalId": true,
+					"name": "Bielefeld Hbf",
+					"disassembledName": "Hauptbahnhof",
+					"type": "stop",
+					"parent": {
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005500"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:25:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:25:00Z",
+			"departureTimeEstimated": "2026-12-18T23:25:00Z",
+			"transportation": {
+				"id": "owl:32369: :H:6_0",
+				"name": "Regionalbus 369",
+				"disassembledName": "369",
+				"number": "369",
+				"product": {
+					"id": 2,
+					"class": 6,
+					"name": "Regionalbus",
+					"iconId": 3
+				},
+				"operator": {
+					"code": "moBiel",
+					"id": "14",
+					"name": "moBiel"
+				},
+				"destination": {
+					"id": "23005046",
+					"name": "Bi-Hillegossen, Auf dem Busch",
+					"type": "stop"
+				},
+				"properties": {
+					"trainType": "ERB",
+					"isSTT": true,
+					"tripCode": 4,
+					"mtSubcode": "315",
+					"lineDisplay": "LINE",
+					"globalId": "de:NWL:05711|Bus|369:",
+					"OperatorURL": "www.mobiel.de"
+				},
+				"origin": {
+					"id": "23005500",
+					"name": "Bielefeld Hbf",
+					"type": "stop"
+				}
+			},
+			"properties": {
+				"AVMSTripID": "699008-00096-1"
+			}
+		},
+		{
+			"realtimeStatus": ["MONITORED"],
+			"isRealtimeControlled": true,
+			"location": {
+				"id": "de:05711:5500:82:82",
+				"isGlobalId": true,
+				"name": "Bielefeld, Hauptbahnhof (U)",
+				"disassembledName": "Gleis 3 (U)",
+				"type": "platform",
+				"coord": [52.028814, 8.534804],
+				"properties": {
+					"stopId": "23005500",
+					"area": "82",
+					"platform": "82",
+					"platformName": "Gleis 3 (U)",
+					"plannedPlatformName": "Gleis 3 (U)"
+				},
+				"parent": {
+					"id": "de:05711:5500",
+					"isGlobalId": true,
+					"name": "Bielefeld, Hauptbahnhof (U)",
+					"disassembledName": "Hauptbahnhof (U)",
+					"type": "stop",
+					"parent": {
+						"name": "Bielefeld",
+						"type": "locality"
+					},
+					"properties": {
+						"stopId": "23005500"
+					}
+				}
+			},
+			"departureTimePlanned": "2026-12-18T23:25:00Z",
+			"departureTimeBaseTimetable": "2026-12-18T23:25:00Z",
+			"departureTimeEstimated": "2026-12-18T23:25:00Z",
+			"transportation": {
+				"id": "owl:31002: :H:6_0",
+				"name": "Stadtbahn 2",
+				"disassembledName": "2",
+				"number": "2",
+				"product": {
+					"id": 1,
+					"class": 3,
+					"name": "Stadtbahn",
+					"iconId": 4
+				},
+				"operator": {
+					"code": "moBiel",
+					"id": "14",
+					"name": "moBiel"
+				},
+				"destination": {
+					"id": "23010456",
+					"name": "Bielefeld, Altenhagen",
+					"type": "stop"
+				},
+				"properties": {
+					"trainType": "ERB",
+					"isSTT": true,
+					"tripCode": 498,
+					"mtSubcode": "409",
+					"lineDisplay": "LINE",
+					"globalId": "de:NWL:05711|Stadtbahn|2:",
+					"OperatorURL": "www.mobiel.de"
+				},
+				"origin": {
+					"id": "23005081",
+					"name": "Bielefeld, Sieker",
+					"type": "stop"
+				}
+			},
+			"properties": {
+				"AVMSTripID": "416005-00096-1"
+			}
+		}
+	],
+	"_recordedAt": "2026-12-18T23:14:11.146Z"
+}
