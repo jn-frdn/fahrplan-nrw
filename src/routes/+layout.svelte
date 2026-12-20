@@ -9,6 +9,7 @@
 	import Notice from '#lib/components/Notice.svelte';
 	import { currentLocale, syncDocument } from '#lib/i18n/locale.ts';
 	import { m } from '#lib/paraglide/messages.js';
+	import { keepCurrent } from '#lib/pwa/update.ts';
 	import { storageStatus } from '#lib/state/storage.svelte.ts';
 	import type { LayoutProps } from './$types';
 
@@ -19,6 +20,17 @@
 
 	// <html lang dir> follows the UI language: at start and on every switch (no reload).
 	$effect.pre(() => syncDocument(currentLocale()));
+
+	// An open or resumed app picks up a new deployment (see update.ts).
+	$effect(() => {
+		if (!('serviceWorker' in navigator)) return;
+		return keepCurrent({
+			sw: navigator.serviceWorker,
+			doc: document,
+			reload: () => location.reload(),
+			now: () => Date.now()
+		});
+	});
 </script>
 
 <svelte:window ononline={() => (online = true)} onoffline={() => (online = false)} />

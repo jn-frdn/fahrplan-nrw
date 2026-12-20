@@ -52,3 +52,26 @@ test('service worker caches only same-origin app files and the shell works offli
 	await expect(page.getByText("You're offline")).toBeVisible();
 	await context.setOffline(false);
 });
+
+test('an open app reloads onto the new version when a new worker takes over, on the same screen', async ({
+	page
+}) => {
+	await page.goto('/');
+	await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined));
+	await page.reload();
+	await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
+	await page.goto('about:blank');
+	await page.goto('/#/about');
+	const about = page.getByRole('heading', { level: 1, name: 'About & privacy' });
+	await expect(about).toBeVisible();
+	await page.evaluate(() => ((window as unknown as { old: boolean }).old = true));
+	// what the browser fires when a newly deployed worker activates and claims the page
+	const reloaded = page.waitForEvent('load');
+	await page.evaluate(() => navigator.serviceWorker.dispatchEvent(new Event('controllerchange')));
+	await reloaded;
+	expect(await page.evaluate(() => (window as unknown as { old?: boolean }).old ?? false)).toBe(
+		false
+	);
+	await expect(about).toBeVisible();
+	expect(await page.evaluate(() => location.hash)).toBe('#/about');
+});
