@@ -37,6 +37,23 @@ export function formatDate(d: Date, l: Locale): string {
 	return l === 'en' ? text.replace(',', '') : text;
 }
 
+const longDates = new Map<Locale, Intl.DateTimeFormat>();
+
+/** Day, month name and year in the UI language ("20 December 2026"), with Latin digits. */
+export function formatLongDate(d: Date, l: Locale): string {
+	let f = longDates.get(l);
+	if (!f) {
+		f = new Intl.DateTimeFormat(INTL[l], {
+			timeZone: 'Europe/Berlin',
+			day: 'numeric',
+			month: 'long',
+			year: 'numeric'
+		});
+		longDates.set(l, f);
+	}
+	return f.format(d);
+}
+
 const wholeMinutes = (min: number): number => Math.max(0, Math.round(min));
 
 /** A duration in words with the language's plurals: "19 minutes", "1 hour 5 minutes". */

@@ -11,17 +11,28 @@
 	 * name, stays out of the tab order, never moves by itself (no fly animations) and lets the
 	 * page scroll (one finger scrolls the page, two move the map; Ctrl/⌘ + wheel zooms).
 	 * If MapLibre or WebGL fails, a short note replaces it; without tiles the route still draws.
+	 * A corner button shows the map full screen (the browser's own full screen, else filling the
+	 * window); there one finger moves the map and the route is fitted to the new size.
+	 * `large`: 4:3 instead of a wide strip, for a route above its timeline.
 	 */
 	let {
 		lines,
 		markers,
 		fit = true,
+		large = false,
 		label = m.map_route()
-	}: { lines: MapLine[]; markers: MapMarker[]; fit?: boolean; label?: string } = $props();
+	}: {
+		lines: MapLine[];
+		markers: MapMarker[];
+		fit?: boolean;
+		large?: boolean;
+		label?: string;
+	} = $props();
 
 	type Engine = { map: MapLibreMap; style: typeof import('./style.ts') };
 
 	let box: HTMLDivElement;
+	let frame: HTMLElement;
 	let engine: Engine | null = $state.raw(null);
 	let status: 'loading' | 'ready' | 'failed' = $state('loading');
 	let basemapFailed = $state(false);
@@ -82,12 +93,28 @@
 				fadeDuration: reduce ? 0 : 300,
 				locale: {
 					'Map.Title': label,
+					'FullscreenControl.Enter': m.map_fullscreen_enter(),
+					'FullscreenControl.Exit': m.map_fullscreen_exit(),
 					'CooperativeGesturesHandler.WindowsHelpText': m.map_gesture_ctrl(),
 					'CooperativeGesturesHandler.MacHelpText': m.map_gesture_cmd(),
 					'CooperativeGesturesHandler.MobileHelpText': m.map_gesture_touch()
 				}
 			});
 			map.touchZoomRotate.disableRotation();
+			// Full screen takes the whole figure, so the notes and the credit line come along.
+			// Without the Fullscreen API on elements (iPhone Safari) fill the window, both ways:
+			// MapLibre would otherwise try the API's exit and leave the map stuck full screen.
+			const native = 'requestFullscreen' in frame || 'webkitRequestFullscreen' in frame;
+			const full = new ml.FullscreenControl({ container: frame, pseudo: !native });
+			const rtl = getComputedStyle(frame).direction === 'rtl';
+			map.addControl(full, rtl ? 'top-left' : 'top-right');
+			const refit = () => {
+				const b = style.boundsOf(lines, markers);
+				if (b) map.fitBounds(b, { padding: PADDING, maxZoom: MAX_ZOOM, animate: false });
+			};
+			// MapLibre turns cooperative gestures off in full screen and back on after.
+			full.on('fullscreenstart', () => map.once('resize', refit));
+			full.on('fullscreenend', () => map.once('resize', refit));
 			// The figure carries the name; the canvas itself is decorative and not a tab stop.
 			const canvas = map.getCanvas();
 			canvas.tabIndex = -1;
@@ -138,7 +165,7 @@
 	});
 </script>
 
-<figure class="map" aria-label={label}>
+<figure class="map" class:large aria-label={label} bind:this={frame}>
 	<div class="canvas" bind:this={box}></div>
 	{#if status === 'failed' || basemapFailed}
 		<p class="state">{m.map_unavailable()}</p>
@@ -191,6 +218,36 @@
 	@media (min-width: 40rem) {
 		.map {
 			block-size: 20rem;
+		}
+	}
+
+	.map.large {
+		block-size: auto;
+		max-block-size: 60svh;
+		aspect-ratio: 4 / 3;
+	}
+
+	/* Full screen: native, or MapLibre's fallback that fills the window (iPhone Safari). */
+	.map:fullscreen,
+	.map:global(.maplibregl-pseudo-fullscreen) {
+		max-block-size: none;
+		border: 0;
+		border-radius: 0;
+		aspect-ratio: auto;
+	}
+
+	.map :global(.maplibregl-ctrl-group button) {
+		inline-size: 2.75rem;
+		block-size: 2.75rem;
+	}
+
+	@media (prefers-color-scheme: dark) {
+		.map :global(.maplibregl-ctrl-group) {
+			background: var(--surface);
+		}
+
+		.map :global(.maplibregl-ctrl-group .maplibregl-ctrl-icon) {
+			filter: invert(1);
 		}
 	}
 </style>

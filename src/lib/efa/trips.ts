@@ -127,6 +127,9 @@ function parseLeg(raw: unknown): Leg | null {
 		cancelled: isCancelled(leg, origin, dest)
 	};
 	if (kind === 'walk' && typeof leg.distance === 'number') result.walkMetres = leg.distance;
+	// A change on foot after a ride comes as the ride's `interchange`, not as a leg of its own.
+	const transferPath = parsePath(obj(leg.interchange)?.coords);
+	if (kind === 'ride' && transferPath.length >= 2) result.transferPath = transferPath;
 	return result;
 }
 
@@ -168,7 +171,7 @@ export function steps(j: Journey): Leg[] {
 		} else if (leg.kind === 'ride' && stay && last?.kind === 'ride') {
 			if (leg.line === last.line && leg.direction === last.direction) {
 				// Both legs meet at the same stop: keep it once.
-				out[out.length - 1] = {
+				const merged: Leg = {
 					...last,
 					to: leg.to,
 					stops: [...last.stops, ...leg.stops.slice(1)],
@@ -176,6 +179,10 @@ export function steps(j: Journey): Leg[] {
 					notes: uniqueNotes(last.notes, leg.notes),
 					cancelled: last.cancelled || leg.cancelled
 				};
+				// The walk after the merged ride is the one after its second part.
+				if (leg.transferPath) merged.transferPath = leg.transferPath;
+				else delete merged.transferPath;
+				out[out.length - 1] = merged;
 			} else {
 				out.push(stay, leg);
 			}

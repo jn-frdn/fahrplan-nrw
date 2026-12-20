@@ -180,6 +180,33 @@ describe('parseJourneys', () => {
 		expect(real.stops.map((x) => x.stopId)).not.toContain(undefined);
 	});
 
+	it('keeps the footpath of a change that EFA sends with the ride', () => {
+		const raw = rawLeg({ dep: '10:00', arr: '10:10' });
+		const interchange = {
+			desc: 'Fussweg',
+			type: 100,
+			coords: [
+				[52.1, 8.6],
+				[52.2, 8.7],
+				['x', 1]
+			]
+		};
+		const ride = journeyOf({ ...raw, interchange } as never).legs[0];
+		expect(ride.transferPath).toEqual([
+			[52.1, 8.6],
+			[52.2, 8.7]
+		]);
+		const lone = journeyOf({ ...raw, interchange: { coords: [[52.1, 8.6]] } } as never).legs[0];
+		expect(lone.transferPath).toBeUndefined();
+		const walk = journeyOf({
+			...rawLeg({ dep: '10:00', arr: '10:10', cls: 100 }),
+			interchange
+		} as never);
+		expect(walk.legs[0].transferPath).toBeUndefined();
+		const real = parseJourneys(fixture('trip-hbf-paderborn-dep'))[0].legs[0];
+		expect(real.transferPath?.length).toBeGreaterThanOrEqual(2);
+	});
+
 	it('parses leg notes', () => {
 		const raw = rawLeg({ dep: '10:00', arr: '10:10' });
 		const l = journeyOf({

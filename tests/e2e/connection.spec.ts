@@ -570,3 +570,49 @@ test('Arabic: right to left, Latin digits, map and timeline', async ({ page }) =
 	await expect(page.locator('canvas.maplibregl-canvas')).toBeAttached();
 	expect(await seriousA11yProblems(page)).toEqual([]);
 });
+
+test('the map opens full screen and back, above the steps', async ({ page }) => {
+	await mockEfa(page, { trip: 'trip-hbf-paderborn-dep' });
+	await page.goto(connectionUrl(RB84_0949, '2026-12-20T09:49'));
+	const map = page.getByRole('figure', { name: 'Map of the route' });
+	const enter = map.getByRole('button', { name: 'Show map full screen' });
+	await expect(enter).toBeVisible();
+	const [mapBox, stepsBox] = [await map.boundingBox(), await steps(page).boundingBox()];
+	expect(mapBox!.y).toBeLessThan(stepsBox!.y);
+	expect(mapBox!.height).toBeGreaterThan(mapBox!.width * 0.7); // 4:3, not a strip
+	expect((await enter.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+
+	await enter.click();
+	const viewport = page.viewportSize()!;
+	await expect.poll(async () => (await map.boundingBox())?.height).toBe(viewport.height);
+	const leave = map.getByRole('button', { name: 'Leave full screen' });
+	await leave.click();
+	await expect(enter).toBeVisible();
+	await expect.poll(async () => (await map.boundingBox())?.height).toBeLessThan(viewport.height);
+});
+
+test('without the Fullscreen API (iPhone Safari) the map fills the window instead', async ({
+	page
+}) => {
+	await page.addInitScript(() => {
+		const proto = Element.prototype as unknown as Record<string, unknown>;
+		delete proto.requestFullscreen;
+		delete proto.webkitRequestFullscreen;
+	});
+	await mockEfa(page, { trip: 'trip-hbf-paderborn-dep' });
+	await page.goto(connectionUrl(RB84_0949, '2026-12-20T09:49'));
+	const map = page.getByRole('figure', { name: 'Map of the route' });
+	await map.getByRole('button', { name: 'Show map full screen' }).click();
+	const viewport = page.viewportSize()!;
+	await expect.poll(async () => (await map.boundingBox())?.height).toBe(viewport.height);
+	await expect(map.getByRole('button', { name: 'Leave full screen' })).toBeVisible();
+	expect(
+		await page.evaluate(() => {
+			const r = document.querySelector('figure.map')!.getBoundingClientRect();
+			const hit = document.elementFromPoint(r.width / 2, r.height - 60);
+			return hit?.closest('figure.map') !== null;
+		})
+	).toBe(true); // the bottom navigation does not cover it
+	await map.getByRole('button', { name: 'Leave full screen' }).click();
+	await expect.poll(async () => (await map.boundingBox())?.height).toBeLessThan(viewport.height);
+});

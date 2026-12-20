@@ -200,6 +200,8 @@ numbers always use Latin digits. Plural messages need every plural category of t
 - `map_gesture_touch`: Map hint (touch screens) when one finger swipes over the map: the page scrolls, two fingers move the map.
 - `map_gesture_ctrl`: Map hint (Windows/Linux) when the mouse wheel scrolls over the map; keep "Ctrl" as the key name on keyboards in that language (de "Strg").
 - `map_gesture_cmd`: Map hint (Mac) when the mouse wheel or trackpad scrolls over the map; keep the ⌘ symbol.
+- `map_fullscreen_enter`: Label (tooltip and screen-reader name) of the map's corner button that shows the map full screen.
+- `map_fullscreen_exit`: Label of the same button while the map is full screen; it returns to the page.
 - `departures_pick`: Departures: prompt before a stop is chosen.
 - `departures_saved_stops`: Departures: heading of the saved stops shortcut list.
 - `departures_none`: Departures: the board is empty.
@@ -282,6 +284,10 @@ numbers always use Latin digits. Plural messages need every plural category of t
 - `notice_more`: First-visit notice: link to the About & privacy page (short, one word).
 - `about_contact`: About: contact line; {CONTACT_EMAIL} is the address (passed in by the page, set at release). Keep the placeholder exactly.
 - `about_translation_feedback`: About: under the contact line; invites translation corrections.
+- `changelog_heading`: About: heading of the short list of recent changes to the app.
+- `changelog_map_walks`: About, changelog item: the route map now draws the walk between two stops when changing vehicles.
+- `changelog_map_bigger`: About, changelog item: the route map is larger and has a button to show it full screen.
+- `changelog_first_release`: About, changelog item: the first version open to everyone.
 - `delete_heading`: About: heading of the delete-all section.
 - `delete_text`: About: what the delete-all button removes.
 - `delete_button`: About: the delete-all button.

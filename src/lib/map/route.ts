@@ -1,5 +1,6 @@
 // What the connection map draws for a journey: one line per ride or walk (as shown in the
-// timeline, stay-on-board rides merged) and markers for start, changes, end and stops passed.
+// timeline, stay-on-board rides merged), the walks between rides at a change, and markers for
+// start, changes, end and stops passed.
 import { steps } from '../efa/trips';
 import type { Journey, Leg, Stop } from '../efa/types';
 import type { MapLine, MapMarker } from './style';
@@ -18,6 +19,12 @@ function pathOf(leg: Leg): Point[] {
 	return viaStops.length >= 2 ? viaStops : known([at(leg.from), at(leg.to)]);
 }
 
+/** A straight walk between two stops whose coordinates differ, else null. */
+function changeWalk(from: Stop, to: Stop): Point[] | null {
+	const [a, b] = [at(from), at(to)];
+	return a && b && (a[0] !== b[0] || a[1] !== b[1]) ? [a, b] : null;
+}
+
 function marker(s: Stop, kind: MapMarker['kind'], label?: string): MapMarker[] {
 	const p = at(s);
 	return p ? [{ lat: p[0], lon: p[1], kind, ...(label === undefined ? {} : { label }) }] : [];
@@ -28,10 +35,18 @@ export function routeOf(
 	colourOf: (leg: Leg) => string
 ): { lines: MapLine[]; markers: MapMarker[] } {
 	const all = steps(j);
-	const lines: MapLine[] = all
-		.filter((leg) => leg.kind === 'ride' || leg.kind === 'walk')
-		.map((leg) => ({ path: pathOf(leg), colour: colourOf(leg), dashed: leg.kind === 'walk' }))
-		.filter((l) => l.path.length >= 2);
+	const lines: MapLine[] = [];
+	all.forEach((leg, i) => {
+		if (leg.kind !== 'ride' && leg.kind !== 'walk') return;
+		lines.push({ path: pathOf(leg), colour: colourOf(leg), dashed: leg.kind === 'walk' });
+		const next = all[i + 1];
+		if (leg.kind !== 'ride' || next?.kind !== 'ride') return;
+		// A change straight from ride to ride: EFA's footpath if it sent one, else a straight
+		// line where the two stops are apart (another platform or a stop across the road).
+		const walk = leg.transferPath ?? changeWalk(leg.to, next.from);
+		if (walk) lines.push({ path: walk, colour: colourOf({ ...leg, kind: 'walk' }), dashed: true });
+	});
+	const drawn = lines.filter((l) => l.path.length >= 2);
 
 	const first = j.legs[0];
 	const last = j.legs[j.legs.length - 1];
@@ -47,5 +62,5 @@ export function routeOf(
 		rodeBefore = true;
 	});
 	markers.push(...marker(last.to, 'end', last.to.name));
-	return { lines, markers };
+	return { lines: drawn, markers };
 }

@@ -57,6 +57,8 @@ export interface Leg {
 	stops: Stop[];
 	/** [lat, lon] pairs */
 	path: [number, number][];
+	/** The walk to the next ride's stop, when EFA gives one with this ride ([lat, lon]). */
+	transferPath?: [number, number][];
 	walkMetres?: number;
 	notes: Note[];
 	cancelled: boolean;

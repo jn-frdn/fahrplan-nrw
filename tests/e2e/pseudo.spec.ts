@@ -3,7 +3,8 @@ import { SCREENS, setupScreens } from './screens';
 
 // Runs only in the `pseudo` project, against build-pseudo/ (accented, ~40 % longer messages).
 // Hard-coded UI text stays unaccented and is caught here; so is overflow at 390 px.
-// Stop names, lines and notes are German data and are allowed to be plain ASCII.
+// Stop names, lines and notes are German data and are allowed to be plain ASCII; dates in <time>
+// come from Intl ("20 December 2026"), not from messages.
 const DATA =
 	/English|Stadtbahn|Regional|Bielefeld|Paderborn|Jahnplatz|Hbf|Hauptbahnhof|Gleis|Bstg|Bus|RE|RB|S\d|STB|Abfahrt|Richtung/;
 
@@ -20,7 +21,7 @@ for (const screen of SCREENS) {
 				const el = n.parentElement;
 				if (!el || !/[A-Za-z]{4,}/.test(text) || /[\u0080-\uffff]/.test(text)) continue;
 				if (['SCRIPT', 'STYLE'].includes(el.tagName) || data.test(text)) continue;
-				if (el.closest('bdi, [lang="de"], svg, .sr-only[aria-hidden]')) continue;
+				if (el.closest('bdi, time, [lang="de"], svg, .sr-only[aria-hidden]')) continue;
 				out.push(text.slice(0, 60));
 			}
 			for (const el of document.querySelectorAll('[aria-label], [title], [placeholder]')) {

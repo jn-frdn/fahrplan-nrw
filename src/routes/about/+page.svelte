@@ -1,7 +1,10 @@
 <script lang="ts">
 	import { tick } from 'svelte';
 	import { CONTACT_EMAIL } from '#lib/config.ts';
+	import { CHANGES } from '#lib/changelog.ts';
 	import Icon from '#lib/components/Icon.svelte';
+	import { formatLongDate } from '#lib/i18n/format.ts';
+	import { currentLocale } from '#lib/i18n/locale.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { clearAll } from '#lib/state/storage.svelte.ts';
 
@@ -110,6 +113,22 @@
 			</div>
 		{/if}
 		<p class="done" role="status">{deleted ? m.delete_done() : ''}</p>
+	</section>
+
+	<section class="card" aria-labelledby="changelog">
+		<h2 id="changelog">{m.changelog_heading()}</h2>
+		{#each CHANGES as change (change.day)}
+			<h3>
+				<time datetime={change.day}>
+					{formatLongDate(new Date(`${change.day}T12:00:00Z`), currentLocale())}
+				</time>
+			</h3>
+			<ul class="points">
+				{#each change.items as item, i (i)}
+					<li>{item()}</li>
+				{/each}
+			</ul>
+		{/each}
 	</section>
 
 	<section class="card" aria-labelledby="contact">

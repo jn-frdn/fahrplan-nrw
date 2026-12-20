@@ -129,7 +129,7 @@
 			<p class="card" role="status">{m.ride_gone()}</p>
 		{:else if answer}
 			{@const current = answer.currentIndex}
-			<MapView {lines} {markers} fit />
+			<MapView {lines} {markers} fit large />
 			<h2>{m.ride_stops()}</h2>
 			<ol class="stops">
 				{#each answer.stops as s, i (i)}

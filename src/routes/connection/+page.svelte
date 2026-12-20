@@ -362,7 +362,7 @@
 			{/if}
 
 			{#key currentLocale()}
-				<MapView lines={route.lines} markers={route.markers} fit />
+				<MapView lines={route.lines} markers={route.markers} fit large />
 			{/key}
 
 			<StepTimeline {journey} />

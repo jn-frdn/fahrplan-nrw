@@ -167,6 +167,18 @@ test('About shows the privacy text, credit and contact', async ({ page }) => {
 	);
 });
 
+test('About lists recent changes under a dated heading, in the UI language', async ({ page }) => {
+	await page.goto('/#/about');
+	const section = page.getByRole('region', { name: "What's new" });
+	await expect(section.getByRole('heading', { level: 3 })).toHaveText(['20 December 2026']);
+	await expect(section.getByRole('listitem').first()).toHaveText(
+		'The map now also shows the walk when you change between stops.'
+	);
+	await page.getByLabel('Language').first().selectOption('de');
+	const de = page.getByRole('region', { name: 'Neuigkeiten' });
+	await expect(de.getByRole('heading', { level: 3 }).first()).toHaveText('20. Dezember 2026');
+});
+
 test('delete-all empties the device storage', async ({ page }) => {
 	await page.goto('/#/about');
 	await page.evaluate((key) => {
